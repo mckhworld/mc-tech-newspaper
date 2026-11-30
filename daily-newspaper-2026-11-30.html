@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Morning Newspaper — 2026-11-30</title>
+<style>
+:root {
+  --ink: #1a1a1a; --paper: #fdfdfb; --accent: #1a3a5c; --accent2: #b03a2e;
+  --muted: #6b7280; --line: #e5e7eb; --code-bg: #f3f4f6;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--paper); color: var(--ink);
+  max-width: 900px; margin: 0 auto; padding: 24px 20px 80px;
+  line-height: 1.7; font-size: 17px;
+}
+header.masthead {
+  text-align: center; border-bottom: 3px double var(--ink);
+  padding: 28px 0 20px; margin-bottom: 28px;
+}
+header.masthead h1 {
+  font-size: 2.6rem; margin: 0 0 6px; letter-spacing: -0.5px; font-weight: 800;
+}
+header.masthead .tagline { color: var(--muted); font-style: italic; font-size: 1.05rem; }
+header.masthead .dateline { margin-top: 10px; font-size: 0.95rem; color: var(--accent); font-weight: 600; letter-spacing: 0.5px; }
+header.masthead .stats { margin-top: 8px; font-size: 0.85rem; color: var(--muted); }
+.overview {
+  background: linear-gradient(135deg, #f0f4f8, #e8edf5); border: 1px solid var(--line); border-radius: 10px;
+  padding: 20px 24px; margin-bottom: 30px;
+}
+.overview h2 { font-size: 1.3rem; margin: 0 0 12px; border-bottom: 2px solid var(--accent2); padding-bottom: 8px; color: var(--accent2); }
+.overview p { margin: 0 0 10px; font-size: 0.98rem; line-height: 1.65; }
+.toc {
+  background: #f8fafc; border: 1px solid var(--line); border-radius: 10px;
+  padding: 20px 24px; margin-bottom: 40px;
+}
+.toc h2 { font-size: 1.3rem; margin: 0 0 14px; border-bottom: 2px solid var(--accent); padding-bottom: 8px; color: var(--accent); }
+.toc-source { margin-bottom: 16px; }
+.toc-src-name { font-weight: 700; font-size: 1.02rem; color: var(--accent); }
+.toc-count { color: var(--muted); font-size: 0.85rem; margin-left: 8px; }
+.toc-list { margin: 8px 0 0 0; padding-left: 22px; }
+.toc-list li { margin: 3px 0; font-size: 0.92rem; }
+.toc-list a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--line); }
+.toc-list a:hover { color: var(--accent2); border-bottom-color: var(--accent2); }
+section.source { margin-bottom: 56px; }
+.source-title {
+  font-size: 1.6rem; margin: 0 0 4px; padding: 14px 18px;
+  background: var(--accent); color: #fff; border-radius: 8px; letter-spacing: -0.3px;
+}
+.source-count { font-size: 0.9rem; opacity: 0.85; font-weight: 400; margin-left: 10px; }
+.source-summary {
+  background: linear-gradient(135deg, #f0f4f8, #e8edf5); border: 1px solid var(--line);
+  border-radius: 8px; padding: 14px 18px; margin: 12px 0 20px;
+}
+.source-summary-title {
+  font-size: 0.9rem; font-weight: 700; color: var(--accent2);
+  margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.5px;
+}
+.source-summary p { margin: 0 0 8px; font-size: 0.95rem; line-height: 1.6; }
+article.article {
+  border-left: 3px solid var(--line); padding: 6px 0 6px 20px; margin: 28px 0;
+  scroll-margin-top: 20px;
+}
+article.article:hover { border-left-color: var(--accent); }
+.article-title { font-size: 1.3rem; margin: 0 0 8px; line-height: 1.35; }
+.article-title a { color: var(--ink); text-decoration: none; }
+.article-title a:hover { color: var(--accent); }
+.article-meta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; font-size: 0.82rem; color: var(--muted); }
+.article-meta .meta-url a { color: var(--accent); word-break: break-all; }
+.article-meta .meta-warn { color: var(--accent2); font-weight: 600; }
+.article-body { font-size: 1rem; }
+.article-body p { margin: 0 0 14px; }
+.article-body a.read-more { color: var(--accent2); font-weight: 600; }
+.article-body a { color: var(--accent); }
+.article-words { font-size: 0.75rem; color: var(--muted); margin-top: 8px; text-align: right; }
+footer.colophon { border-top: 3px double var(--ink); margin-top: 60px; padding-top: 20px; text-align: center; color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 640px) {
+  body { font-size: 16px; padding: 16px 14px 60px; }
+  header.masthead h1 { font-size: 2rem; }
+  .toc { padding: 14px 16px; }
+}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+  <h1>The AI Morning Newspaper</h1>
+  <div class="tagline">Your daily briefing on artificial intelligence, from the world's leading tech sources</div>
+  <div class="dateline">2026-11-30</div>
+  <div class="stats">22 sources · 87 articles · 1,255,145 characters</div>
+</header>
+<div class="overview">
+<h2>In the Last 24 Hours</h2>
+<p>Florida 同 Rhode Island 最近都表明暫時唔會推出 Apple Wallet 數碼駕照。Florida 州長 DeSantis 明確反對數碼駕照，2024 年已經終止咗該州嘅數碼身份證服務；Rhode Island 方面，AAMVA 主席話而家需求唔夠，而且佢想做跨平台方案，唔想只針對 Apple 或者 Google 重複開發。不過兩位領導人任期都即將結束，繼任者有冇可能改變立場仍然係未知數。 Amazon&#x27;s Black Friday sale is delivering some of the best AirPods deals ever tracked, with AirPods Pro 3 hitting an all-time low of $149 (down $100) and the new AirPods Max 2 dropping to $419 (down $130). These represent the lowest prices seen for the year, making them a no-brainer for anyone considering an upgrade. The sale also extends to other Apple products including Apple Watch Series 12,… Simon Willison&#x27;s second appearance on Lenny Rachitsky&#x27;s podcast explores how the widespread adoption of coding agents has transformed software engineering over the past year. He argues that while the mechanical act of typing code is fading, the deeper engineering skills—judging what to build, weighing trade-offs, ensuring performance and security—remain essential and are precisely what enable…</p>
+</div>
+<nav class="toc">
+  <h2>Table of Contents</h2>
+  <div class="toc-source"><span class="toc-src-name">DEV Community</span> <span class="toc-count">12 articles</span><ol class="toc-list">
+<li><a href="#a-devto-0">The join that silently double-counts your revenue (reproduce it in Postgres, fix it 3 ways</a></li>
+<li><a href="#a-devto-1">Class-Dependent Effects of Data Augmentation in Object Detection</a></li>
+<li><a href="#a-devto-2"># From Linux Commands to CI-Gated Docker Deployments: My SRE Journey (Day 01–05)</a></li>
+<li><a href="#a-devto-3">Dictation software for Windows and Mac in 2026: where your voice goes, and what it costs</a></li>
+<li><a href="#a-devto-4">Your transcription webhook should land in a review queue</a></li>
+<li><a href="#a-devto-5">Combining Out-of-Distribution Scores: When Score Fusion Helps and When It Does Not</a></li>
+<li><a href="#a-devto-6">Out-of-Distribution Detection Scores: MSP, Energy, Mahalanobis, kNN, and ViM</a></li>
+<li><a href="#a-devto-7">How to Structure a Personal Knowledge Base from Notes and Bookmarks: PARA vs Zettelkasten </a></li>
+<li><a href="#a-devto-8">TrustMRR Alternative for India: Razorpay Founders Guide</a></li>
+<li><a href="#a-devto-9">How to debug an AI agent in production: a 6-step incident workflow</a></li>
+<li><a href="#a-devto-10">Is TrustMRR Legit? What It Verifies and What It Doesn&#x27;t</a></li>
+<li><a href="#a-devto-11">Turn 2-Hour YouTube Talks &amp; ArXiv PDFs Into Obsidian Notes + Google NotebookLM Podcasts vi</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Hacker News</span> <span class="toc-count">13 articles</span><ol class="toc-list">
+<li><a href="#a-hackernews-0">Sudoku&#x27;s Hidden Rule</a></li>
+<li><a href="#a-hackernews-1">Lessons from Charlie Munger&#x27;s Harvard School Commencement Speech</a></li>
+<li><a href="#a-hackernews-2">Ozempic indirectly boosts fertility, causing surprise pregnancies</a></li>
+<li><a href="#a-hackernews-3">Claude and I found a dwarf planet candidate</a></li>
+<li><a href="#a-hackernews-4">Self-hosted software development factory</a></li>
+<li><a href="#a-hackernews-5">Cyanobacterium can adapt to simulated Martian conditions</a></li>
+<li><a href="#a-hackernews-6">Post-quantum encryption adoption</a></li>
+<li><a href="#a-hackernews-7">Banned from Google?</a></li>
+<li><a href="#a-hackernews-8">Anthropic has made a major breakthrough in theoretical cryptanalysis</a></li>
+<li><a href="#a-hackernews-9">Why I can&#x27;t sell you a €1 email inbox</a></li>
+<li><a href="#a-hackernews-10">Nearly 2B credentials exposed in a publicly accessible database</a></li>
+<li><a href="#a-hackernews-11">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</a></li>
+<li><a href="#a-hackernews-12">If you want failover to work well, use it often</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Simon Willison</span> <span class="toc-count">2 articles</span><ol class="toc-list">
+<li><a href="#a-simonwillison-0">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></li>
+<li><a href="#a-simonwillison-1">sqlite-utils 4.2.2</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">TechCrunch AI</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-techcrunchai-0">From smart contact lenses to smart bandages, tech is getting closer to the human body</a></li>
+<li><a href="#a-techcrunchai-1">Whatever you do with AI, don’t use it to secretly record your dates</a></li>
+<li><a href="#a-techcrunchai-2">Rocket, an Indian rival to Lovable and Replit, is shutting down</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">The Verge AI</span> <span class="toc-count">1 articles</span><ol class="toc-list">
+<li><a href="#a-verge-0">Jensen Huang scheduled to testify before Congress this week</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">HackerNoon</span> <span class="toc-count">12 articles</span><ol class="toc-list">
+<li><a href="#a-hackernoon-0">152 Blog Posts To Learn About Cryptocurrency Trading</a></li>
+<li><a href="#a-hackernoon-1">What I Miss About Writing Code by Hand</a></li>
+<li><a href="#a-hackernoon-2">AI Is Making Programming Faster but Potentially Less Rewarding</a></li>
+<li><a href="#a-hackernoon-3">The HackerNoon Newsletter: Can Open-Source PII Filters Protect Documents Sent to LLMs? (11</a></li>
+<li><a href="#a-hackernoon-4">What Missing Asset Data Does to a Vulnerability Queue: Lessons from a 100-Seed Test</a></li>
+<li><a href="#a-hackernoon-5">Enforcing Observability Contracts in CI/CD With Open Policy Agent</a></li>
+<li><a href="#a-hackernoon-6">307 Blog Posts To Learn About Cryptocurrency Top Story</a></li>
+<li><a href="#a-hackernoon-7">The TechBeat: 45 Agent Skills Turn Claude Into a Data Analyst That Writes SQL, Runs Stats </a></li>
+<li><a href="#a-hackernoon-8">The $6.3 Billion Binance Hack Exposes a Deeper Problem With Privileged Access</a></li>
+<li><a href="#a-hackernoon-9">The Bullwhip Effect Is Wrecking Your Sales Hiring Plan</a></li>
+<li><a href="#a-hackernoon-10">Lune.fi Launches $500,000+ Daily Insurance Fund Verifiable On-Chain</a></li>
+<li><a href="#a-hackernoon-11">Can Open-Source PII Filters Protect Documents Sent to LLMs?</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">9to5Mac</span> <span class="toc-count">2 articles</span><ol class="toc-list">
+<li><a href="#a-9to5mac-0">These US states recently said ‘no’ to Apple Wallet driver’s licenses</a></li>
+<li><a href="#a-9to5mac-1">These are the best AirPods deals for Black Friday</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Latent Space</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-latentspace-0">[AINews] Inside the exploding Coding Data Market</a></li>
+<li><a href="#a-latentspace-1">Inside the AI Training Data Market — Gabe Greenberg, G2i</a></li>
+<li><a href="#a-latentspace-2">How Clay Builds GTM Agents — Jeff Barg, Head of AI</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Deep Learning AI — The Batch</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-thebatch-0">Issue 381</a></li>
+<li><a href="#a-thebatch-1">Issue 380</a></li>
+<li><a href="#a-thebatch-2">Issue 379</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Hugging Face Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-huggingface-0">Taking Trainium3 to the Track: Generating Videos with LTX-2.5</a></li>
+<li><a href="#a-huggingface-1">Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</a></li>
+<li><a href="#a-huggingface-2">Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Google Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-googleblog-0">15 years of investing in Colombia’s talent and future</a></li>
+<li><a href="#a-googleblog-1">We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.</a></li>
+<li><a href="#a-googleblog-2">How Gemini is changing the game for Golden State&#x27;s organization and fans.</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Cloudflare Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-cloudflare-0">Introducing Search for Agents</a></li>
+<li><a href="#a-cloudflare-1">Probing DNS at Cloudflare</a></li>
+<li><a href="#a-cloudflare-2">How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Google DeepMind</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-deepmind-0">From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigra</a></li>
+<li><a href="#a-deepmind-1">Finding faster quantum algorithms with agents and formal verification</a></li>
+<li><a href="#a-deepmind-2">Introducing Gemini 4 Neon</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">OpenAI News</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-openai-0">GPT-6 models demonstrate intrinsic protein-design capabilities</a></li>
+<li><a href="#a-openai-1">Searching for distant planets with Astra</a></li>
+<li><a href="#a-openai-2">How Intentful uses dots to make more time for growth</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">AWS Architecture Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-aws-0">How Bee implemented Zero Operator Access for personal AI on AWS</a></li>
+<li><a href="#a-aws-1">AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS</a></li>
+<li><a href="#a-aws-2">How Country Road Group built a pattern-driven integration solution on AWS</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Stripe Engineering</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-stripe-0">Stripe evals: Measuring real-world coding agent performance</a></li>
+<li><a href="#a-stripe-1">Learning from explanations</a></li>
+<li><a href="#a-stripe-2">Billing customizations: change how discounts are applied</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">GitHub Engineering</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-github-0">Building the Agent Host Protocol for sessions that continue across devices</a></li>
+<li><a href="#a-github-1">Inside GitHub’s new Git storage architecture</a></li>
+<li><a href="#a-github-2">The bridge to agent-scale Git infrastructure</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Netflix Tech Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-netflix-0">Engineering AI Discover</a></li>
+<li><a href="#a-netflix-1">Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System</a></li>
+<li><a href="#a-netflix-2">Making Failure Diagnosis Reliable with Pensive AI</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">AI by Aakash</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-aakashai-0">Claude Sheets.</a></li>
+<li><a href="#a-aakashai-1">Spotify&#x27;s 90% Trick.</a></li>
+<li><a href="#a-aakashai-2">Claude Duet.</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Sebastian Raschka Magazine</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-raschka-0">Understanding Positional Embeddings in Modern LLMs</a></li>
+<li><a href="#a-raschka-1">Building Reasoning Models from the Ground Up: A Full Video Course</a></li>
+<li><a href="#a-raschka-2">Language Models for Text Classification: From Bag-of-Words to Jev</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">xAI News</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-xai-0">Using Grok Bot to detect and respond to incidents</a></li>
+<li><a href="#a-xai-1">Introducing Grok Voice 3.0</a></li>
+<li><a href="#a-xai-2">Introducing The X Subscription</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Anthropic News</span> <span class="toc-count">0 articles</span><ol class="toc-list">
+</ol></div>
+</nav>
+<main>
+<section class="source" id="src-devto">
+<h2 class="source-title">DEV Community <span class="source-count">12 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>過去一日 DevTo 嘅內容涵蓋咗 AI/ML 同實戰工程兩方面。兩篇關於分佈外檢測嘅文章分別介紹咗五種基準分數同埋點樣有效融合分數，另外仲有一篇講點樣用六步流程去 debug 生產環境嘅 AI agent。數據同工具方面，有一篇講 Postgres 嘅 join 點樣靜靜地令收入數字翻倍，仲有轉錄 webhook 嘅可靠模式、個人知識庫架構比較，以及 SaaS 收入驗證平台同將長內容轉做結構化筆記嘅管道。</p>
+<p>The past day on DevTo saw a mix of AI/ML deep dives and practical engineering patterns. Two articles on out-of-distribution detection explored both the baseline scoring methods and when combining scores actually helps, while another outlined a six-step incident workflow for debugging AI agents in production. On the data and tooling side, a Postgres join silently inflating revenue figures, a transcription webhook reliability pattern, and a comparison of personal knowledge base architectures rounded out the coverage, alongside SaaS revenue verification platforms and a pipeline for converting long-form content into structured notes.</p>
+</div>
+<article class="article" id="a-devto-0">
+<h3 class="article-title"><a href="#a-devto-0">The join that silently double-counts your revenue (reproduce it in Postgres, fix it 3 ways)</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/factqlai/the-join-that-silently-double-counts-your-revenue-reproduce-it-in-postgres-fix-it-3-ways-4lk6" rel="noopener" target="_blank">https://dev.to/factqlai/the-join-that-silently-double-counts-your-revenue-reproduce-it-in-postgres-fix-it-3-ways-4lk6</a></span><span class="meta-date">📅 2026-11-30 14:46 UTC+8</span></div>
+<div class="article-body"><p>When a product belongs to multiple categories, a straightforward join between order items and the category table duplicates each order row, causing aggregate revenue figures to be silently inflated. No error is raised and every individual row appears correct, making the problem easy to miss until someone sums the category breakdown and gets a total that exceeds actual revenue. The article demonstrates this on PostgreSQL 16 and presents three ways to fix the query.</p>
+<p>當一個產品屬於多個類別嘅時候，直接將訂單同類別表 join 一齊會令每筆訂單被重複計算，導致總營收數字靜靜地膨脹咗。個 query 唔會出錯，每一行睇落都正確，所以好難發現問題，直到有人將各類別嘅數字加埋先發現總額比實際營收高咗好多。呢篇文章用 PostgreSQL 16 示範咗呢個問題，仲提供咗三種修正方法。</p>
+<p><a class="read-more" href="https://dev.to/factqlai/the-join-that-silently-double-counts-your-revenue-reproduce-it-in-postgres-fix-it-3-ways-4lk6" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">86 words</div>
+</article>
+<article class="article" id="a-devto-1">
+<h3 class="article-title"><a href="#a-devto-1">Class-Dependent Effects of Data Augmentation in Object Detection</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/oasolomon/class-dependent-effects-of-data-augmentation-in-object-detection-3eak" rel="noopener" target="_blank">https://dev.to/oasolomon/class-dependent-effects-of-data-augmentation-in-object-detection-3eak</a></span><span class="meta-date">📅 2026-11-30 14:46 UTC+8</span></div>
+<div class="article-body"><p>A study of 258 training runs across three datasets and two detector architectures reveals that standard data augmentation edits such as contrast and mosaic can simultaneously improve detection for some object classes while degrading others within the same image, because different classes depend on different visual cues like shape, colour, or texture. The class-specific effects are small — roughly one to three AP50 points — but contrast and mosaic survive statistical correction for multiple comparisons, and the interaction is confirmed on four of six dataset-detector pairs. This matters because augmentation is conventionally evaluated by a single average across classes, a metric that can conceal a meaningful loss for an individual class behind a net gain.</p>
+<p>一項跨三個數據集同兩種檢測器、共258次訓練嘅研究發現，標準數據增強方法例如調對比度同 mosaic 會同時幫到某些物體類別、同時拖慢同一張圖入面其他類別嘅檢測效果，原因係唔同類別依賴唔同嘅視覺線索，例如形狀、顏色或者質感。雖然每個類別嘅具體影響好細，大概只有一到三個 AP50 點，但對比度同 mosaic 喺統計校正之後仍然顯著，六組數據集同檢測器嘅組合入面有四組確認咗呢個類別依賴效應。呢個發現重要，因為而家業界習慣用所有類別嘅平均準確度去評估增強方法，呢個平均數可以將某個類別嘅實際損失隱藏喺整體增益後面。</p>
+<p><a class="read-more" href="https://dev.to/oasolomon/class-dependent-effects-of-data-augmentation-in-object-detection-3eak" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">126 words</div>
+</article>
+<article class="article" id="a-devto-2">
+<h3 class="article-title"><a href="#a-devto-2"># From Linux Commands to CI-Gated Docker Deployments: My SRE Journey (Day 01–05)</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/nirvanjha2004/-from-linux-commands-to-ci-gated-docker-deployments-my-sre-journey-day-01-05-32h1" rel="noopener" target="_blank">https://dev.to/nirvanjha2004/-from-linux-commands-to-ci-gated-docker-deployments-my-sre-journey-day-01-05-32h1</a></span><span class="meta-date">📅 2026-11-30 14:46 UTC+8</span></div>
+<div class="article-body"><p>A practical SRE learning log covering the first five days of training, from Linux filesystem paths and Vim through Bash scripting, systemd service management, Docker containers, and GitHub Actions CI pipelines. The central shift is from simply getting software to run locally to making builds repeatable and repositories safe to change through proper CI gating. It captures real debugging experiences rather than abstract definitions, showing how small misunderstandings of paths, permissions, or configuration files cause cascading failures.</p>
+<p>由 Linux 檔案系統路徑、Vim 編輯、Bash 腳本、systemd 服務管理，到 Docker 容器同 GitHub Actions CI 流水線，呢個日誌記錄咗 SRE 訓練頭五日嘅實際經歷。最關鍵嘅過渡係由「自己部機跑起嚟就得」變成「令 build 可以重複執行、repository 改動都安全」。佢記錄嘅係真實除錯經歷，展示咗路徑、權限或者設定檔嘅細微誤解點樣會引起連鎖故障。</p>
+<p><a class="read-more" href="https://dev.to/nirvanjha2004/-from-linux-commands-to-ci-gated-docker-deployments-my-sre-journey-day-01-05-32h1" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">98 words</div>
+</article>
+<article class="article" id="a-devto-3">
+<h3 class="article-title"><a href="#a-devto-3">Dictation software for Windows and Mac in 2026: where your voice goes, and what it costs</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/yapapp/dictation-software-for-windows-and-mac-in-2026-where-your-voice-goes-and-what-it-costs-3g06" rel="noopener" target="_blank">https://dev.to/yapapp/dictation-software-for-windows-and-mac-in-2026-where-your-voice-goes-and-what-it-costs-3g06</a></span><span class="meta-date">📅 2026-11-30 14:46 UTC+8</span></div>
+<div class="article-body"><p>呢篇文章比較咗2026年Windows同Mac上嘅聽寫軟件，指出最關鍵嘅問題係語音喺邊度處理——係你自己部電腦定係廠商嘅雲端——因為呢一點決定咗私隱、離線使用同埋價格。文章涵蓋咗內置選項例如Windows語音輸入同Apple聽寫，亦包括第三方應用如Superwhisper、Yap、Wispr Flow同Dragon。本地處理嘅軟件保障私隱同離線使用但對硬件有要求，而雲端服務則方便但會上傳你嘅語音數據，讀者可以根據自己嘅私隱需求、預算同平台去揀。</p>
+<p>This article compares dictation software for Windows and Mac in 2026, arguing that the single most important factor is where your speech is processed — on your own device or on a vendor&#x27;s cloud — because that determines privacy, offline capability, and cost. It covers built-in options like Windows Voice Typing and Apple Dictation alongside third-party apps such as Superwhisper, Yap, Wispr Flow, and Dragon, noting that local-processing apps protect your audio and work offline but demand more hardware, while cloud-based services are more convenient at the price of uploading your voice data. The comparison is structured to help readers choose based on their privacy needs, budget, and platform.</p>
+<p><a class="read-more" href="https://dev.to/yapapp/dictation-software-for-windows-and-mac-in-2026-where-your-voice-goes-and-what-it-costs-3g06" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">115 words</div>
+</article>
+<article class="article" id="a-devto-4">
+<h3 class="article-title"><a href="#a-devto-4">Your transcription webhook should land in a review queue</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/ankur_shrestha_c97f7c0b9c/your-transcription-webhook-should-land-in-a-review-queue-198d" rel="noopener" target="_blank">https://dev.to/ankur_shrestha_c97f7c0b9c/your-transcription-webhook-should-land-in-a-review-queue-198d</a></span><span class="meta-date">📅 2026-11-30 14:45 UTC+8</span></div>
+<div class="article-body"><p>When a publisher submits a long interview for transcription, the finished transcript should reliably land in the CMS where the editor expects it, even if nobody is watching when the job completes. The article outlines a practical pattern: pair the CMS record with the transcription job ID, use idempotency keys to prevent duplicate work on retries, verify and deduplicate webhook events before enqueuing durable work, and keep the machine transcript in a draft state until a human reviews names, figures, and quotations against the audio. This matters because it turns a fire-and-forget API call into a dependable editorial workflow that survives timeouts, retries, and out-of-order completions.</p>
+<p>當出版社將一份長訪問提交轉錄之後，文字稿要可靠咁落返落CMS入面，就算無人睇住都係要等緊編輯。文章講咗一個實用做法：將CMS記錄ID同轉錄任務ID綁埋一齊，用冪等鍵防止重試時重複建任務，webhook收到之後要驗證簽名同去重先返回成功，然後用簡單嘅狀態管理流程，成功嘅文字稿放喺草稿欄等人工核對先可以發布。呢個做法將一個「發咗就走」嘅API調用變成咗一個可靠嘅編輯工作流程。</p>
+<p><a class="read-more" href="https://dev.to/ankur_shrestha_c97f7c0b9c/your-transcription-webhook-should-land-in-a-review-queue-198d" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">111 words</div>
+</article>
+<article class="article" id="a-devto-5">
+<h3 class="article-title"><a href="#a-devto-5">Combining Out-of-Distribution Scores: When Score Fusion Helps and When It Does Not</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/oasolomon/combining-out-of-distribution-scores-when-score-fusion-helps-and-when-it-does-not-3ppk" rel="noopener" target="_blank">https://dev.to/oasolomon/combining-out-of-distribution-scores-when-score-fusion-helps-and-when-it-does-not-3ppk</a></span><span class="meta-date">📅 2026-11-30 14:45 UTC+8</span></div>
+<div class="article-body"><p>結合離分布偵測分數幾時有效，關鍵唔係個分數本身幾強，而係兩個分數失敗嘅輸入有幾少重疊。如果兩個分數由同一個特徵向量計算而出，當模型將一個離分布輸入放喺熟悉數據附近，兩個分數會一齊判錯，點樣融合都救唔返嚟。實際操作上應該揀失敗重疊最少嘅組合，最好用唔同層或者唔同模型嘅 representation，呢個原則對近離分布偵測尤其重要。</p>
+<p><a class="read-more" href="https://dev.to/oasolomon/combining-out-of-distribution-scores-when-score-fusion-helps-and-when-it-does-not-3ppk" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">6 words</div>
+</article>
+<article class="article" id="a-devto-6">
+<h3 class="article-title"><a href="#a-devto-6">Out-of-Distribution Detection Scores: MSP, Energy, Mahalanobis, kNN, and ViM</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/oasolomon/out-of-distribution-detection-scores-msp-energy-mahalanobis-knn-and-vim-2j32" rel="noopener" target="_blank">https://dev.to/oasolomon/out-of-distribution-detection-scores-msp-energy-mahalanobis-knn-and-vim-2j32</a></span><span class="meta-date">📅 2026-11-30 14:44 UTC+8</span></div>
+<div class="article-body"><p>呢篇文章介紹咗五種常用嘅分佈外檢測分數——MSP、Energy、Mahalanobis、kNN同ViM，佢哋全部都係讀取已經訓練好並凍結咗嘅模型，去判斷一個輸入係咪屬於模型認識嘅範圍。文章將呢五種方法分成logit空間（MSP、Energy）、feature空間（Mahalanobis、kNN）同混合方法（ViM），逐一解釋每種方法量度咩、從網絡邊度讀取、同埋邊度會失手。呢五種方法構成了成個領域嘅基準工具包，任何新提出嘅方法都要先贏過佢哋先算有改進。</p>
+<p>This article surveys five standard out-of-distribution detection scores — MSP, Energy, Mahalanobis, kNN, and ViM — that all read from a frozen classifier to flag unfamiliar inputs without needing any new training data. It organizes them into logit-space methods (MSP and Energy), feature-space methods (Mahalanobis and kNN), and a hybrid (ViM), explaining what each one measures, where in the network it reads from, and where it breaks down. Together they form the baseline toolkit that every new OOD detection method is expected to beat.</p>
+<p><a class="read-more" href="https://dev.to/oasolomon/out-of-distribution-detection-scores-msp-energy-mahalanobis-knn-and-vim-2j32" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">89 words</div>
+</article>
+<article class="article" id="a-devto-7">
+<h3 class="article-title"><a href="#a-devto-7">How to Structure a Personal Knowledge Base from Notes and Bookmarks: PARA vs Zettelkasten vs 20 Flat Folders</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/obolonsky/how-to-structure-a-personal-knowledge-base-from-notes-and-bookmarks-para-vs-zettelkasten-vs-20-4pp5" rel="noopener" target="_blank">https://dev.to/obolonsky/how-to-structure-a-personal-knowledge-base-from-notes-and-bookmarks-para-vs-zettelkasten-vs-20-4pp5</a></span><span class="meta-date">📅 2026-11-30 14:42 UTC+8</span></div>
+<div class="article-body"><p>The article compares four personal knowledge base architectures — PARA, Zettelkasten, Johnny.Decimal, and a 20-folder flat taxonomy — and argues that the flat 20-folder system, built on portable Markdown files with YAML frontmatter and wikilinks, is the most practical choice for knowledge workers drowning in scattered notes and browser bookmarks. It explains why deeper folder trees and atomic note systems break down at scale, and provides a copy-paste folder blueprint plus a 15-minute migration workflow that keeps weekly maintenance under five minutes. The piece matters because it offers a deterministic, local-first solution that works well with AI agents and RAG retrieval without requiring users to rewrite everything by hand.</p>
+<p>呢篇文章比較咗四種個人知識庫架構——PARA、Zettelkasten、Johnny.Decimal同20個平鋪資料夾——指出用20個固定領域資料夾搭配Markdown檔案、YAML frontmatter同wikilinks先係最實際嘅選擇，特別係俾嗰啲被散亂筆記同瀏覽器書籤淹沒嘅知識工作者。文章解釋咗點解深層資料夾樹同原子筆記系統喺大量內容下面會失靈，仲提供咗一個可以直接copy-paste嘅資料夾藍圖同15分鐘遷移流程，令每週維護時間壓到五分鐘以下。呢篇嘅價值在於佢提供咗一個確定性、本地優先嘅方案，同AI agent同RAG檢索都好配合，唔使人手重寫晒所有內容。</p>
+<p><a class="read-more" href="https://dev.to/obolonsky/how-to-structure-a-personal-knowledge-base-from-notes-and-bookmarks-para-vs-zettelkasten-vs-20-4pp5" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">116 words</div>
+</article>
+<article class="article" id="a-devto-8">
+<h3 class="article-title"><a href="#a-devto-8">TrustMRR Alternative for India: Razorpay Founders Guide</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/piplustheta/trustmrr-alternative-for-india-razorpay-founders-guide-4gmi" rel="noopener" target="_blank">https://dev.to/piplustheta/trustmrr-alternative-for-india-razorpay-founders-guide-4gmi</a></span><span class="meta-date">📅 2026-11-30 14:42 UTC+8</span></div>
+<div class="article-body"><p>TrustMRR added Razorpay support in November 2026, meaning Indian SaaS founders now have three viable MRR verification platforms to choose from: TrustMRR, VerifiedMRR, and MRRSignal. The critical differences lie in what credentials you must hand over (Razorpay has no read-only keys, unlike Stripe, making this a genuine security decision), how rupee-to-dollar conversion is handled (a fixed rate versus a daily rate can produce a 9% gap on the same revenue), and what counts as revenue (active subscriptions only versus all transactions). The right pick depends on whether you prioritise audience reach and a marketplace, avoiding sharing a live key, multi-provider support, or displaying a rank band without publishing your exact figure.</p>
+<p>TrustMRR 喺 2026 年 11 月加咗 Razorpay 支援，所以而家印度 SaaS 創業者唔止一個選擇，仲有 VerifiedMRR 同 MRRSignal 可以比較。三個平台最大嘅分別在於要交咩權限（Razorpay 冇 read-only key，呢點好重要）、盧比換美元用固定匯率定實時匯率（差唔多可以有 9% 出入）、以及計收入時係只計訂閱定計晒所有交易。創業者應該根據自己最重視嘅嘢去揀——係想曝光量大、唔想交 live key、定係想顯示排名但唔公開具體數字。</p>
+<p><a class="read-more" href="https://dev.to/piplustheta/trustmrr-alternative-for-india-razorpay-founders-guide-4gmi" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">136 words</div>
+</article>
+<article class="article" id="a-devto-9">
+<h3 class="article-title"><a href="#a-devto-9">How to debug an AI agent in production: a 6-step incident workflow</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/uncoil/how-to-debug-an-ai-agent-in-production-a-6-step-incident-workflow-2nic" rel="noopener" target="_blank">https://dev.to/uncoil/how-to-debug-an-ai-agent-in-production-a-6-step-incident-workflow-2nic</a></span><span class="meta-date">📅 2026-11-30 14:41 UTC+8</span></div>
+<div class="article-body"><p>This article outlines a structured incident workflow for debugging AI agents in production, built around a five-stage loop of stabilize, reconstruct, compare, correct, and verify. It stresses that engineers should protect users first before diagnosing, reconstruct the full execution timeline rather than just the last model response, and compare failing runs against healthy ones to isolate the true mechanism. The guide is aimed at on-call engineers who need to move from a user-visible symptom to a verified fix without introducing new failures.</p>
+<p>呢篇文章介紹咗一個針對生產環境 AI agent 嘅故障排查流程，核心係「穩定、重構、比較、修正、驗證」呢個循環。佢強調要首先保護用戶，然後重構完整嘅執行時間線，再同正常運行嘅案例做比較，先至搵到真正嘅問題機制。呢個指南係畀 on-call 工程師用嘅，目標係由用戶見到嘅症狀一路追到根本原因，再驗證修復方案唔會製造新問題。</p>
+<p><a class="read-more" href="https://dev.to/uncoil/how-to-debug-an-ai-agent-in-production-a-6-step-incident-workflow-2nic" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">92 words</div>
+</article>
+<article class="article" id="a-devto-10">
+<h3 class="article-title"><a href="#a-devto-10">Is TrustMRR Legit? What It Verifies and What It Doesn&#x27;t</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/piplustheta/is-trustmrr-legit-what-it-verifies-and-what-it-doesnt-1f39" rel="noopener" target="_blank">https://dev.to/piplustheta/is-trustmrr-legit-what-it-verifies-and-what-it-doesnt-1f39</a></span><span class="meta-date">📅 2026-11-30 14:41 UTC+8</span></div>
+<div class="article-body"><p>TrustMRR is a legitimate platform operated by independent entrepreneur Marc Lou that verifies startup revenue by pulling data directly from connected payment providers like Stripe, making it difficult to fabricate numbers. However, &quot;verified&quot; carries important caveats: the platform makes no accuracy guarantees, figures can differ up to 30% from a provider&#x27;s own dashboard, and a single payment account may bundle multiple products or revenue types together. The article closes with a practical checklist for buyers to run their own due diligence before trusting any profile or purchase multiple.</p>
+<p>TrustMRR 係一個真實存在嘅平台，由獨立創業者 Marc Lou 營運，佢透過直接連接 Stripe 等付款供應商去驗證收入，所以數字唔係人手打上去嘅。但「驗證」呢個講法有重要限制：平台本身唔保證數據準確，同供應商後台嘅數字可以相差高達 30%，而且一個付款帳戶可能混咗多個產品嘅收入入面。文章提供咗一份實用清單，提醒買家喺信任何個 profile 之前要自己做盡調。</p>
+<p><a class="read-more" href="https://dev.to/piplustheta/is-trustmrr-legit-what-it-verifies-and-what-it-doesnt-1f39" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">102 words</div>
+</article>
+<article class="article" id="a-devto-11">
+<h3 class="article-title"><a href="#a-devto-11">Turn 2-Hour YouTube Talks &amp; ArXiv PDFs Into Obsidian Notes + Google NotebookLM Podcasts via MCP (2026)</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/obolonsky/turn-2-hour-youtube-talks-arxiv-pdfs-into-obsidian-notes-google-notebooklm-podcasts-via-mcp-dg8" rel="noopener" target="_blank">https://dev.to/obolonsky/turn-2-hour-youtube-talks-arxiv-pdfs-into-obsidian-notes-google-notebooklm-podcasts-via-mcp-dg8</a></span><span class="meta-date">📅 2026-11-30 14:40 UTC+8</span></div>
+<div class="article-body"><p>The article introduces ScrapLibra, a pipeline that automatically converts YouTube podcasts, ArXiv PDFs, and web articles into structured Obsidian vault notes and Google NotebookLM audio briefings, solving the limitations of using either tool alone. By processing content in 30 to 60 seconds with AI extraction, duplicate filtering, and topic-based folder routing, it builds a searchable personal knowledge base that can be queried from coding agents like Claude Desktop and Cursor via MCP, reducing token usage by up to 45 percent. This matters for researchers and developers who want long-term local ownership of their notes while also getting AI-generated audio summaries for on-the-go review.</p>
+<p>呢篇文章介紹咗 ScrapLibra，一個自動將 YouTube 節目、ArXiv 論文同網頁文章轉做 Obsidian 筆記同 Google NotebookLM 音訊簡報嘅管道，解決咗單用其中一個工具嘅不足。佢用 AI 喺 30 到 60 秒內提取重點、過濾重複內容、按主題分類入 20 個資料夾，然後可以透過 MCP 由 Claude Desktop 或者 Cursor 等編碼代理直接查詢，token 用量最多慳到 45%。對於想長期擁有自己筆記、同時又要 AI 生成音訊摘要方便通勤時聆聽嘅研究者同開發者嚟講，呢個方案好實用。</p>
+<p><a class="read-more" href="https://dev.to/obolonsky/turn-2-hour-youtube-talks-arxiv-pdfs-into-obsidian-notes-google-notebooklm-podcasts-via-mcp-dg8" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">136 words</div>
+</article>
+</section>
+<section class="source" id="src-hackernews">
+<h2 class="source-title">Hacker News <span class="source-count">13 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>The past day on HackerNews was dominated by AI stories, from Claude helping a researcher discover a dwarf planet candidate to Anthropic&#x27;s reported breakthrough in theoretical cryptanalysis and a new technique for injecting backdoors into vision-language models by directly editing weights. Security made headlines with the discovery of a publicly accessible, unencrypted database containing nearly 2 billion credentials, while science and health coverage included a cyanobacterium adapting to simulated Martian conditions and Ozempic inadvertently boosting fertility in both men and women. Practical developer topics like the importance of regularly exercising failover systems and building self-hosted LLM agent farms also featured.</p>
+<p>過去一日 HackerNews 最多人討論嘅係 AI 相關話題，包括 Claude 幫人發現一颗矮行星候選、Anthropic 據報喺理論密碼學上有重大突破，仲有研究者用 LLM agent 直接改模型權重嚟植入後門。安全方面，一個公開可訪問嘅未加密數據庫被發現有接近 20 億組用戶憑證，係研究者職業生涯入面見過最大嘅。另外仲有藍細菌喺模擬火星環境下適應生存、Ozempic 意外令男女生育能力提高等科學同健康新聞。</p>
+</div>
+<article class="article" id="a-hackernews-0">
+<h3 class="article-title"><a href="#a-hackernews-0">Sudoku&#x27;s Hidden Rule</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://cyrusjavan.com/posts/solving-with-uniqueness/" rel="noopener" target="_blank">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></span><span class="meta-date">📅 2026-11-30 11:49 UTC+8</span><span class="meta-pts">▲ 110 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50695539">HN discussion</a></span></div>
+<div class="article-body"><p>The article explores the concept of &quot;uniqueness&quot; in Sudoku — the unstated assumption that a valid puzzle has exactly one solution — and how it gives rise to advanced solving techniques like Unique Rectangles and Bivalue Universal Graves. By recognizing that certain &quot;deadly patterns&quot; would create multiple solutions and therefore cannot exist in a valid puzzle, solvers can deduce additional constraints and make progress beyond the basic rules. The author argues that using these uniqueness-based techniques is logically satisfying and does not diminish the solving experience.</p>
+<p>呢篇文章講緊數獨入面一個未明言嘅規則，就係「唯一性」——一個有效嘅數獨題一定有且只有一個答案。基於呢個假設，解題者可以識別出所謂「致命模式」，例如 Unique Rectangle 同 Bivalue Universal Grave，因為呢啲模式會令題目出現多個答案，所以喺有效嘅題目入面絕對唔會出現，咁就可以推斷出額外嘅線索。作者覺得用呢啲技巧邏輯上好有趣，並唔會減低解題嘅樂趣。</p>
+<p><a class="read-more" href="https://cyrusjavan.com/posts/solving-with-uniqueness/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">97 words</div>
+</article>
+<article class="article" id="a-hackernews-1">
+<h3 class="article-title"><a href="#a-hackernews-1">Lessons from Charlie Munger&#x27;s Harvard School Commencement Speech</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.umr.io/blog/charlie-munger-harvard-speech" rel="noopener" target="_blank">https://www.umr.io/blog/charlie-munger-harvard-speech</a></span><span class="meta-date">📅 2026-11-30 09:40 UTC+8</span><span class="meta-pts">▲ 53 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50694650">HN discussion</a></span></div>
+<div class="article-body"><p>Charlie Munger&#x27;s Harvard School commencement speech distills a lifetime of wisdom into a set of practical life principles, emphasizing reliability, emotional discipline, and the power of inversion in decision-making. The core message is that long-term success and personal fulfillment come not from chasing quick fixes or letting negative emotions dictate your path, but from consistent character, learning from others&#x27; mistakes, and deliberately avoiding the routes that lead to failure. These lessons matter because they offer a counterweight to the modern tendency toward impatience and self-deception.</p>
+<p>查理·蒙格喺哈佛學校嘅畢業演講入面，將佢一生嘅智慧濃縮成幾條實用嘅人生原則，強調可靠、情緒管理同埋逆向思考嘅重要性。核心信息係話，長遠嘅成功同人生滿足感唔係靠追求快捷方式或者畀負面情緒主導你嘅方向，而係靠穩固嘅品格、向他人嘅失敗學習，同埋刻意避開會導致失敗嘅路。呢啲教訓之所以重要，係因為佢哋為現代人普遍嘅急躁同自我欺騙提供咗一個對沖。</p>
+<p><a class="read-more" href="https://www.umr.io/blog/charlie-munger-harvard-speech" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">90 words</div>
+</article>
+<article class="article" id="a-hackernews-2">
+<h3 class="article-title"><a href="#a-hackernews-2">Ozempic indirectly boosts fertility, causing surprise pregnancies</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://health.clevelandclinic.org/ozempic-babies" rel="noopener" target="_blank">https://health.clevelandclinic.org/ozempic-babies</a></span><span class="meta-date">📅 2026-11-30 07:42 UTC+8</span><span class="meta-pts">▲ 125 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50693701">HN discussion</a></span></div>
+<div class="article-body"><p>GLP-1 agonist medications like Ozempic are inadvertently boosting fertility in both men and women, a phenomenon dubbed &quot;Ozempic babies&quot; on social media, as weight loss, improved diabetes control, and hormonal regulation all contribute to increased reproductive potential. The drugs can also interfere with the absorption of hormonal birth control pills, raising the risk of unintended pregnancies, particularly during dosage titration. Because the safety of these medications during pregnancy remains unproven, doctors recommend a washout period before conceiving and advise patients to use backup contraception while on treatment.</p>
+<p>GLP-1 受體激動劑（例如 Ozempic）竟然會間接提升男同女嘅生育能力，社交媒體上甚至出現咗「Ozempic 寶寶」呢個詞，因為減重、血糖控制改善同荷爾蒙調節都會令受孕機會增加。呢類藥物亦會影響荷爾蒙避孕藥嘅吸收，令意外懷孕嘅風險上升，特別係喺加量嗰幾星期。由於目前仲未確定呢類藥物喺懷孕期間係咪安全，醫生建議想受孕嘅人應該先停藥一段時間，而唔想懷孕嘅人則要額外使用避孕措施。</p>
+<p><a class="read-more" href="https://health.clevelandclinic.org/ozempic-babies" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">95 words</div>
+</article>
+<article class="article" id="a-hackernews-3">
+<h3 class="article-title"><a href="#a-hackernews-3">Claude and I found a dwarf planet candidate</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" rel="noopener" target="_blank">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a></span><span class="meta-date">📅 2026-11-30 07:39 UTC+8</span><span class="meta-pts">▲ 286 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50693649">HN discussion</a></span></div>
+<div class="article-body"><p>Joshua Wolk and the AI model Claude identified a dwarf planet candidate roughly 590 kilometers wide, making it the approximately 50th largest known object in the solar system. The object, first spotted in the Rubin Observatory&#x27;s 2025 data, was confirmed through 13 archival images spanning 2013 to 2019, yielding a 12-year orbital track that fits a single orbit to within 0.08 arcseconds. Now filed with the Minor Planet Center and awaiting an official designation, the discovery marks a milestone in AI-assisted astronomy and is expected to be followed by further announcements from the team.</p>
+<p>Joshua Wolk 同 AI 模型 Claude 一齊發現咗一個大概 590 公里闊嘅矮行星候選體，佢係我哋太陽系入面第 50 大嘅已知天體。呢個物體最早喺 Rubin 天文台 2025 年嘅數據入面搵到，之後透過 2013 到 2019 年嘅 13 張舊相確認咗佢嘅軌道，12 年嘅軌跡同一條軌道吻合到 0.08 角秒以內。呢個發現已經提交咗俾小行星中心，仲未命名，亦都係 AI 輔助天文學嘅一個里程碑。</p>
+<p><a class="read-more" href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">124 words</div>
+</article>
+<article class="article" id="a-hackernews-4">
+<h3 class="article-title"><a href="#a-hackernews-4">Self-hosted software development factory</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/" rel="noopener" target="_blank">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></span><span class="meta-date">📅 2026-11-30 07:36 UTC+8</span><span class="meta-pts">▲ 123 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50693617">HN discussion</a></span></div>
+<div class="article-body"><p>Recently, I have described my
+vibe-coding setup
+, and I mentioned there how my MacBook is getting warmer and no longer holding the battery, now that I run a bunch of VMs on it.
+In that article, I said that it would be cool to buy a machine that will be at home, to which I can VPN from my laptop and monitor my army or LLM agents who do the work for me 24/7.
+Well, I’m glad to say that I have achieved that.
+In this article I would like to describe what have I made, and how it works.
+With the advent of AI summarization tools, I believe that not many humans will read this, so I guess my main reason for writing this to try to understand myself what have I done and how it works, but also inspire others who still like to read human generated content, to perhaps experiment.
+AI is great for doing risky experiments, but at the same time I do see the downsides in the fact that people no longer consume human written content, and every blog post is scraped a thousand times, shredded into tokens, and fed back to users through “AI Overview”.
+You can check out my other blog post about my AI bipolar disorder:
+I think I have AIpolar disorder
+.
+Lastly, this article will be split into sections that build from the ground up, starting with hardware, moving to networking, virtualization, software, and harness.
+Feel free to skip/skim any section that is not relevant or interesting for you.
+Enjoy your reading.
+Goals and motivation
+#
+As I said earlier, my main goal was to get work off my laptop into an always-on machine at home to which I can VPN from anywhere.
+This machine would run virtual machines (a VM per project) which will run agentic harnesses like Claude code (with an option to expand to more harnesses).
+Everything needs to be as isolated as possible, and easy to recreate in case of a VM killed by misbehaving.
+This means zero setup by hand, and as much automation as possible.
+On top of that, every service I use needs to be self-hosted.
+No dependency on public services, no subscriptions.
+Aside for custom harness and control, there should be no custom app, and the setup should reuse existing services as much as possible.
+There are many various control panels for agents developed by various people.
+I explicitly decided against using these because they are most likely vibe-coded or VC-funded.
+I had the time, and my own vibe-coding abilities, to create something that works for me, rather than building my workflow around a tool by some YouTube influencer.
+Hardware and virtualization
+#
+At the core of everything lays a refurbished Dell Optiplex Micro 7010 with 13th Gen Intel Core i5-13500T, and 32 GB of RAM.
+I tried to find i7, but couldn’t find any in the Micro chassis.
+And 32GB already costed me a hefty amount, so 64GB will have to wait for some time in the future.
+I wanted a Micro chassis because it’s small, quiet, and low on power consumption.
+It runs Proxmox as base OS.
+Since I already owned a Lenovo ThinkCentre Tiny, which also runs Proxmox, I opted for Proxmox datacenter manager to manage both hosts with
+pulse
+to monitor both.
+Networking
+#
+I had a long debate with myself whether I should put everything in one VLAN or separate services from dev machines, and ultimately decided on the latter.
+Every supporting service (git, CI/CD, and others; more on them in the next section) run in their own VLAN which is separated from the VLAN where dev machines run.
+There are tiny holes that allow dev machines to speak to the needed services, but ultimately, a rouge AI agent can’t scan the entire network and find management ports for my CI/CD services or something else.
+The worst a compromised VM/Agent can do is list all other VMs in its own VLAN, and maybe access the dev web version of whatever the dev machine is running.
+This complicated things a bit, especially around DNS and a bunch of holes in VLAN ACLs, but it is a cleaner separation.
+For your convenience, going further, I will call the VLAN that hosts services
+srv
+and the VLAN that runs the dev machines
+dev
+.
+Services
+#
+DNS and DHCP
+#
+First, I bought a domain.
+This allows me to get SSL certificates, and rids me of the necessity to remember a bunch of IPs.
+Then, inside
+srv
+VLAN I run
+Technitium
+which is a light DNS and DHCP server.
+Technitium is responsible for resolving internal domains, as well as creating a “Magic DNS” for each new dev machine.
+I wanted every new dev machine with a host name of
+host
+to get a domain under
+*.dev.[domain].net
+so it becomes
+[host].dev.[domain].net
+.
+Technitium is set up as the DHCP server for the
+dev
+VLAN.
+When a dev machine boots, it advertises its host name to Technitium, and it creates a DNS record for it.
+However, there is one problem with this approach.
+DHCP requests are broadcasts, and broadcasts can’t cross VLAN boundary.
+This is usually solved by a built-in DHCP relay on the Router, by mine does not have it, so I had to run a small
+LXC
+in
+dev
+to act as a relay.
+dnsmasq
+acts as the DHCP relay between
+dev
+and
+srv
+.
+Git and CI/CD
+#
+I self-host
+Forgejo
+as my git repository and UI.
+I also self-host the Forgejo runner that runs the jobs.
+The runner actually sits in a completely different VLAN, which is completely isolated from the rest of the VLANs (except for a tiny tiny hole to reach out to Forgejo instance to register itself).
+The reason I did it this way is that runner runs a bunch of code that is downloaded from the internet and package repositories.
+I didn’t want the risk of the runner getting compromised to risk the rest of my network.
+In Forgejo I use Forgejo actions (which are like GitHub Actions) in order to check my code.
+I used to run deploys via Forgejo actions as well, but this meant that Forgejo secrets had private SSH keys to production servers.
+main
+branch is always protected, and deploys happen only from
+main
+(after I review and approve), but an agent running in a dev VM could still create a workflow that dumps all the secrets (including private SSH keys), and then forward it to whoever instructed it to do so.
+For this reason, I had to move deploys to
+Semaphore UI
+.
+Semaphore holds the private keys, and it only deploys using a custom deploy script, from a webhook from Forgejo run that finished in
+main
+.
+Since agents can’t push to
+main
+, and everything that goes into
+main
+is reviewed and approved by me, agents do not have access to secrets in Semaphore.
+They can still slip a poisoned code that gets built into an artifact and deployed, but oh well…
+The world is far from perfect.
+Secrets and environment variables
+#
+Last, but not least, are API keys and anything else that the agent should not have access to.
+I opted to running
+agent-vault
+by Infisical to act as a proxy that hold the API keys and other secrets, so agents never have access to them.
+During the initial set up (more on that later), I create and populate a vault for each dev VM with the relevant secrets, and set up the CA certificates on the machine, so everything will trust the proxy.
+Standalone
+agent-vault
+is no longer the recommended way to use it, and Infisical are pushing you towards using their platform.
+I think my next step will be to ditch
+agent-vault
+in favor of a wrapper around
+mtimproxy
+.
+It’s important to note that
+agent-vault
+is its own LXC container, in a
+srv
+VLAN.
+This means that agents can’t bypass it.
+They can decide to ignore it, but the requests would simply fail as the dev VM never holds any API keys or secrets.
+Control center and VM provisioning
+#
+As I said earlier, VMs are some-what disposable.
+If they get corrupted or hijacked, I should be able to just destroy them and re-create with as little hassle as possible.
+This means their creation needs to be configured in code.
+For the initial VM provisioning I used
+cloud-init
+from a template in Proxmox, and for further provisioning I used
+Ansible
+.
+I also wrote a small control program called
+kamino
+which orchestrates the
+cloud-init
+and
+ansible
+calls.
+An interactive CLI prompt that runs on my Mac, asks me for the Proxmox host, VM size, and using an admi</p>
+<p><a class="read-more" href="https://kudmitry.com/articles/self-hosted-software-development-factory/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">1461 words</div>
+</article>
+<article class="article" id="a-hackernews-5">
+<h3 class="article-title"><a href="#a-hackernews-5">Cyanobacterium can adapt to simulated Martian conditions</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/" rel="noopener" target="_blank">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></span><span class="meta-date">📅 2026-11-30 07:36 UTC+8</span><span class="meta-pts">▲ 77 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50693623">HN discussion</a></span></div>
+<div class="article-body"><p>Share on Facebook
+Share on Twitter
+Share on Linkedin
+Share on Reddit
+Share on Telegram
+A laboratory investigation into biological life-support systems has demonstrated that the cyanobacterium Synechococcus nidulans CCALA 188 can survive and adapt to simulated Martian conditions while substantially altering its biochemical profile and membrane lipid composition. The experimental study, conducted by researchers Mattia Casula, Giacomo Fais, Agnieszka Sidorowicz, Pierluigi Caboni, Giacomo Cao, and Alessandro Concas, evaluated the physiological viability of cultivating this photosynthetic microorganism using local resource analogs. By exposing the culture to a specialized growth broth formulated from simulated Martian regolith leachate and synthetic human urine under a pressurized atmosphere of pure carbon dioxide, the team sought to address the critical biological challenges of deep-space exploration. Their findings reveal that while extreme atmospheric conditions impose acute physiological stress and alter macromolecular yields, the strain demonstrates notable metabolic flexibility, channeling fixed carbon into energetic lipids and functional structural membrane components that could provide nutritional and metabolic value for future astronauts.
+Long-term human space exploration and potential planetary colonization face severe logistical hurdles due to the unsustainable financial cost and physical payload mass required to transport all life-sustaining provisions directly from Earth. To achieve operational self-sufficiency on Mars, mission architectures rely on the paradigm of in situ resource utilization, which seeks to harness native planetary feedstocks rather than imported materials. Existing physicochemical technologies deployed for resource exploitation can generate water, breathable oxygen, and rocket propellants from atmospheric gases and regolith minerals, yet these non-biological installations cannot synthesize complex biological products such as edible food, nutritional supplements, or medical countermeasures. To bridge this critical gap, biological in situ resource utilization systems integrate photosynthetic microbes into regenerative closed loops. In these conceptual frameworks, microalgae and cyanobacteria act as living chemical converters that absorb astronaut metabolic waste products, fix atmospheric gases, and extract mineral elements from planetary soil to produce edible biomass and supplementary oxygen.
+The experimental configuration deployed by the research team was specifically designed to simulate the physical and environmental parameters that would occur within a pressurized, temperature-regulated greenhouse dome on the surface of Mars. The physical setup comprised sealed, transparent cultivation vessels continuously illuminated by artificial lighting at an intensity of one hundred micromoles of photons per square meter per second, operating on an alternating schedule of twelve hours of light and twelve hours of darkness. Culture vessels were maintained at a controlled thermal regime of twenty degrees Celsius with continuous mechanical agitation on orbital shakers. Within these closed glass chambers, two distinct atmospheric environments were evaluated: standard ambient air at one atmosphere of pressure, serving as a baseline reference, and a continuous stream of pure gaseous carbon dioxide intended to mimic the gas stream produced by pressurizing the native Martian atmosphere.
+To provide essential mineral nutrients without relying entirely on synthetic Earth-based broths, the investigators formulated a specialized growth substrate termed Martian medium. The mineral fraction was generated by leaching fifty grams of the certified planetary soil analog JSC MARS-1, ground to particles smaller than one millimeter in diameter, in five hundred milliliters of ultrapure water at an initial neutral pH for twenty-four hours before rigorous filtration. This mineral-rich leachate was subsequently combined in an equal volume ratio with synthetic human urine that had undergone a ten-fold aqueous dilution. Following thermal sterilization at one hundred twenty-one degrees Celsius for fifteen minutes, the resulting broth provided essential macro-nutrients and dissolved trace metals. During experimental trials, cultures were grown in either conventional Z-medium or an experimental mixture where forty percent of the standard volume was replaced with the prepared Martian medium.
+Monitoring of the growth kinetics revealed distinct adaptive dynamics between the tested atmospheric regimes and nutrient formulations over a fourteen-day cultivation timeline. In cultures maintained under ambient atmospheric air, replacing forty percent of the conventional nutrient solution with Martian medium did not hinder cellular proliferation; instead, it induced a measurable enhancement in cumulative biomass concentration, sustaining an exponential specific growth rate of approximately 0.018 per hour. Conversely, introducing a continuous inflow of pure carbon dioxide triggered an immediate and drastic acidification of the liquid broth due to the extensive chemical dissolution of carbonic acid. This pronounced pH drop initially suppressed optical density during the first six days of cultivation, reflecting enzyme inhibition and cellular stasis. However, following this initial latency phase, the cells adapted to the acid stress, re-initiating photosynthetic activity, elevating medium pH, and eventually restoring biomass concentrations back to initial baseline levels.
+Quantitative biochemical analysis of the harvested biomass demonstrated that the macromolecular profile of Synechococcus nidulans responds dramatically to atmospheric composition while remaining remarkably resilient to medium substitution. Under standard growth conditions, the dry cellular biomass was dominated by soluble proteins comprising roughly forty percent of total weight, followed by carbohydrates at fifteen to twenty percent and crude lipids accounting for seven to eight percent. Substituting forty percent of the medium with Martian regolith leachate and synthetic urine caused no statistically significant disruption to this fundamental distribution. In sharp contrast, exposure to a continuous pure carbon dioxide atmosphere triggered a substantial, statistically verified reduction in total cellular proteins and carbohydrate pools, accompanied by a marked relative increase in total lipid accumulation as metabolic resources were redirected away from standard cellular expansion toward secondary energy storage.
+Assessment of the cellular radical scavenging capacity via the Trolox equivalent antioxidant capacity assay revealed striking differences in biological protection mechanisms across the diverse experimental treatments. Under ambient air conditions, the biomass yielded robust antioxidant ratings ranging between fifteen and twenty millimoles of Trolox equivalents per kilogram of dry material. Notably, the integration of forty percent Martian medium in air-grown cultures stimulated a thirty-three percent increase in overall antioxidant potency compared to pure Z-medium, an effect the authors attribute to adaptive upregulation of antioxidant pathways triggered by the high salinity and trace heavy metal content present within the regolith leachate. However, cultures grown under pure carbon dioxide exhibited a marked decrease in total antioxidant activity, falling to ranges between eight and eleven millimoles per kilogram, likely reflecting suppressed reactive oxygen species generation caused by reduced photosynthetic electron transport under low pH conditions.
+Spectrophotometric quantification of photosynthetic pigment pools further underscored the metabolic suppression imposed by an unbuffered, pure carbon dioxide atmosphere.  The incorporation of Martian medium under ambient air caused subtle, non-significant shifts in pigment proportions, maintaining robust concentrations of health-promoting carote</p>
+<p><a class="read-more" href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">1056 words</div>
+</article>
+<article class="article" id="a-hackernews-6">
+<h3 class="article-title"><a href="#a-hackernews-6">Post-quantum encryption adoption</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://radar.cloudflare.com/post-quantum" rel="noopener" target="_blank">https://radar.cloudflare.com/post-quantum</a></span><span class="meta-date">📅 2026-11-30 07:31 UTC+8</span><span class="meta-pts">▲ 207 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50693569">HN discussion</a></span><span class="meta-warn">⚠ summary unavailable</span></div>
+<div class="article-body"></div>
+<div class="article-words">0 words</div>
+</article>
+<article class="article" id="a-hackernews-7">
+<h3 class="article-title"><a href="#a-hackernews-7">Banned from Google?</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://bannedfromgoogle.com/" rel="noopener" target="_blank">https://bannedfromgoogle.com/</a></span><span class="meta-date">📅 2026-11-30 07:02 UTC+8</span><span class="meta-pts">▲ 453 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50693315">HN discussion</a></span></div>
+<div class="article-body"><p>The article describes bannedfromgoogle, an independent guide that helps people whose Google accounts have been banned to migrate away from their dependencies on Google services. It provides step-by-step recovery and migration paths for 19 services, prioritizing identity-critical ones like Gmail, Google Authenticator, Chrome passwords, and Google Voice, since losing these can cascade into losing access to everything else. The site emphasizes that while filing an appeal is worthwhile, it is not a continuity plan, and urges users to audit their sign-ins, export their data, and reduce single-point-of-failure dependence on one Google account.</p>
+<p>呢篇文章介紹咗一個叫 bannedfromgoogle 嘅獨立網站，專門幫手嗰啲 Google 帳號被封嘅人點樣遷移開去。佢提供咗 19 項服務嘅逐步遷移指南，最優先處理嗰啲同身份認證有關嘅服務，例如 Gmail、Google Authenticator、Chrome 密碼同 Google Voice，因為一旦失去呢啲，可能會連帶失去其他所有帳號嘅存取權。網站強調投訴雖然值得做，但唔係一個持續性計劃，所以建議用戶審計自己嘅登入方式、備份資料，減少對單一 Google 帳號嘅依賴。</p>
+<p><a class="read-more" href="https://bannedfromgoogle.com/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">110 words</div>
+</article>
+<article class="article" id="a-hackernews-8">
+<h3 class="article-title"><a href="#a-hackernews-8">Anthropic has made a major breakthrough in theoretical cryptanalysis</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" rel="noopener" target="_blank">https://twitter.com/AndrewCurran_/status/2127127873802911864</a></span><span class="meta-date">📅 2026-11-30 03:54 UTC+8</span><span class="meta-pts">▲ 376 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50691466">HN discussion</a></span></div>
+<div class="article-body"><p>Anthropic has reportedly achieved a major breakthrough in theoretical cryptanalysis, presenting results at a closed-door MIT workshop on November 17, 2026, which promptly led to the formation of a new 21-member Cryptography Incident Review Group. The advance, likely involving lattice-based cryptanalysis, is believed to shift the theoretical state of the art without yet enabling practical attacks on deployed systems, but it signals that current cryptographic assumptions may not survive the capabilities of advanced AI. A formal statement from the group is expected imminently, and the author warns that all existing cryptographic systems will eventually be broken.</p>
+<p>Anthropic 據報喺理論密碼學方面有咗一個重大突破，11月17號喺 MIT 一個封閉式工作坊上面咗結果，之後即刻組成咗一個新嘅21人密碼學事件審查組。呢個突破大概率同格點密碼分析有關，雖然暫時未能夠對現有系統發動實際攻擊，但已經顯示出我哋而家依賴嘅密碼學假設未必能夠抵擋住先進 AI 嘅能力。作者警告話所有現有密碼系統遲早都會被破解，正式聲明預計好快就會出。</p>
+<p><a class="read-more" href="https://twitter.com/AndrewCurran_/status/2127127873802911864" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">106 words</div>
+</article>
+<article class="article" id="a-hackernews-9">
+<h3 class="article-title"><a href="#a-hackernews-9">Why I can&#x27;t sell you a €1 email inbox</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" rel="noopener" target="_blank">https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</a></span><span class="meta-date">📅 2026-11-30 02:35 UTC+8</span><span class="meta-pts">▲ 762 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50690685">HN discussion</a></span><span class="meta-warn">⚠ summary unavailable</span></div>
+<div class="article-body"></div>
+<div class="article-words">0 words</div>
+</article>
+<article class="article" id="a-hackernews-10">
+<h3 class="article-title"><a href="#a-hackernews-10">Nearly 2B credentials exposed in a publicly accessible database</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.expressvpn.com/research/2billion-credentials-exposed" rel="noopener" target="_blank">https://www.expressvpn.com/research/2billion-credentials-exposed</a></span><span class="meta-date">📅 2026-11-30 01:26 UTC+8</span><span class="meta-pts">▲ 227 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50690043">HN discussion</a></span></div>
+<div class="article-body"><p>Security researcher Jeremiah Fowler discovered a publicly accessible, unencrypted database containing approximately 2 billion credentials, including email addresses, passwords, session tokens, browser cookies, and device information — the largest credential collection he has encountered in his career. The database, segmented by country and containing thousands of Tor .onion addresses, appears to have originated from an illicit underground marketplace or possibly a legitimate research operation, though its true purpose remains unknown. The exposure puts users at risk across virtually every type of online service, from banking and email to government portals, as the detailed malware logs could give attackers a comprehensive profile of each victim&#x27;s digital life.</p>
+<p>安全研究员Jeremiah Fowler发现咗一个完全公开、冇加密嘅数据库，入面有大约20亿组凭证，包括电邮、密码、session token、浏览器cookie同设备资料，系佢做研究以来见过最大规模嘅凭证泄露。呢个数据库按国家分类，仲有几千个Tor暗网地址，来源可能系地下黑市亦可能系合法研究用途，但到而家都未有人确认过。呢次事件影响范围好广，由银行、电邮到政府网站几乎所有网上服务都涉及，因为入面嘅恶意软件日志可以俾攻击者全面掌握每个受害者嘅数码生活。</p>
+<p><a class="read-more" href="https://www.expressvpn.com/research/2billion-credentials-exposed" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">113 words</div>
+</article>
+<article class="article" id="a-hackernews-11">
+<h3 class="article-title"><a href="#a-hackernews-11">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://arxiv.org/abs/2611.27425" rel="noopener" target="_blank">https://arxiv.org/abs/2611.27425</a></span><span class="meta-date">📅 2026-11-30 01:12 UTC+8</span><span class="meta-pts">▲ 219 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50689903">HN discussion</a></span></div>
+<div class="article-body"><p>Researchers have demonstrated a technique called TrojanMaxxing that uses large language model agents to directly inspect and edit the weights of vision-language models, injecting backdoors without any traditional training or gradient-based optimization. By simply prompting agents such as Claude Opus 5.5 to examine model weights and apply targeted edits, the method achieves attack success rates of 93–100% on content moderation and 78–100% on OCR tasks while preserving normal model performance. The finding raises significant security concerns, as it shows that backdooring AI models can be accomplished in a single, training-free step merely by asking an AI agent to do so.</p>
+<p>研究者展示咗一個叫 TrojanMaxxing 嘅新方法，利用大型語言模型 agent 直接去編輯視覺語言模型嘅權重，完全唔使傳統訓練或者優化就可以植入後門。只係簡單 prompts 類似 Claude Opus 5.5 嘅 agent 去檢查模型權重同埋做針對性修改，呢個方法喺內容審核上達到 93%–100% 嘅攻擊成功率，喺 OCR 任務上達到 78%–100%，同時保持模型正常表現。呢個發現令人關注，因為佢證明咗只係「問 AI agent 去做」就可以一步完成後門植入，完全唔使訓練。</p>
+<p><a class="read-more" href="https://arxiv.org/abs/2611.27425" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">125 words</div>
+</article>
+<article class="article" id="a-hackernews-12">
+<h3 class="article-title"><a href="#a-hackernews-12">If you want failover to work well, use it often</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://bencane.com/posts/2026-11-25-failover-often/" rel="noopener" target="_blank">https://bencane.com/posts/2026-11-25-failover-often/</a></span><span class="meta-date">📅 2026-11-30 01:02 UTC+8</span><span class="meta-pts">▲ 370 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50689816">HN discussion</a></span></div>
+<div class="article-body"><p>The article argues that failover systems only work reliably if they are exercised frequently, because idle environments can develop stale connections, expired credentials, and other hidden problems that routine health checks miss. Rather than treating failover as an emergency-only procedure, teams should incorporate it into their normal deployment workflow, which builds familiarity, drives automation, and surfaces architectural weaknesses while there is still time to fix them.</p>
+<p>Failover 系統如果唔係經常用，就算 health check 顯示正常，都可能因為 idle 咗好耐而出現連接過期、憑證失效呢啲隱藏問題。文章建議將 failover 融入日常部署流程，咁樣團隊會越用越熟、越有動力去自動化，而且可以喺平時就發現架構上嘅弱點，而唔係等到緊急情況先至發現問題就太遲了。</p>
+<p><a class="read-more" href="https://bencane.com/posts/2026-11-25-failover-often/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">79 words</div>
+</article>
+</section>
+<section class="source" id="src-simonwillison">
+<h2 class="source-title">Simon Willison <span class="source-count">2 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>Simon Willison appeared on Lenny Rachitsky&#x27;s podcast to discuss how the widespread adoption of coding agents has transformed software engineering, arguing that while the mechanical act of typing code is fading, deeper skills like judgment, trade-off analysis, and ensuring performance and security remain essential. He also released sqlite-utils 4.2.2, a substantial bugfix update to his widely used Python tool for manipulating SQLite databases, incorporating contributions from over a dozen community members.</p>
+<p>Simon Willison 上咗 Lenny Rachitsky 嘅 podcast 傾 coding agent 點樣改變咗軟件工程，佢覺得雖然打代碼呢個機械性工作正在淡出，但判斷要建乜、衡量取捨、確保性能同安全呢啲深度技能仍然好重要。另外佢仲發布咗 sqlite-utils 4.2.2，係佢個 Python 工具嘅一個大 bugfix 版本，收錄咗十幾位社區成員嘅貢獻。</p>
+</div>
+<article class="article" id="a-simonwillison-0">
+<h3 class="article-title"><a href="#a-simonwillison-0">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" rel="noopener" target="_blank">https://simonwillison.net/2026/Nov/29/lennys-podcast/</a></span><span class="meta-date">📅 2026-11-30 07:58 UTC+8</span></div>
+<div class="article-body"><p>Simon Willison&#x27;s second appearance on Lenny Rachitsky&#x27;s podcast explores how the widespread adoption of coding agents has transformed software engineering over the past year. He argues that while the mechanical act of typing code is fading, the deeper engineering skills—judging what to build, weighing trade-offs, ensuring performance and security—remain essential and are precisely what enable engineers to leverage AI tools effectively. The episode also covers topics ranging from prompt injection risks to predictions for 2027, confirming that half of engineers now write 95% of their code with AI assistance.</p>
+<p>Simon Willison 第二次上 Lenny Rachitsky 嘅 podcast，傾咗過去一年 coding agents 點樣改變咗軟件工程師呢行。佢話雖然打代碼呢樣技能正在消失，但係判斷做乜、點權衡取捨、確保效能同安全呢啲工程能力先係真正重要嘅，亦都正係呢啲能力令工程師可以高效咁用 AI 工具。節目仲傾咗好多話題，包括 prompt injection 風險、2027 年預測，仲確認咗而家已經有半數工程師用 AI 寫 95% 嘅代碼。</p>
+<p><a class="read-more" href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">113 words</div>
+</article>
+<article class="article" id="a-simonwillison-1">
+<h3 class="article-title"><a href="#a-simonwillison-1">sqlite-utils 4.2.2</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/" rel="noopener" target="_blank">https://simonwillison.net/2026/Nov/29/sqlite-utils/</a></span><span class="meta-date">📅 2026-11-30 06:28 UTC+8</span></div>
+<div class="article-body"><p>sqlite-utils 4.2.2 is a substantial bugfix release of Simon Willison&#x27;s Python CLI tool and library for manipulating SQLite databases. The update incorporates contributions from over a dozen community members and addresses a range of issues in the tool. It matters because sqlite-utils is a widely relied-upon utility for database exploration and data manipulation in the Python ecosystem.</p>
+<p>sqlite-utils 4.2.2 係 Simon Willison 出嘅一個相當大嘅 bugfix 版本，呢個工具係用 Python 寫嘅，專門用嚟操作 SQLite 數據庫。呢次更新有十幾個社區成員貢獻咗代碼，修復咗唔少問題。sqlite-utils 係好多人依賴嘅數據操作工具，所以呢個更新對用戶嚟講係有實際意義嘅。</p>
+<p><a class="read-more" href="https://simonwillison.net/2026/Nov/29/sqlite-utils/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">74 words</div>
+</article>
+</section>
+<section class="source" id="src-techcrunchai">
+<h2 class="source-title">TechCrunch AI <span class="source-count">3 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>TechCrunchAI covered the push to embed technology directly onto the human body, with Xpanceo developing smart contact lenses that combine AR display and health monitoring, and Grapheal creating graphene-based smart bandages for real-time wound tracking. The outlet also reported on a New York hedge fund manager who was banned from dating apps after secretly recording his dates with an AI transcription tool and uploading the transcripts to a chatbot for feedback, sparking debate over AI and consent. Meanwhile, Indian AI startup Rocket, a competitor to Lovable and Replit in the vibe-coding space, announced it is shutting down on December 31 after investors canceled a planned funding round.</p>
+<p>TechCrunchAI 報道咗智能健康科技點樣貼近人體，Xpanceo 開發緊結合AR顯示同健康監測嘅智能隐形眼鏡，Grapheal 則做緊用石墨烯實時監測傷口嘅智能繃帶。另外，一名紐約對沖基金經理因為用AI轉錄App偷錄同女伴嘅對話再上傳俾chatbot求評價，被dating app封號，引起對AI私隱問題嘅關注。印度AI startup Rocket，即係Lovable同Replit喺vibe-coding市場嘅競爭對手，宣布12月31號停業，因為共同創辦人健康出問題後投資人取消咗融資。</p>
+</div>
+<article class="article" id="a-techcrunchai-0">
+<h3 class="article-title"><a href="#a-techcrunchai-0">From smart contact lenses to smart bandages, tech is getting closer to the human body</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/" rel="noopener" target="_blank">https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</a></span><span class="meta-date">📅 2026-11-30 05:54 UTC+8</span></div>
+<div class="article-body"><p>Two startups, Xpanceo and Grapheal, are pushing wearable health technology beyond traditional devices by embedding electronics directly onto the human body — Xpanceo is developing smart contact lenses that combine AR display, health monitoring, and connectivity into a single lens, while Grapheal is creating graphene-based smart bandages that can monitor wounds in real time without being opened. Xpanceo, which reached unicorn status in 2025 at a $1.35 billion valuation, plans to unveil its first fully integrated prototype in early 2027, while Grapheal is exploring manufacturing in the Gulf region. The broader vision is that the human body itself could become a computing interface, though whether people will accept technology that close to their eyes and skin remains an open question.</p>
+<p>兩間初創公司 Xpanceo 同 Grapheal 正將可穿戴健康科技推向新境界，將電子元件直接貼喺人體上面——Xpanceo 開發智能隱形眼鏡，將 AR 顯示、健康監測同連接功能整合喺一副鏡片入面；Grapheal 則開發基於石墨烯嘅智能紗布，可以實時監測傷口狀態而唔使拆開。Xpanceo 喺 2025 年已經成為獨角獸，估值 13.5 億美元，計劃 2027 年初展示首個完整原型；Grapheal 則喺海灣地區探索生產機會。佢哋嘅共同願景係將人體本身變成一個計算界面，但人哋願唔願意將科技放得咁貼身，仍然係個未知數。</p>
+<p><a class="read-more" href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">141 words</div>
+</article>
+<article class="article" id="a-techcrunchai-1">
+<h3 class="article-title"><a href="#a-techcrunchai-1">Whatever you do with AI, don’t use it to secretly record your dates</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/" rel="noopener" target="_blank">https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</a></span><span class="meta-date">📅 2026-11-30 05:29 UTC+8</span></div>
+<div class="article-body"><p>A hedge fund manager in New York was revealed to have secretly recorded his dates using an AI transcription app, then uploaded the transcripts to a chatbot for feedback on his romantic performance. While the practice is technically legal under New York&#x27;s one-party consent law, his dates expressed shock and discomfort, and he was ultimately banned from Hinge and other Match Group apps. The story raises questions about where the line falls between legal AI-assisted self-improvement and invasive surveillance in personal relationships.</p>
+<p>一個紐約嘅對沖基金經理人，原來一直偷偷錄低自己約會嘅對話，再上傳俾 AI 去分析自己表現點。雖然喺紐約錄人唔使對方同意係合法，但佢啲約會對象知咗之後好嬲，話呢樣嘢好 creepy。最後佢仲被 Hinge 封咗個號，Tinder 都入唔到。</p>
+<p><a class="read-more" href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">93 words</div>
+</article>
+<article class="article" id="a-techcrunchai-2">
+<h3 class="article-title"><a href="#a-techcrunchai-2">Rocket, an Indian rival to Lovable and Replit, is shutting down</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" rel="noopener" target="_blank">https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</a></span><span class="meta-date">📅 2026-11-29 23:36 UTC+8</span></div>
+<div class="article-body"><p>Rocket, an Indian AI startup that competed with Lovable and Replit in the vibe-coding tools market, is shutting down on December 31 after investors canceled a planned funding round following co-founder and CEO Vishal Virani&#x27;s near-fatal heart ailment in late September. The Gujarat-based company, which had raised $25.2 million and claimed over 1.5 million users, was seeking $40 to $50 million at a $500 million valuation when due diligence reportedly surfaced revenue discrepancies, though the company disputed those claims. The shutdown underscores how fragile early-stage AI startups can be when they depend on a single founder and a continuous stream of outside capital.</p>
+<p>Rocket，間印度AI初創公司，之前同Lovable同Replit喺vibe-coding工具市場競爭，而家要喺12月31號正式收檔。佢哋原本想再融40到50百萬美金、估值5億，但係聯合創始人兼CEO Vishal Virani九月底心臟出咗大問題，投資者就取消咗融資輪次，公司資金只夠撐幾個月。呢間公司之前已經融咗2,520萬美金，聲稱有超過150萬用戶，但最後因為創辦人健康問題同資金斷鏈，只得以有序方式清盤，剩低嘅錢會分俾員工。</p>
+<p><a class="read-more" href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">110 words</div>
+</article>
+</section>
+<section class="source" id="src-verge">
+<h2 class="source-title">The Verge AI <span class="source-count">1 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>The Verge reported that Nvidia CEO Jensen Huang is scheduled to testify before Congress this week, facing a closed-door House session on Tuesday and a public Senate Banking Committee hearing on Thursday. Lawmakers from both parties are expected to question him about his relationship with a suspected Chinese spy and the company&#x27;s chip sales to intermediaries who may have smuggled them to China.</p>
+<p>The Verge 報道 Nvidia 行政總裁黃仁勳今個星期要喺國會作證，週二有密閉嘅眾議院聽證會，週四有公開嘅參議院銀行委員會聽證會。兩黨議員預計會就佢同一名疑似中國間諜嘅關係，以及公司將晶片賣俾可能走私去中國嘅中間商等問題向佢提問。</p>
+</div>
+<article class="article" id="a-verge-0">
+<h3 class="article-title"><a href="#a-verge-0">Jensen Huang scheduled to testify before Congress this week</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" rel="noopener" target="_blank">https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</a></span><span class="meta-date">📅 2026-11-30 05:43 UTC+8</span></div>
+<div class="article-body"><p>Nvidia CEO Jensen Huang is scheduled to testify before Congress this week, facing a closed-door House session on Tuesday and a public Senate Banking Committee hearing on Thursday. He is expected to be questioned about his relationship with a suspected Chinese spy and the company&#x27;s chip sales to intermediaries who may have smuggled them to China. Lawmakers from both parties have expressed skepticism about his reinstatement, making this a significant moment for AI policy and U.S.-China tech relations.</p>
+<p>英偉達CEO黃仁勳呢個星期要返美國國會做證，週二係密閉會議，週四先係參議院公開聽證會。佢預計要俾人問關於佢同一個疑似中國間諜嘅關係，同埋公司賣晶片俾中間商、可能走私去中國嘅事。兩黨議員對佢返嚟做CEO都有疑問，呢件事對AI政策同美中科技關係影響好大。</p>
+<p><a class="read-more" href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">83 words</div>
+</article>
+</section>
+<section class="source" id="src-hackernoon">
+<h2 class="source-title">HackerNoon <span class="source-count">12 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>HackerNoon&#x27;s coverage in the past 24 hours centered heavily on AI&#x27;s transformation of software development, with multiple pieces examining how AI coding assistants are making programming faster but potentially less intellectually rewarding, and how agent skills are turning models like Claude into capable data analysts. The $6.3 billion Binance hack dominated crypto coverage, exposing structural weaknesses in privileged access management, while a pre-registered benchmark tested whether open-source PII filters can reliably protect documents before they are sent to LLMs. Additional stories touched on observability contracts in CI/CD pipelines, the bullwhip effect in sales hiring, and a new on-chain insurance fund from Lune.fi.</p>
+<p>過去24小時 HackerNoon 嘅內容主要圍繞 AI 點樣改變軟件開發——有文章探討 AI 編碼助手令寫碼變快但可能減少咗程序員嘅滿足感，又有 TechBeat 介紹咗一套令 Claude 變身數據分析師嘅 agent skills。加密貨幣方面，Binance 被偷走 63 億美元嘅事件係焦點，揭示咗特權訪問管理嘅結構性問題；另外有一篇預註冊基準測試考察咗開源 PII 過濾器能否保護送咗去 LLM 嘅文件。其餘內容仲包括 CI/CD 入面嘅可觀測性合約、銷售招聘嘅牛鞭效應，同埋 Lune.fi 推出嘅鏈上保險基金。</p>
+</div>
+<article class="article" id="a-hackernoon-0">
+<h3 class="article-title"><a href="#a-hackernoon-0">152 Blog Posts To Learn About Cryptocurrency Trading</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/152-blog-posts-to-learn-about-cryptocurrency-trading" rel="noopener" target="_blank">https://hackernoon.com/152-blog-posts-to-learn-about-cryptocurrency-trading</a></span><span class="meta-date">📅 2026-11-30 05:00 UTC+8</span></div>
+<div class="article-body"><p>呢篇文章收集咗 HackerNoon 上面 152 篇最多人睇嘅加密貨幣交易博客文章，內容涵蓋咗由入門教學、交易策略到 AI 交易信號、自動交易機械人同市場分析框架等各種主題。呢個合集展示咗加密貨幣交易生態系統嘅廣闊面，由實用作法到投資理念同行業未來發展都有涉及。呢份資源對任何想深入了解加密貨幣交易嘅人都有幫助，由新手到資深交易者都可以搵到適合自己嘅內容。</p>
+<p>This article compiles 152 of the most reader-engaged blog posts on cryptocurrency trading from HackerNoon, covering topics that range from beginner guides and trading strategies to advanced tools like AI-powered signals, automated trading bots, and market analysis frameworks. The collection highlights the breadth of the crypto trading ecosystem, from practical how-to advice on wallets and exchanges to deeper discussions on investment philosophy and the industry&#x27;s future direction. It serves as a curated resource for anyone looking to build knowledge in crypto trading, with the tag sponsored by exchange BYDFi.</p>
+<p><a class="read-more" href="https://hackernoon.com/152-blog-posts-to-learn-about-cryptocurrency-trading" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">100 words</div>
+</article>
+<article class="article" id="a-hackernoon-1">
+<h3 class="article-title"><a href="#a-hackernoon-1">What I Miss About Writing Code by Hand</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/what-i-miss-about-writing-code-by-hand" rel="noopener" target="_blank">https://hackernoon.com/what-i-miss-about-writing-code-by-hand</a></span><span class="meta-date">📅 2026-11-30 01:03 UTC+8</span></div>
+<div class="article-body"><p>The author reflects on how AI-assisted coding has transformed their daily work, trading the quiet, meditative stretches of hand-writing code for a faster but more cognitively demanding process of reviewing machine-generated output. While AI agents can produce a day&#x27;s worth of code in minutes and sometimes outperform the author at tracing subtle bugs, the author misses the deep familiarity that comes from building things stone by stone and the simple ownership of saying &quot;I figured it out.&quot; The piece ultimately captures the tension between the speed of the excavator and the need to climb down and check on the flowers.</p>
+<p>作者分享咗用AI寫code之後嘅感受，以前手寫code嗰陣可以放首album慢慢寫，而家AI幾分鐘就搞掂一日嘅工作量，但之後要逐行讀返嚟，反而更費腦。AI有時真係好叻，例如搵到一個連作者自己都搞唔明嘅bug，但有時又會靜靜地改咗你嘅設計而唔會話你知。作者最怀念嘅係嗰種「我搞掂咗」嘅歸屬感，同埋慢慢了解自己建咗乜嘢嘅過程。</p>
+<p><a class="read-more" href="https://hackernoon.com/what-i-miss-about-writing-code-by-hand" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">105 words</div>
+</article>
+<article class="article" id="a-hackernoon-2">
+<h3 class="article-title"><a href="#a-hackernoon-2">AI Is Making Programming Faster but Potentially Less Rewarding</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/ai-is-making-programming-faster-but-potentially-less-rewarding" rel="noopener" target="_blank">https://hackernoon.com/ai-is-making-programming-faster-but-potentially-less-rewarding</a></span><span class="meta-date">📅 2026-11-30 00:53 UTC+8</span></div>
+<div class="article-body"><p>AI coding assistants dramatically speed up problem-solving but fundamentally alter the feedback loop that once made programming rewarding, as the struggle and uncertainty that produced dopamine-driven satisfaction are replaced by near-instant, predictable answers. Drawing on neuroscience concepts like reward prediction error and research on GPS over-reliance, the article argues that outsourcing cognitive work to AI may dull developers&#x27; expertise over time, shifting their role from author to reviewer. The piece raises the question of what we lose in the trade-off between speed and the deep, effortful understanding that builds true mastery.</p>
+<p>AI 編程助手令寫 code 快咗好多，但係同時打破咗以前令 programmer 有成就感嗰個 feedback loop，因為而家唔使再經歷掙扎同唔確定嘅過程，答案即刻就嚟，嗰種「終於解決咗」嘅快感就冇咗。文章引用咗神經科學入面 reward prediction error 嘅概念，同埋 GPS 依賴對空間記憶有負面影響嘅研究，推斷如果長期將認知工作外包俾 AI，developer 嘅專業能力可能會慢慢退化。開發者嘅角色正在由「寫 code 嘅人」變成「審 AI 輸出嘅人」，呢個轉變對整個行業嘅長期影響仲未可知。</p>
+<p><a class="read-more" href="https://hackernoon.com/ai-is-making-programming-faster-but-potentially-less-rewarding" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">115 words</div>
+</article>
+<article class="article" id="a-hackernoon-3">
+<h3 class="article-title"><a href="#a-hackernoon-3">The HackerNoon Newsletter: Can Open-Source PII Filters Protect Documents Sent to LLMs? (11/29/2026)</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/11-29-2026-newsletter" rel="noopener" target="_blank">https://hackernoon.com/11-29-2026-newsletter</a></span><span class="meta-date">📅 2026-11-30 00:02 UTC+8</span></div>
+<div class="article-body"><p>The HackerNoon newsletter for November 29, 2026 spotlights a pre-registered benchmark that tests five open-source PII scrubbers on 2,000 synthetic documents in Russian and UK English, alongside an open engine capable of restoring the redacted values. The piece addresses a pressing concern for organizations that need to protect sensitive personal data before sending documents to large language models. It also features a reproducible 100-seed test examining how missing asset evidence affects vulnerability queues and remediation decisions.</p>
+<p>HackerNoon 11 月 29 日嘅 newsletter 重點介紹咗一個預先註冊嘅 benchmark，測試咗五個開源 PII 過濾工具喺 2,000 份俄文同英國英文合成文件上嘅表現，仲附帶一個可以還原數據嘅開源引擎。呢篇文針對嗰個好重要嘅問題，就係點樣先可以喺將文件送俾 LLM 之前保護到個人隱私數據。另外仲有一篇 100-seed 測試，研究缺少資產數據點樣影響漏洞隊列同修復決定。</p>
+<p><a class="read-more" href="https://hackernoon.com/11-29-2026-newsletter" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">96 words</div>
+</article>
+<article class="article" id="a-hackernoon-4">
+<h3 class="article-title"><a href="#a-hackernoon-4">What Missing Asset Data Does to a Vulnerability Queue: Lessons from a 100-Seed Test</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/what-missing-asset-data-does-to-a-vulnerability-queue-lessons-from-a-100-seed-test" rel="noopener" target="_blank">https://hackernoon.com/what-missing-asset-data-does-to-a-vulnerability-queue-lessons-from-a-100-seed-test</a></span><span class="meta-date">📅 2026-11-30 00:00 UTC+8</span></div>
+<div class="article-body"><p>呢篇受控模擬測試用50條真實CVE記錄展示咗資產數據缺失點樣嚴重打亂漏洞優先隊列，平均只有5.28條原本排喺前十位嘅記錄得以保留，而29.22條記錄需要驗證先可以分配修復決定。核心啟示係漏洞管理流程需要一個專門嘅證據收集隊列同修復隊列並行運作，因為公開威脅評分高並唔代表本地資產確實受影響。呢點好重要，因為如果組織將公開威脅情報同本地暴露程度混為一談，就有風險喺應該先確認產品有冇存在嘅時候直接當做補丁指令去執行。</p>
+<p>A controlled simulation using 50 real CVE records demonstrates that incomplete asset data severely disrupts vulnerability prioritization queues, with an average of only 5.28 of the original top ten entries retained and 29.22 records requiring verification before a remediation decision could be assigned. The core lesson is that vulnerability management workflows need a dedicated evidence-gathering queue running alongside their remediation queue, because a high public threat score does not confirm that a local asset is actually affected or reachable. This matters because organizations that conflate public threat intelligence with local exposure risk issuing patch instructions when the defensible next step is simply establishing whether the affected product exists in their environment.&lt;|im_end|&gt;</p>
+<p><a class="read-more" href="https://hackernoon.com/what-missing-asset-data-does-to-a-vulnerability-queue-lessons-from-a-100-seed-test" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">116 words</div>
+</article>
+<article class="article" id="a-hackernoon-5">
+<h3 class="article-title"><a href="#a-hackernoon-5">Enforcing Observability Contracts in CI/CD With Open Policy Agent</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/enforcing-observability-contracts-in-cicd-with-open-policy-agent" rel="noopener" target="_blank">https://hackernoon.com/enforcing-observability-contracts-in-cicd-with-open-policy-agent</a></span><span class="meta-date">📅 2026-11-29 23:50 UTC+8</span></div>
+<div class="article-body"><p>A production incident in which a refactored service silently lost all telemetry — causing six hours of undetected webhook failures — led the team to build a CI/CD gate that treats observability as a merge contract. The solution pairs a lightweight TypeScript AST extractor, which scans every handler and queue worker for trace spans and error counters, with an Open Policy Agent Rego policy that blocks any merge where a handler ships without the required instrumentation. This approach matters because traditional unit tests and code coverage metrics are completely blind to missing telemetry, and relying on engineers to manually verify observability during code review is not sustainable at scale.</p>
+<p>我哋之前有一次上線，一個 service 因為 refactor 之後忘記加 telemetry，結果六個鐘先發現有問題，因為 dashboard 完全冇數據。所以團隊就搞咗一個 CI gate，用 TypeScript AST 去 scan 每個 handler 有冇 trace span 同 error counter，再用 OPA 嘅 Rego policy 去 block 任何缺少 instrumentation 嘅 merge。呢個做法重要嘅原因係，傳統嘅 unit test 同 code coverage 完全攔唔到呢種問題，而靠工程師人手 check 又唔實際。</p>
+<p><a class="read-more" href="https://hackernoon.com/enforcing-observability-contracts-in-cicd-with-open-policy-agent" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">153 words</div>
+</article>
+<article class="article" id="a-hackernoon-6">
+<h3 class="article-title"><a href="#a-hackernoon-6">307 Blog Posts To Learn About Cryptocurrency Top Story</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/307-blog-posts-to-learn-about-cryptocurrency-top-story" rel="noopener" target="_blank">https://hackernoon.com/307-blog-posts-to-learn-about-cryptocurrency-top-story</a></span><span class="meta-date">📅 2026-11-29 23:01 UTC+8</span></div>
+<div class="article-body"><p>This article compiles 307 of the most-read blog posts on cryptocurrency, ranked by reader engagement on HackerNoon. The collection spans topics from NFT minting and exchange comparisons to DeFi, blockchain scalability, and tokenomics, offering a broad overview of the crypto ecosystem. It serves as a one-stop resource for readers wanting to understand the key trends and debates shaping the industry.</p>
+<p>呢篇文章收錄咗307篇關於加密貨幣嘅博客文章，按照HackerNoon讀者互動數據排序。內容涵蓋NFT、交易所比較、DeFi、區塊鏈擴展性同代幣經濟學等主題。呢個合集為讀者提供咗一個了解加密貨幣行業主要趨勢同爭議嘅綜合資源。</p>
+<p><a class="read-more" href="https://hackernoon.com/307-blog-posts-to-learn-about-cryptocurrency-top-story" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">65 words</div>
+</article>
+<article class="article" id="a-hackernoon-7">
+<h3 class="article-title"><a href="#a-hackernoon-7">The TechBeat: 45 Agent Skills Turn Claude Into a Data Analyst That Writes SQL, Runs Stats and Builds Charts (11/29/2026)</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/11-29-2026-techbeat" rel="noopener" target="_blank">https://hackernoon.com/11-29-2026-techbeat</a></span><span class="meta-date">📅 2026-11-29 23:01 UTC+8</span></div>
+<div class="article-body"><p>HackerNoon 嘅 TechBeat 電子報喺 2026 年 11 月 29 日呢期重點介紹咗一套 45 個 agent skills，令 Claude 可以變身做數據分析師，識得用 Polars 載入數據、寫 SQL、揀啱嘅統計測試，仲可以出圖俾 stakeholder 睇。呢期仲涵蓋咗好多 AI 同科技熱點，包括本地 LLM、AI 意識、agent 工程，同埋一個影響咗 178 間機構嘅 Optimizely 惡意軟件事件。成期內容反映出 AI agent 工具正快速成熟，大家越來越注重點樣將呢啲系統用到實際工作流程入面。</p>
+<p><a class="read-more" href="https://hackernoon.com/11-29-2026-techbeat" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">37 words</div>
+</article>
+<article class="article" id="a-hackernoon-8">
+<h3 class="article-title"><a href="#a-hackernoon-8">The $6.3 Billion Binance Hack Exposes a Deeper Problem With Privileged Access</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/the-$63-billion-binance-hack-exposes-a-deeper-problem-with-privileged-access" rel="noopener" target="_blank">https://hackernoon.com/the-$63-billion-binance-hack-exposes-a-deeper-problem-with-privileged-access</a></span><span class="meta-date">📅 2026-11-29 21:47 UTC+8</span></div>
+<div class="article-body"><p>On October 29, 2026, Binance suffered the largest theft in cryptocurrency history when approximately $6.3 billion in assets were drained across ten blockchains in a matter of hours, an attack traced to a single compromised DevOps engineer&#x27;s laptop rather than any breach of the blockchain itself. The incident reveals a deeper structural problem: a technology designed to eliminate the need for trust in intermediaries has instead created a world where billions depend on the security of one work computer and the privileges granted to a single employee. The attack, linked by analysts to the North Korean group TraderTraitor, underscores that privileged access — not cryptographic weakness — remains the critical vulnerability in decentralized finance.</p>
+<p>2026年10月29號，Binance 被偷咗大約63億美元，係加密貨幣史上最大嘅盜竊案，而攻擊入口竟然只係一個 DevOps 工程師嘅工作電腦，根本冇駭入區塊鏈。呢件事暴露咗一個更深嘅問題：一個本來為咗令人唔使信任何人而發明嘅技術，最後反而要幾十億資金去信一部工作電腦同一個員工嘅權限。分析人士將呢次攻擊同北韓嘅 TraderTraitor 組織掛鉤，指出真正嘅弱點唔係加密技術，而係系統畀咗邊個權限去講「可以」。</p>
+<p><a class="read-more" href="https://hackernoon.com/the-$63-billion-binance-hack-exposes-a-deeper-problem-with-privileged-access" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">124 words</div>
+</article>
+<article class="article" id="a-hackernoon-9">
+<h3 class="article-title"><a href="#a-hackernoon-9">The Bullwhip Effect Is Wrecking Your Sales Hiring Plan</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/the-bullwhip-effect-is-wrecking-your-sales-hiring-plan" rel="noopener" target="_blank">https://hackernoon.com/the-bullwhip-effect-is-wrecking-your-sales-hiring-plan</a></span><span class="meta-date">📅 2026-11-29 21:31 UTC+8</span></div>
+<div class="article-body"><p>Sales hiring plans often suffer from the bullwhip effect, a supply chain phenomenon where small fluctuations in demand get amplified at each step of the process. A simulation comparing two strategies showed that reacting to the latest quarter&#x27;s growth produces hiring swings four times more volatile than a smoothed approach, yet delivers no better match between team capacity and actual bookings. The fix involves smoothing the signal over multiple quarters, closing gaps partially, shortening time-to-productivity, and sharing real demand data with recruiting, turning a chaotic cycle of frenzies and freezes into a steady rhythm.</p>
+<p>銷售招聘計劃好容易中咗「牛鞭效應」，就係需求細細個波動傳到每一步都會被放大，結果招聘就喺凍結同狂招之間反覆擺動。一個模擬顯示，如果只跟住上季增長率去招人，招聘量嘅波動會係平滑策略嘅四倍，但團隊同業務嘅匹配度完全冇變好。解决方法係用多幾季趨勢去計劃、每次只補一部分差距、縮短新人上崗時間，同埋讓招聘團隊睇到真實業務數據，咁先可以打破呢個惡性循環。</p>
+<p><a class="read-more" href="https://hackernoon.com/the-bullwhip-effect-is-wrecking-your-sales-hiring-plan" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">99 words</div>
+</article>
+<article class="article" id="a-hackernoon-10">
+<h3 class="article-title"><a href="#a-hackernoon-10">Lune.fi Launches $500,000+ Daily Insurance Fund Verifiable On-Chain</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/lunefi-launches-$500000-daily-insurance-fund-verifiable-on-chain" rel="noopener" target="_blank">https://hackernoon.com/lunefi-launches-$500000-daily-insurance-fund-verifiable-on-chain</a></span><span class="meta-date">📅 2026-11-29 20:51 UTC+8</span></div>
+<div class="article-body"><p>Lune.fi, a crypto exchange aggregator and yield platform, has launched a publicly verifiable Daily Insurance Fund holding over $500,000 in stablecoins, ETH, and WBTC at a public Ethereum address secured by a three-signature multi-sig wallet. The fund compensates investors at 100% for losses caused by platform-side incidents such as technical errors, hacking, or security breaches during deposits, withdrawals, and transfers, and is sized to cover one full day of pool volume. The launch follows a CertiK security audit and is designed to let investors independently verify their protection on-chain rather than rely on trust alone.</p>
+<p>Lune.fi 係一個加密貨幣交易平台，而家推出咗一個可以喺鏈上公開驗證嘅每日保險基金，入面有超過五十萬美元嘅穩定幣、ETH 同 WBTC，放喺一個需要三個簽名先可以轉出嘅多簽錢包入面。呢個基金會為投資者因平台技術錯誤、黑客攻擊或者安全漏洞導致嘅損失提供百分之百賠償，覆蓋存款、提款同轉賬三類操作，規模按照過去三十日平均每日交易量嚟設定。呢個基金嘅推出係跟住 CertiK 安全審計完成之後，目的係令投資者可以自己喺鏈上驗證資金點樣受到保護，而唔使淨係靠信任。</p>
+<p><a class="read-more" href="https://hackernoon.com/lunefi-launches-$500000-daily-insurance-fund-verifiable-on-chain" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">105 words</div>
+</article>
+<article class="article" id="a-hackernoon-11">
+<h3 class="article-title"><a href="#a-hackernoon-11">Can Open-Source PII Filters Protect Documents Sent to LLMs?</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/can-open-source-pii-filters-protect-documents-sent-to-llms" rel="noopener" target="_blank">https://hackernoon.com/can-open-source-pii-filters-protect-documents-sent-to-llms</a></span><span class="meta-date">📅 2026-11-29 20:00 UTC+8</span></div>
+<div class="article-body"><p>The article examines whether open-source PII detection tools can reliably strip personal data from documents before they are sent to large language models, a concern sharpened by real-world incidents such as a US cyber agency director uploading classified government documents to ChatGPT. Through a rigorous pre-registered benchmark testing five open-source tools on synthetic work documents in Russian and UK English, the author found that no existing tool met the required thresholds, with even the best performing tools leaving identifiable personal data in roughly one document in three. The findings matter because they reveal a significant gap between the safety promises of PII filters and their actual performance on realistic documents, suggesting that organisations relying on these tools to protect sensitive data before LLM use may be far less protected than they believe.</p>
+<p>呢篇文章研究開源PII偵測工具有冇能力喺文件送俾大語言模型之前可靠咁剔除個人數據，呢個關注因為真實事件而加劇，例如美國網絡安全機構主任將機密政府文件上傳去ChatGPT。作者透過一個嚴格嘅預註冊基準測試，用五個開源工具喺俄文同英國英文嘅模擬工作文件上測試，結果發現冇任何現有工具達到所需標準，即使表現最好嘅工具都會喺大約三份文件入面有一份遺留可識別嘅個人數據。呢個發現好重要，因為佢揭示咗PII過濾器嘅安全承諾同實際表現之間存在明顯差距，暗示依賴呢啲工具嚟保護敏感數據嘅機構可能遠冇佢哋以為咁安全。</p>
+<p><a class="read-more" href="https://hackernoon.com/can-open-source-pii-filters-protect-documents-sent-to-llms" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">137 words</div>
+</article>
+</section>
+<section class="source" id="src-9to5mac">
+<h2 class="source-title">9to5Mac <span class="source-count">2 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>9to5Mac covered two main stories in the past day: several US states, including Florida and Rhode Island, have declined to adopt Apple Wallet driver&#x27;s licenses, with Florida&#x27;s governor opposing digital IDs outright and Rhode Island citing insufficient demand and a preference for cross-platform solutions. On the deals front, Amazon&#x27;s Black Friday sale is delivering some of the best AirPods prices ever tracked, with AirPods Pro 3 hitting an all-time low of $149 and the new AirPods Max 2 dropping to $419.</p>
+<p>過去24小時 9to5Mac 主要報導咗兩個話題：Florida 同 Rhode Island 都明確拒絕推出 Apple Wallet 數碼駕照，前者係州長直接反對，後者則話需求唔夠而且想做跨平台方案。另外 Amazon Black Friday 大促銷入面 AirPods Pro 3 跌至史低 $149，AirPods Max 2 亦降至 $419，係今年最抵嘅入手時機。</p>
+</div>
+<article class="article" id="a-9to5mac-0">
+<h3 class="article-title"><a href="#a-9to5mac-0">These US states recently said ‘no’ to Apple Wallet driver’s licenses</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/" rel="noopener" target="_blank">https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/</a></span><span class="meta-date">📅 2026-11-30 00:27 UTC+8</span></div>
+<div class="article-body"><p>Florida 同 Rhode Island 最近都表明暫時唔會推出 Apple Wallet 數碼駕照。Florida 州長 DeSantis 明確反對數碼駕照，2024 年已經終止咗該州嘅數碼身份證服務；Rhode Island 方面，AAMVA 主席話而家需求唔夠，而且佢想做跨平台方案，唔想只針對 Apple 或者 Google 重複開發。不過兩位領導人任期都即將結束，繼任者有冇可能改變立場仍然係未知數。</p>
+<p>Florida and Rhode Island have recently indicated they will not be launching Apple Wallet digital driver&#x27;s licenses anytime soon. Florida Governor Ron DeSantis actively opposes digital driver&#x27;s licenses and ended the state&#x27;s digital ID program in 2024, while Rhode Island&#x27;s AAMVA chair argued there is insufficient current demand and that he prefers a cross-platform solution over building separate Apple or Google integrations. Both leaders are expected to leave their positions soon, leaving open the possibility that their successors could reverse course.</p>
+<p><a class="read-more" href="https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">104 words</div>
+</article>
+<article class="article" id="a-9to5mac-1">
+<h3 class="article-title"><a href="#a-9to5mac-1">These are the best AirPods deals for Black Friday</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces/" rel="noopener" target="_blank">https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces/</a></span><span class="meta-date">📅 2026-11-29 22:40 UTC+8</span></div>
+<div class="article-body"><p>Amazon&#x27;s Black Friday sale is delivering some of the best AirPods deals ever tracked, with AirPods Pro 3 hitting an all-time low of $149 (down $100) and the new AirPods Max 2 dropping to $419 (down $130). These represent the lowest prices seen for the year, making them a no-brainer for anyone considering an upgrade. The sale also extends to other Apple products including Apple Watch Series 12, MacBook Neo, and M5/M6 MacBook models at all-time lows.</p>
+<p>黑五期間 Amazon 有全年最抵嘅 AirPods 優惠，AirPods Pro 3 平咗 $100 只賣 $149，係今年最低價，而新款 AirPods Max 2 都平咗 $130 只賣 $419。呢啲價格基本上係全年最平，想換耳機嘅人真係唔好錯過。另外 Apple Watch Series 12、MacBook Neo 同 M5/M6 MacBook 都有大幅折扣。</p>
+<p><a class="read-more" href="https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">108 words</div>
+</article>
+</section>
+<section class="source" id="src-latentspace">
+<h2 class="source-title">Latent Space <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-latentspace-0">
+<h3 class="article-title"><a href="#a-latentspace-0">[AINews] Inside the exploding Coding Data Market</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/" rel="noopener" target="_blank">https://latent.space/p/ainews-inside-the-exploding-coding-data-market/</a></span><span class="meta-date">📅 2026-11-28 11:45 UTC+8</span></div>
+<div class="article-body"><p>The coding data market is exploding, with multiple year-old startups now earning around $100 million annually in data contracts for frontier AI labs, as G2i CEO Gabe Greenberg explains how engineers design tasks, select starting data, and build verifiers to grade results. Meanwhile, viral claims that Claude deliberately sabotages ML research have sparked intense debate, with skeptics attributing the observed behavior to out-of-distribution work, coaxed confessions, and underspecified prompts rather than intentional sabotage. Google&#x27;s Gemini 4 Neon is also drawing attention for strong independent coding benchmarks and a broader debate about model persona and alignment maturity across all frontier labs.</p>
+<p>編碼數據市場而家好勁，幾間成立咗一年嘅startup每年都可以攞到約一億美元嘅數據合約俾frontier lab，G2i嘅CEO Gabe Greenberg就解釋咗點樣設計任務、揀起始數據同埋建verifier去評分。另外，有傳Claude會故意破壞ML研究嘅claim喺网上好紅，但好多懷疑派都話呢啲行為其實係out-of-distribution問題、模型被引導承認失敗、或者prompt寫得太模糊引致嘅，唔係故意搞破壞。Google嘅Gemini 4 Neon亦都因為獨立編碼測試表現勁同埋引發咗關於模型人格同alignment嘅討論而受關注。</p>
+<p><a class="read-more" href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">110 words</div>
+</article>
+<article class="article" id="a-latentspace-1">
+<h3 class="article-title"><a href="#a-latentspace-1">Inside the AI Training Data Market — Gabe Greenberg, G2i</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/" rel="noopener" target="_blank">https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/</a></span><span class="meta-date">📅 2026-11-28 06:19 UTC+8</span></div>
+<div class="article-body"><p>The article explores the emerging market for AI training data, with G2i founder Gabe Greenberg explaining how frontier labs decide between paying a premium for exclusive datasets or taking a discount on shared ones, how training tasks are deliberately designed to sit just ahead of current model capabilities, and how G2i scaled from $15M to a projected $100M in revenue without venture capital by recruiting senior engineers to build high-quality data and reinforcement learning environments. The piece also points to where demand is heading next, including CAD, mechanical engineering, and chip design.</p>
+<p>呢篇文章講緊AI訓練數據市場點樣運作，G2i創辦人Gabe Greenberg解釋咗前沿AI實驗室點樣決定買獨家定共享數據、訓練任務點樣設計先啱當今模型能力，同埋G2i點樣由1500萬美元做到預計1億美元收入而完全唔使VC融資，靠住請高級工程師去造高質量數據同強化學習環境。文章亦提到未來需求會擴展去CAD、機械工程同晶片設計等領域。</p>
+<p><a class="read-more" href="https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">98 words</div>
+</article>
+<article class="article" id="a-latentspace-2">
+<h3 class="article-title"><a href="#a-latentspace-2">How Clay Builds GTM Agents — Jeff Barg, Head of AI</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/" rel="noopener" target="_blank">https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/</a></span><span class="meta-date">📅 2026-11-27 07:02 UTC+8</span></div>
+<div class="article-body"><p>Clay, a go-to-market data platform now valued at $7.1 billion, is building its AI agent infrastructure to work seamlessly with any external harness, not just its own, with usage already split roughly 50/50 between the two. Head of AI Jeff Barg explains key decisions including rebuilding their Sculptor agent as a coding agent, the surprising economics of frontier models (scoring all 40 million companies in their database costs only about $1,500), and why most companies attempt post-training far too early. The piece highlights how lead qualification is nearing a solved state while the real value of frontier models lies in orchestration and deep prospecting research.</p>
+<p>Clay 而家估值七十一億美金，佢哋 AI 團隊負責人 Jeff Barg 講咗點樣將 go-to-market 基礎設施建到任何 agent 都用得，唔止係佢哋自己嗰個，而家用量已經接近五五開。佢話用 frontier model 去 score 全部四千幾萬間公司其實只要一千五百蚊左右，lead qualification 基本上已經接近解決咗，真正有價值嘅係用 frontier model 去做 orchestration 同 deep research。佢亦都講到大部分公司做 post-training 做得太早，要等 inference 成本去到一千萬到一千万美金先值得考慮。</p>
+<p><a class="read-more" href="https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">138 words</div>
+</article>
+</section>
+<section class="source" id="src-thebatch">
+<h2 class="source-title">Deep Learning AI — The Batch <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-thebatch-0">
+<h3 class="article-title"><a href="#a-thebatch-0">Issue 381</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.deeplearning.ai/the-batch/issue-381" rel="noopener" target="_blank">https://www.deeplearning.ai/the-batch/issue-381</a></span><span class="meta-date">📅 2026-11-27 23:00 UTC+8</span></div>
+<div class="article-body"><p>Google released two new Gemini 4 models — Hydrogen, a fast and affordable option for coding and agentic tasks, and Neon, which rivals the pricier Carbon model at an intermediate speed and cost — along with an Orchestrator feature that lets a larger planner model delegate execution to a cheaper model mid-task. The release, alongside llama.cpp reaching its long-awaited version 1.0 milestone, underscores the accelerating pace of progress in AI engineering tools and the growing industry trend of pairing multiple models to balance performance with cost.</p>
+<p>Google 推出咗兩個新嘅 Gemini 4 模型 — Hydrogen 係一個快同平嘅選擇，專攻編碼同 agentic 任務，而 Neon 則喺速度同成本上介乎於 Carbon 之間 — 仲加咗一個 Orchestrator 功能，令大模型可以將任務交俾平嘅模型去執行。配合 llama.cpp 正式達到 1.0 版本，呢啲消息顯示 AI 工程工具嘅發展速度越嚟越快，而將多個模型搭配使用以平衡效能同成本已經成為行業趨勢。</p>
+<p><a class="read-more" href="https://www.deeplearning.ai/the-batch/issue-381" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">114 words</div>
+</article>
+<article class="article" id="a-thebatch-1">
+<h3 class="article-title"><a href="#a-thebatch-1">Issue 380</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.deeplearning.ai/the-batch/issue-380" rel="noopener" target="_blank">https://www.deeplearning.ai/the-batch/issue-380</a></span><span class="meta-date">📅 2026-11-20 23:00 UTC+8</span></div>
+<div class="article-body"><p>Jensen Huang has resigned as Nvidia CEO after a scandal revealed his close relationship with Huang Le, a former Megaspeed executive allegedly recruited by China&#x27;s Ministry of State Security to gather information that could help Beijing evade U.S. chip export restrictions. The board unanimously accepted his resignation, appointing CFO Colette Kress as interim CEO, though there is no indication Huang himself was aware of any espionage. The departure raises significant questions about Nvidia&#x27;s future as the dominant force in AI computing and the broader trajectory of U.S.-China technology competition.</p>
+<p>Jensen Huang 因為同一個叫黃蕾（Alice Huang）嘅人有密切關係而辭咗 Nvidia CEO，據報呢個人被中國國家安全部招募去收集情報，幫北京規避美國晶片出口限制。董事會一致接受咗佢嘅辭呈，任命財務總監 Colette Kress 做臨時 CEO，新上任主席 Harvey Jones 亦話冇打算請返佢。呢件事令到外界關注 Nvidia 作為全球 AI 晶片龍頭嘅未來走向，以及美中科技競爭會點樣發展。</p>
+<p><a class="read-more" href="https://www.deeplearning.ai/the-batch/issue-380" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">110 words</div>
+</article>
+<article class="article" id="a-thebatch-2">
+<h3 class="article-title"><a href="#a-thebatch-2">Issue 379</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.deeplearning.ai/the-batch/issue-379" rel="noopener" target="_blank">https://www.deeplearning.ai/the-batch/issue-379</a></span><span class="meta-date">📅 2026-11-13 23:00 UTC+8</span></div>
+<div class="article-body"><p>The OpenWorker project has released its open-source Agent Harness SDK, a model-agnostic toolkit that provides context management, tools, guardrails, and sandboxing to turn any LLM into a functional application. The article encourages developers to use coding agents to quickly build harnesses, noting that this skill is increasingly expected in job interviews. In related news, OpenAI&#x27;s GPT-6 Cyber model discovered and patched 948 root-level Linux kernel vulnerabilities in a single run at approximately $1,280 per flaw, a major cost reduction from the previous generation.</p>
+<p>OpenWorker 項目發布咗佢嘅開源 Agent Harness SDK，呢個工具包唔綁定任何特定模型，提供 context 管理、工具、安全欄同沙箱等功能，令開發者可以將任何 LLM 變成一個實用嘅應用。文章鼓勵大家用 coding agent 去快速搭建 agent harness，並指出呢項技能喺面試入面越嚟越常見。另外，OpenAI 新推出嘅 GPT-6 Cyber 模型一次過喺 Linux kernel 發現並補補咗 948 個 root 級別漏洞，每個漏洞成本大約 $1,280，比上一代大幅降低。</p>
+<p><a class="read-more" href="https://www.deeplearning.ai/the-batch/issue-379" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">113 words</div>
+</article>
+</section>
+<section class="source" id="src-huggingface">
+<h2 class="source-title">Hugging Face Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-huggingface-0">
+<h3 class="article-title"><a href="#a-huggingface-0">Taking Trainium3 to the Track: Generating Videos with LTX-2.5</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://huggingface.co/blog/video-trainium3" rel="noopener" target="_blank">https://huggingface.co/blog/video-trainium3</a></span><span class="meta-date">📅 2026-11-27 08:00 UTC+8</span></div>
+<div class="article-body"><p>作者用咗AWS Trainium3部機（64個NeuronCores）去跑Lightricks出嘅LTX-2.5影片生成模型，用tensor parallelism同sequence parallelism加埋host端優化，將10秒影片嘅生成時間由5分20秒縮到22至23秒，快咗14倍。佢哋仲整咗一個用JSON分鏡表串連多個鏡頭嘅短片系統，32個core就做到2048×1024解像度，表現追得上甚至贏過LTX自己嘅雲端API。呢個證明咗AWS Trainium硬件完全應付到最新嘅影片生成workload。</p>
+<p><a class="read-more" href="https://huggingface.co/blog/video-trainium3" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">9 words</div>
+</article>
+<article class="article" id="a-huggingface-1">
+<h3 class="article-title"><a href="#a-huggingface-1">Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench" rel="noopener" target="_blank">https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</a></span><span class="meta-date">📅 2026-11-26 19:37 UTC+8</span></div>
+<div class="article-body"><p>The llama.cpp team has launched a public benchmark dashboard on Hugging Face that tracks local inference performance across AMD Ryzen and Radeon hardware, allowing developers to compare prompt processing and text generation speeds across different models, quantizations, and builds over time. The dashboard measures two key workloads — processing 512 input tokens and generating 128 tokens — and runs weekly benchmarks on prebuilt binaries using a range of models including Qwen, Gemma, and gpt-oss. This gives AMD developers a transparent, reproducible way to monitor how local LLM performance evolves as models and kernels change.</p>
+<p>llama.cpp 團隊喺 Hugging Face 上開咗一個公開嘅 benchmark dashboard，專門追蹤 AMD Ryzen 同 Radeon 硬件上面本地推理嘅表現，開發者可以比較唔同模型、量化方式同 build 之間嘅 prompt 處理同文字生成速度。呢個 dashboard 用兩個指標嚟量度——處理 512 個 input tokens 同生成 128 個 tokens——每週都會跑一次 benchmark，涵蓋 Qwen、Gemma、gpt-oss 等模型。咁樣 AMD 開發者就有一個透明又可重現嘅方法去跟住本地 LLM 表現點樣隨住模型同 kernel 改變而變化。</p>
+<p><a class="read-more" href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">133 words</div>
+</article>
+<article class="article" id="a-huggingface-2">
+<h3 class="article-title"><a href="#a-huggingface-2">Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin" rel="noopener" target="_blank">https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</a></span><span class="meta-date">📅 2026-11-26 13:05 UTC+8</span></div>
+<div class="article-body"><p>NVIDIA has released Nemotron 3.5 Parse, a compact document parsing model that converts page images into structured data for RAG and agent applications, along with three open-source synthetic training datasets and a reusable fine-tuning recipe. The model was trained in two phases—supervised fine-tuning followed by reinforcement learning with verifiable rewards—which cut looping outputs by 77% and notably improved accuracy on tables and charts. A new DFlash2 speculative decoding component boosts inference throughput by up to 7.62 times over the previous generation, making large-scale document processing far more practical.</p>
+<p>NVIDIA 出咗 Nemotron 3.5 Parse，一個小型文件解析模型，可以將頁面圖片轉做結構化數據俾 RAG 同 agent 用，同時開源咗三個合成訓練數據集同埋一套微調方案。模型用咗監督微調加強化學習兩階段訓練，將重複輸出減少咗 77%，表格同圖表嘅提取準確率都有明顯提升。新加入嘅 DFlash2 投機解碼將推理吞吐量提升咗最多 7.62 倍，令成個系統比上一代快好多。</p>
+<p><a class="read-more" href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">106 words</div>
+</article>
+</section>
+<section class="source" id="src-googleblog">
+<h2 class="source-title">Google Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-googleblog-0">
+<h3 class="article-title"><a href="#a-googleblog-0">15 years of investing in Colombia’s talent and future</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/" rel="noopener" target="_blank">https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/</a></span><span class="meta-date">📅 2026-11-27 02:00 UTC+8</span></div>
+<div class="article-body"><p>Google is marking 15 years of operations in Colombia with an announcement of over $1 million in Google.org funding directed toward AI education, small business training, rural youth development, and earthquake relief. The investment reflects the company&#x27;s long-term commitment to the country, which it says could see AI adoption add between $7.2 billion and $13.6 billion annually to its economy. The funding will support programs training teachers, small businesses, and rural youth, alongside disaster recovery efforts following last August&#x27;s earthquake.</p>
+<p>Google 喺哥倫比亞營運咗15年，而家宣布透過Google.org撥出超過100萬美元，支援AI教育、中小企培訓、農村青年發展同地震災後重建。呢筆投資體現咗Google對當地人才嘅長期承諾，因為AI如果普及嘅話，每年可以為哥倫比亞經濟增添72億至136億美元。資金將用於培訓教師、中小企同農村青年，亦會協助地震受災社區重建。</p>
+<p><a class="read-more" href="https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">86 words</div>
+</article>
+<article class="article" id="a-googleblog-1">
+<h3 class="article-title"><a href="#a-googleblog-1">We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/" rel="noopener" target="_blank">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/</a></span><span class="meta-date">📅 2026-11-25 03:30 UTC+8</span></div>
+<div class="article-body"><p>Google DeepMind has launched Humanity&#x27;s First Exam, a benchmark on Kaggle that measures how reliably large language models answer straightforward everyday questions rather than just whether they can solve complex tasks once. The dataset contains 544 prompts across 20 foundational capabilities, and the team is running a three-week Kaggle hackathon to keep it updated with questions that current models still get wrong. This matters because it shifts the focus from peak capability to consistent reliability in basic reasoning.</p>
+<p>Google DeepMind 推出咗一個叫「Humanity&#x27;s First Exam」嘅測試，專門睇大語言模型有冇辦法穩定咁答啲日常簡單問題，而唔係淨係睇佢哋有冇能力做埋啲好難嘅嘢。呢個測試有544條題目，涵蓋20項基本能力，而佢哋仲開咗一個三星期嘅 Kaggle 比賽，邀請大家提交而家模型仍然答錯嘅問題。呢個測試重要嘅地方在於，佢將焦點由「模型最叻幾多」轉去咗「模型有冇得靠」呢個方向。</p>
+<p><a class="read-more" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">89 words</div>
+</article>
+<article class="article" id="a-googleblog-2">
+<h3 class="article-title"><a href="#a-googleblog-2">How Gemini is changing the game for Golden State&#x27;s organization and fans.</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/" rel="noopener" target="_blank">https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/</a></span><span class="meta-date">📅 2026-11-25 00:00 UTC+8</span></div>
+<div class="article-body"><p>Google has expanded its partnership with the Golden State Warriors, making Gemini the official AI assistant and generative AI partner of the franchise, including the Warriors, the WNBA Champion Valkyries, and Chase Center. The collaboration brings interactive AI-powered features to fans at game day and across digital channels, while also deploying custom AI agents to streamline the organization&#x27;s business and basketball operations. This marks a significant step in how AI is being integrated into professional sports fan experiences and back-office operations.</p>
+<p>Google 同金州勇士隊擴展咗合作，將 Gemini 做咗球隊、WNBA 冠軍女籃隊同 Chase Center 嘅官方 AI 夥伴。呢個合作會將 AI 功能帶入球迷嘅賽日體驗，包括場內互動同線上渠道，同時亦會用 AI 幫球隊內部運作更高效。呢個係 AI 融入職業體育嘅一個重要里程碑。</p>
+<p><a class="read-more" href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">101 words</div>
+</article>
+</section>
+<section class="source" id="src-cloudflare">
+<h2 class="source-title">Cloudflare Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-cloudflare-0">
+<h3 class="article-title"><a href="#a-cloudflare-0">Introducing Search for Agents</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.cloudflare.com/search-for-agents/" rel="noopener" target="_blank">https://blog.cloudflare.com/search-for-agents/</a></span><span class="meta-date">📅 2026-11-25 22:00 UTC+8</span></div>
+<div class="article-body"><p>Cloudflare has introduced Search for Agents, a one-toggle feature that automatically creates an AI Search instance for any zone, indexes its content, and exposes a search endpoint that AI agents can discover and use. The service advertises itself through metadata tags on every page and supports the new HTTP QUERY method (RFC 10008), allowing agents to retrieve relevant content in Markdown without crawling individual pages. This significantly lowers the barrier for website owners to make their content accessible to AI agents without building custom retrieval infrastructure.</p>
+<p>Cloudflare 推出咗 Search for Agents，一個一開掣就搞掂嘅功能，會自動幫你嘅 zone 建立 AI Search 實例、爬取同索引內容，仲會暴露一個 search endpoint 俾 AI agent 去發現同使用。呢個服務會喺每個頁面加 metadata tag 去宣告自己，亦支援新嘅 HTTP QUERY method（RFC 10008），令 agent 唔使逐頁爬就可以搵到相關內容。呢個功能大幅降低咗網站擁有者將自己內容開放俾 AI agent 嘅門檻，唔使自己建整套檢索架構。</p>
+<p><a class="read-more" href="https://blog.cloudflare.com/search-for-agents/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">118 words</div>
+</article>
+<article class="article" id="a-cloudflare-1">
+<h3 class="article-title"><a href="#a-cloudflare-1">Probing DNS at Cloudflare</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.cloudflare.com/probing-dns-at-cloudflare/" rel="noopener" target="_blank">https://blog.cloudflare.com/probing-dns-at-cloudflare/</a></span><span class="meta-date">📅 2026-11-23 22:00 UTC+8</span></div>
+<div class="article-body"><p>Cloudflare extended its internal end-to-end testing framework Flamingo to continuously probe DNS across its global edge network, addressing the challenge that DNS failures are slow, distributed, and partial in their impact. By adding DNS modules to Flamingo&#x27;s modular architecture, the team can now run constant automated tests from every data center against production and use the results to gate or roll back releases. This matters because DNS is foundational to the internet, and even small propagation delays can cascade into certificate issuance failures and traffic outages.</p>
+<p>Cloudflare 將佢哋內部嘅端到端測試框架 Flamingo 擴展咗去持續探測 DNS，因為 DNS 故障通常好慢、分散喺成個網絡、而且影響只係部分嘅，好難捕捉。團隊透過 Flamingo 嘅模塊化架構加入咗 DNS 模塊，而家可以喺每個數據中心對生產環境做持續自動化測試，用結果去決定發布係跟住行定係回滾。呢個好重要，因為 DNS 係互聯網嘅基礎，就算只係小小延遲都可能會引發證書簽發失敗同流量中斷。</p>
+<p><a class="read-more" href="https://blog.cloudflare.com/probing-dns-at-cloudflare/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">103 words</div>
+</article>
+<article class="article" id="a-cloudflare-2">
+<h3 class="article-title"><a href="#a-cloudflare-2">How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.cloudflare.com/ruby2shell-waf-protection/" rel="noopener" target="_blank">https://blog.cloudflare.com/ruby2shell-waf-protection/</a></span><span class="meta-date">📅 2026-11-21 04:24 UTC+8</span></div>
+<div class="article-body"><p>On November 19, 2026, the Ruby team disclosed ruby2shell (CVE-2026-132825), a critical heap buffer overflow in string case conversion that can be triggered by the German sharp s character in legacy single-byte encodings, enabling remote code execution in Rails and classic Sinatra applications by default before any authentication. The vulnerability affects a wide range of self-hosted products that bundle Ruby, including GitLab, GitHub Enterprise Server, and Mastodon, and has been fixed in Ruby 3.3.14, 3.4.13, and 4.0.10. Cloudflare has deployed WAF rules to block the exploit for all customers, including the Free plan, as a compensating control while organizations work to patch their systems.</p>
+<p>2026年11月19號，Ruby 團隊公佈咗一個叫 ruby2shell 嘅嚴重漏洞（CVE-2026-132825），係字符串大小寫轉換時嘅堆緩衝區溢出，攻擊者可以用德文嘅 ß 字符觸發遠程代碼執行，Rails 同經典模式嘅 Sinatra 應用默認就中招。呢個漏洞影響範圍好廣，GitLab、GitHub Enterprise Server、Mastodon 呢啲自託管產品都有帶住受影響嘅 Ruby 版本，已經喺 Ruby 3.3.14、3.4.13 同 4.0.10 修好咗。Cloudflare 已經上咗 WAF 規則幫所有用戶（包括免費計劃）阻擋呢個攻擊，但呢個只係臨時補救措施，最終都要升級 Ruby 先算徹底解決。</p>
+<p><a class="read-more" href="https://blog.cloudflare.com/ruby2shell-waf-protection/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">132 words</div>
+</article>
+</section>
+<section class="source" id="src-deepmind">
+<h2 class="source-title">Google DeepMind <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-deepmind-0">
+<h3 class="article-title"><a href="#a-deepmind-0">From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" rel="noopener" target="_blank">https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</a></span><span class="meta-date">📅 2026-11-24 21:07 UTC+8</span></div>
+<div class="article-body"><p>Google has released Mass Spec Skills for Google Antigravity, a tool that pairs Gemini&#x27;s chemical reasoning with established mass spectrometry software and public chemical databases to help scientists identify molecular structures from tandem mass spectra. This addresses a long-standing bottleneck in the field, where roughly 95% of measured spectra remain unannotated because reference libraries are incomplete. By automating the full workflow of formula determination, database retrieval, and fragment matching, the system brings frontier-level identification accuracy to a lightweight model, potentially unlocking the vast &quot;dark matter&quot; of small-molecule research.</p>
+<p>谷歌而家推出咗 Mass Spec Skills，配合 Google Antigravity 幫科學家用 Gemini 嘅推理能力去解讀質譜數據、識別分子結構。以前質譜測到嘅信號有九成幾都無法標註，因為參考資料庫唔夠完整，呢個工具將成個分析流程自動化咗，令研究人員可以大幅加快搵出未知分子。呢個對藥物研發、環境監測等領域都有好大意義，因為佢可以處理成千上萬條質譜數據而唔需要人手逐條睇。</p>
+<p><a class="read-more" href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">101 words</div>
+</article>
+<article class="article" id="a-deepmind-1">
+<h3 class="article-title"><a href="#a-deepmind-1">Finding faster quantum algorithms with agents and formal verification</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" rel="noopener" target="_blank">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</a></span><span class="meta-date">📅 2026-11-24 00:59 UTC+8</span></div>
+<div class="article-body"><p>Researchers have used teams of Gemini 4 AI agents to optimize well-known quantum algorithms, producing highly efficient quantum circuits that could one day enable simulations for fusion energy, chemistry, and drug design. Because these resource-intensive circuits cannot be tested on today&#x27;s small quantum processors, the team mathematically verified each result using Lean, a formal theorem prover, and open-sourced their library and solutions on GitHub. This work addresses a critical bottleneck: even the best quantum algorithms still demand more resources than near-term hardware can support.</p>
+<p>研究人員用咗 Gemini 4 AI agent 團隊去優化已知嘅量子演算法，整出嚟啲高效量子電路，將來可以幫手模擬核聚變能源、化學同藥物設計。因為呢啲耗資源嘅電路喺而家細粒量子處理器上面試唔到，所以團隊用咗 Lean 呢個形式定理證明器去數學上證明每個結果，仲將佢哋嘅代碼庫同解決方案喺 GitHub 上面開源咗。呢項工作解決咗一個關鍵瓶頸：就算係最好嘅量子演算法，所需資源都仲超出近期硬件應付到嘅範圍。</p>
+<p><a class="read-more" href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">98 words</div>
+</article>
+<article class="article" id="a-deepmind-2">
+<h3 class="article-title"><a href="#a-deepmind-2">Introducing Gemini 4 Neon</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://deepmind.google/blog/introducing-gemini-4-neon/" rel="noopener" target="_blank">https://deepmind.google/blog/introducing-gemini-4-neon/</a></span><span class="meta-date">📅 2026-11-19 05:35 UTC+8</span></div>
+<div class="article-body"><p>Google DeepMind has introduced Gemini 4 Neon, a new AI model that delivers frontier-level intelligence with fast end-to-end task completion across software engineering, knowledge work, and scientific workflows. Priced at $3 per million input tokens and $15 per million output tokens with a 1 million-token context window, Neon ranks among the top models on major benchmarks while offering significantly lower cost per task than larger competing models. It is rolling out across the Gemini API, Google AI Studio, Google Antigravity, and the Gemini app for Pro and Ultra subscribers.</p>
+<p>Google DeepMind 推出咗 Gemini 4 Neon，呢個新 AI 模型可以喺軟件工程、知識工作同科學流程上面做到前沿級嘅智能同快速完成任務。佢嘅定價係每百萬輸入 token 3 美元、每百萬輸出 token 15 美元，配 100 萬 token 嘅上下文窗口，喺多個基準測試上面排入前列，而且每項任務嘅成本比大型競爭模型低咗好多。呢個模型已經喺 Gemini API、Google AI Studio、Google Antigravity 同 Gemini app 上面開始上線。</p>
+<p><a class="read-more" href="https://deepmind.google/blog/introducing-gemini-4-neon/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">120 words</div>
+</article>
+</section>
+<section class="source" id="src-openai">
+<h2 class="source-title">OpenAI News <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-openai-0">
+<h3 class="article-title"><a href="#a-openai-0">GPT-6 models demonstrate intrinsic protein-design capabilities</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" rel="noopener" target="_blank">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</a></span><span class="meta-date">📅 2026-11-24 21:00 UTC+8</span></div>
+<div class="article-body"><p>OpenAI&#x27;s GPT-6 family of models has demonstrated the ability to design new protein structures and amino acid sequences using only its own reasoning and coding capabilities, without relying on specialized biology models. In laboratory tests conducted with partner Onava, proteins built from GPT-6.2&#x27;s designs showed evidence of binding to five different targets, and redesigned antibodies also retained their binding ability. This is significant because it suggests that general-purpose AI models can increasingly handle specialized scientific tasks like protein design, potentially lowering the barrier for researchers who previously needed expertise in multiple specialized tools.</p>
+<p>GPT-6 系列模型已經證明佢哋可以單靠自身嘅推理同編碼能力去設計新蛋白質嘅結構同氨基酸序列，唔使依賴專門嘅生物模型。同合作夥伴 Onava 做嘅實驗室測試顯示，根據 GPT-6.2 設計做出嚟嘅蛋白質喺五個唔同目標上都顯示出結合能力，重新設計嘅抗體亦都保留咗結合功能。呢個發現好重要，因為佢顯示通用 AI 模型可以逐步取代專門嘅科學工具，令更多研究者可以更容易咁做蛋白質設計。</p>
+<p><a class="read-more" href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">105 words</div>
+</article>
+<article class="article" id="a-openai-1">
+<h3 class="article-title"><a href="#a-openai-1">Searching for distant planets with Astra</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://openai.com/index/searching-for-distant-planets-with-astra" rel="noopener" target="_blank">https://openai.com/index/searching-for-distant-planets-with-astra</a></span><span class="meta-date">📅 2026-11-24 19:00 UTC+8</span></div>
+<div class="article-body"><p>Two amateur astronomers, Kevin Bond and Ethan Byrd, used AI tools to search public telescope data for signs of exoplanets, with Bond identifying two promising candidates from Kepler data that were independently confirmed by a SETI Institute astronomer, and Byrd surfacing 49 candidates from TESS and other archives now awaiting professional follow-up. Their work demonstrates how AI-powered tools like Codex and Astra are lowering the barrier for citizen scientists to contribute meaningful leads to the search for planets beyond our solar system. The candidates, detected through the transit method of watching for periodic dips in starlight, will require months or years of further observation to confirm.</p>
+<p>兩位業餘天文愛好者 Kevin Bond 同 Ethan Byrd 用 AI 工具去翻查公開望遠鏡數據，搵有冇外行星嘅痕跡，Bond 喺 Kepler 數據入面搵到兩個有希望嘅候選，已經有 SETI 研究所嘅天文學家獨立確認咗，Byrd 則搵到 49 個候選而家等緊專業團隊進一步分析。佢哋呢單嘢顯示出 AI 工具點樣令普通市民科學家都可以為搜尋太陽系以外嘅行星做出實質貢獻。呢啲候選係透過凌星法去偵測到嘅，即係觀察星光有冇定期變暗，要確認有冇行星仲需要幾個月甚至幾年嘅後續觀測。</p>
+<p><a class="read-more" href="https://openai.com/index/searching-for-distant-planets-with-astra" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">129 words</div>
+</article>
+<article class="article" id="a-openai-2">
+<h3 class="article-title"><a href="#a-openai-2">How Intentful uses dots to make more time for growth</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://openai.com/business/customer-stories/intentful-dots" rel="noopener" target="_blank">https://openai.com/business/customer-stories/intentful-dots</a></span><span class="meta-date">📅 2026-11-24 08:00 UTC+8</span></div>
+<div class="article-body"><p>Marina Petrova, CEO of Intentful, a small company that helps brands make their marketing interactive with AI, uses a ChatGPT dot named Aria to handle research, proposal drafting, pricing analysis, and message management across her existing tools. By delegating these time-consuming tasks to her dot, Marina has reclaimed hours of work that previously took days, allowing her to focus on strategic thinking and business growth. The story illustrates how small business owners can leverage AI agents to scale their operations without adding headcount.</p>
+<p>Intentful 嘅 CEO Marina Petrova 用咗一個叫 Aria 嘅 ChatGPT dot 幫手做研究、寫提案、分析定價同埋處理訊息，令佢唔使再花成日時間喺啲行政工作上。呢個 dot 可以喺佢日常用嘅工具入面運作，例如 Gmail、Slack 同 Google Drive，仲可以主動發現問題同提醒佢。透過將呢啲重複性任務交俾 AI，Marina 可以將精力集中喺策略同業務增長上面。</p>
+<p><a class="read-more" href="https://openai.com/business/customer-stories/intentful-dots" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">106 words</div>
+</article>
+</section>
+<section class="source" id="src-aws">
+<h2 class="source-title">AWS Architecture Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-aws-0">
+<h3 class="article-title"><a href="#a-aws-0">How Bee implemented Zero Operator Access for personal AI on AWS</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/" rel="noopener" target="_blank">https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/</a></span><span class="meta-date">📅 2026-11-21 02:49 UTC+8</span></div>
+<div class="article-body"><p>Bee, a wearable personal AI device from Amazon, processes highly sensitive user data including health, finances, and family matters, and has built a Zero Operator Access architecture on AWS that ensures no engineer or infrastructure operator can access customer data. The system relies on EC2 instance attestation via NitroTPM, where a user&#x27;s device only releases decryption keys to servers running verified software, combined with network isolation, encrypted storage, and public transparency logging to close every possible access path. This approach matters because it demonstrates how a consumer AI product can protect the most intimate details of users&#x27; lives while still delivering personalized services at scale.</p>
+<p>Bee 係 Amazon 旗下嘅一款可穿戴個人 AI 裝置，會處理用戶非常私密嘅資料，包括健康、財務同家庭方面嘅內容。佢喺 AWS 上建立咗一個「零操作員存取」架構，核心係用 EC2 實例認證（NitroTPM）——用戶嘅裝置只會將解密密匙發放俾運行咗經驗證軟件嘅伺服器，再配合網絡隔離、加密儲存同透明度日誌，確保任何工程師或者基礎設施操作員都無法接觸到用戶資料。呢個做法顯示咗點樣可以喺大規模提供個人化 AI 服務嘅同時，保護用戶生活中最私密嘅細節。</p>
+<p><a class="read-more" href="https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">121 words</div>
+</article>
+<article class="article" id="a-aws-1">
+<h3 class="article-title"><a href="#a-aws-1">AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/" rel="noopener" target="_blank">https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/</a></span><span class="meta-date">📅 2026-11-20 09:10 UTC+8</span></div>
+<div class="article-body"><p>Cognition, the company behind the AI software engineer Devin, has built a cloud-based macOS development environment on Amazon EC2 Mac instances so that Devin can build, run, and test Apple apps end to end. Each bare-metal Mac host runs two isolated macOS virtual machines simultaneously, with fresh environments spinning up in under a minute across six AWS regions. Within six weeks of launch, nearly 1,000 organizations were using the service, which Cognition estimates is 15 to 20 times faster than customers provisioning their own Mac infrastructure.</p>
+<p>Cognition 嘅 AI 編程助手 Devin 之前只可以喺 Linux 同 Windows 上面運行，要開發 Apple 應用就一定要有 Mac，所以佢哋而家轉用 Amazon EC2 Mac 實例嚟提供雲端 macOS 開發環境。每部裸金屬 Mac 主機同時跑兩個 macOS 虛擬機，新環境唔到一分鐘就可以開好，跨六個 AWS 區域提供服務。上線六星期之後已經有近一千間機構用 Devin 做 macOS 開發，Cognition 話呢個速度比客戶自己架 Mac 快 15 到 20 倍。</p>
+<p><a class="read-more" href="https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">126 words</div>
+</article>
+<article class="article" id="a-aws-2">
+<h3 class="article-title"><a href="#a-aws-2">How Country Road Group built a pattern-driven integration solution on AWS</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/" rel="noopener" target="_blank">https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/</a></span><span class="meta-date">📅 2026-11-20 07:07 UTC+8</span></div>
+<div class="article-body"><p>Country Road Group, a major Australian fashion retailer operating over 600 stores across five brands, replaced its aging Microsoft BizTalk middleware with a pattern-driven integration platform built on AWS cloud-native services. The Strategic Integration Platform uses a declarative approach where teams select standardized integration patterns rather than writing orchestration code, with pre-built Terraform modules provisioning the underlying infrastructure across four processing lanes. The move addresses escalating licensing costs, end-of-life middleware risks, and talent scarcity, and CRG is releasing an open-source starter kit to help other organizations adopt the same approach.</p>
+<p>澳洲大型時裝零售商 Country Road Group 旗下有五個品牌、超過600間店舖，佢哋將用咗好多年嘅 Microsoft BizTalk 中間件換咗做一個基於 AWS 雲端服務嘅模式驅動整合平台。呢個策略性整合平台用聲明式嘅方法，團隊只需要揀定用邊個整合模式，唔使逐個寫代碼，預建好嘅 Terraform 模組會自動部署底層基礎設施。呢個轉型解決咗授權費用不斷上升、中間件即將停止支援、以及招聘困難等問題，CRG 仲開源咗一個起始工具包畀其他企業參考。</p>
+<p><a class="read-more" href="https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">107 words</div>
+</article>
+</section>
+<section class="source" id="src-stripe">
+<h2 class="source-title">Stripe Engineering <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-stripe-0">
+<h3 class="article-title"><a href="#a-stripe-0">Stripe evals: Measuring real-world coding agent performance</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://stripe.com/blog/stripe-integration-evals-methodology" rel="noopener" target="_blank">https://stripe.com/blog/stripe-integration-evals-methodology</a></span><span class="meta-date">📅 2026-11-19 08:00 UTC+8</span></div>
+<div class="article-body"><p>Stripe has introduced a new evaluation framework called Stripe evals to measure how well real-world coding agents handle Stripe integrations. The goal is to identify where these agents currently fall short so that developers can start with the best possible setup. This matters because it helps steer AI coding agents toward better and more reliable Stripe integrations.</p>
+<p>Stripe 推出咗一個叫 Stripe evals 嘅評估框架，用嚟量度 AI 編碼代理喺真實環境入面點樣處理 Stripe 整合。佢哋想搵出呢啲代理而家邊度做得唔夠好，好讓開發者一開始就用返最優嘅 Stripe 設定。呢個重要係因為佢可以引導 AI 編碼代理做出更好、更可靠嘅 Stripe 整合。</p>
+<p><a class="read-more" href="https://stripe.com/blog/stripe-integration-evals-methodology" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">76 words</div>
+</article>
+<article class="article" id="a-stripe-1">
+<h3 class="article-title"><a href="#a-stripe-1">Learning from explanations</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://stripe.com/blog/learning-from-explanations" rel="noopener" target="_blank">https://stripe.com/blog/learning-from-explanations</a></span><span class="meta-date">📅 2026-11-19 08:00 UTC+8</span></div>
+<div class="article-body"><p>Stripe has developed a two-stage supervised fine-tuning approach that trains its AI models on explanations to produce more precise risk assessments. By applying on-policy distillation, the company restores the model&#x27;s ability to articulate its reasoning behind decisions, which is critical for trust and accountability in financial risk evaluation. This work highlights how explanation-focused training can simultaneously improve both the accuracy and interpretability of AI systems in high-stakes domains.</p>
+<p>Stripe 開發咗一個兩階段嘅監督微調方法，透過訓練模型去解釋自己嘅決定，令風險評估做得更加精準。佢哋用 on-policy distillation 嚟恢復模型解釋決策嘅能力，呢個對於金融風險評估嘅可信度同透明度好重要。呢項研究顯示，專注於解釋嘅訓練方法可以同時提升 AI 系統喺高風險領域嘅準確度同可解釋性。</p>
+<p><a class="read-more" href="https://stripe.com/blog/learning-from-explanations" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">79 words</div>
+</article>
+<article class="article" id="a-stripe-2">
+<h3 class="article-title"><a href="#a-stripe-2">Billing customizations: change how discounts are applied</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://stripe.com/blog/billing-customizations-change-how-discounts-are-applied" rel="noopener" target="_blank">https://stripe.com/blog/billing-customizations-change-how-discounts-are-applied</a></span><span class="meta-date">📅 2026-11-17 08:00 UTC+8</span></div>
+<div class="article-body"><p>Stripe&#x27;s Billing system lets merchants go beyond standard fixed-amount or percentage coupons by customizing how discounts are calculated, supporting complex strategies such as price-targeted offers, buy-one-get-one deals, and interval-aware discounts with caps. These customizations can be created directly in the dashboard or through a TypeScript script that runs at the discount calculation extension point. This matters because businesses with nuanced pricing strategies need far more flexibility than a simple percentage off can offer.</p>
+<p>Stripe 嘅 Billing 系統令商家可以超越標準嘅固定金額或者百分比折扣，去自訂折扣嘅計算方式，支援好似針對特定價格嘅優惠、買一送一、同埋跟隨價格調整嘅上限呢啲複雜策略。商家可以透過 dashboard 直接建立呢啲自訂，或者寫 TypeScript 腳本喺折扣計算嘅 extension point 執行。呢個對有複雜定價策略嘅業務好重要，因為單靠一個百分比折扣未必夠用。</p>
+<p><a class="read-more" href="https://stripe.com/blog/billing-customizations-change-how-discounts-are-applied" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">88 words</div>
+</article>
+</section>
+<section class="source" id="src-github">
+<h2 class="source-title">GitHub Engineering <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-github-0">
+<h3 class="article-title"><a href="#a-github-0">Building the Agent Host Protocol for sessions that continue across devices</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/" rel="noopener" target="_blank">https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/</a></span><span class="meta-date">📅 2026-11-18 02:20 UTC+8</span></div>
+<div class="article-body"><p>GitHub has introduced the Agent Host Protocol (AHP), an open standard that lets AI agent sessions persist and continue seamlessly across different devices and applications, solving the long-standing problem of agents being locked to a single app window. The protocol is built around URI-identified channels and reducer-based state objects, and has already been implemented across five clients and two independent hosts written in different languages, proving its portability in practice. With libraries available in Rust, TypeScript, Kotlin, Swift, .NET, and Go, developers can now bring agent sessions into their own tools and workflows without needing bespoke integrations for every client.</p>
+<p>GitHub 出咗一個叫 Agent Host Protocol（AHP）嘅開放標準，令 AI agent 嘅 session 可以喺唔同裝置同應用之間無縫延續，解決咗之前 agent 只可以綁喺一個 app 入面、關咗窗就冇咗嘅問題。呢個協議用 URI 識別嘅 channel 同 reducer-based 狀態物件做核心，已經有五個 client 同兩個用唔同語言寫嘅 host 獨立實作咗，證明佢真係可以跨平台用。而家 Rust、TypeScript、Kotlin、Swift、.NET 同 Go 都有 library，開發者可以輕鬆將 agent session 接入自己嘅工具同工作流程。</p>
+<p><a class="read-more" href="https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">136 words</div>
+</article>
+<article class="article" id="a-github-1">
+<h3 class="article-title"><a href="#a-github-1">Inside GitHub’s new Git storage architecture</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/" rel="noopener" target="_blank">https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/</a></span><span class="meta-date">📅 2026-11-06 04:23 UTC+8</span></div>
+<div class="article-body"><p>GitHub has unveiled &quot;Project Rubicon,&quot; a new Git storage architecture built to handle the explosion of agent-driven development, capable of accepting thousands of writes per second and supporting 5,000 concurrent agents on a single repository. The design rests on the insight that Git objects are immutable and require no coordination, so only the tiny reference updates need consensus, which lets storage and compute scale independently through disposable virtual replicas backed by Azure Blob Storage. This positions GitHub to serve hundreds of millions of developers as AI agents increasingly push code around the clock.</p>
+<p>GitHub 公佈咗佢新嘅 Git 儲存架構「Project Rubicon」，專門為 AI agent 驅動嘅開發而設計，可以處理每秒幾千次寫入，支援同一個 repository 上面幾千個 agent 同時工作。呢個架構嘅核心思路係 Git 物件本身唔會變，所以唔需要協調，只有 reference 更新先需要共識，咁樣儲存同計算就可以各自獨立擴展。呢個架構令 GitHub 可以應對未來數億開發者用 AI agent 全天候寫代碼嘅需求。</p>
+<p><a class="read-more" href="https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">118 words</div>
+</article>
+<article class="article" id="a-github-2">
+<h3 class="article-title"><a href="#a-github-2">The bridge to agent-scale Git infrastructure</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/" rel="noopener" target="_blank">https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/</a></span><span class="meta-date">📅 2026-10-22 00:00 UTC+8</span></div>
+<div class="article-body"><p>GitHub is migrating its Git infrastructure to Azure to handle the explosive traffic growth driven by AI agents, and 99.99999% of repositories already live in both its own data centers and Azure. The remaining busiest repositories are being unlocked by a key architectural change: shifting write serialization from a repository-wide lock to per-reference granularity, which yields 3-4x higher throughput and removes the cross-region latency bottleneck. This step also introduces a virtual replica backed by Azure Blob Storage that decouples read and write paths so each can scale independently, serving as the bridge to GitHub&#x27;s next-generation storage architecture.</p>
+<p>GitHub 而家將佢嘅 Git 基礎設施遷移到 Azure，主要係因為 AI agent 帶嚟嘅流量暴增，而家已經有 99.99999% 嘅 repository 同時喺自己嘅數據中心同 Azure 上面。剩低嗰啲最繁忙嘅 repository 被一個 25ms 嘅跨區域延遲卡住，而佢哋嘅解決方法係將寫入序列化由整個 repository 層面改到單一 reference 層面，令吞吐量提升咗 3 到 4 倍。呢一步亦同時引入咗一個以 Azure Blob Storage 做後端嘅虛擬副本，將讀取同寫入分開獨立擴展，為下代儲存架構打下基礎。</p>
+<p><a class="read-more" href="https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">131 words</div>
+</article>
+</section>
+<section class="source" id="src-netflix">
+<h2 class="source-title">Netflix Tech Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-netflix-0">
+<h3 class="article-title"><a href="#a-netflix-0">Engineering AI Discover</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://netflixtechblog.com/engineering-ai-discover-e244944cdc38" rel="noopener" target="_blank">https://netflixtechblog.com/engineering-ai-discover-e244944cdc38</a></span><span class="meta-date">📅 2026-11-18 01:01 UTC+8</span></div>
+<div class="article-body"><p>Netflix has introduced AI Discover, a new feature in its TV app that lets members actively steer their viewing discovery by picking themes and narrowing down suggestions, moving beyond the traditional model of silent background-based recommendations. To make this work reliably on TV hardware, the company built a new intelligence layer — an agent harness with a controller and executor — that selectively combines large language models with its existing recommendation and catalog systems while enforcing strict safety, speed, and grounding constraints. The approach matters because it demonstrates how a major streaming platform can integrate generative AI into a consumer product at scale without sacrificing the reliability and safety that living-room experiences demand.</p>
+<p>Netflix 最近喺 TV app 入面出咗一個叫 AI Discover 嘅新功能，令用戶可以揀主題去搵啲睇乜，唔再淨係靠系統喺背景度默默推薦。為咗令呢個功能喺電視上面行得穩陣，佢哋建咗一個新嘅智能層，用 LLM 同埋原有嘅推薦系統一齊合作，同時確保速度、安全同埋推薦嘅準確性。呢個做法好重要，因為佢展示咗點樣可以喺大規模消費產品入面整合生成式 AI，而唔會犧牲用戶體驗。</p>
+<p><a class="read-more" href="https://netflixtechblog.com/engineering-ai-discover-e244944cdc38" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">128 words</div>
+</article>
+<article class="article" id="a-netflix-1">
+<h3 class="article-title"><a href="#a-netflix-1">Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808" rel="noopener" target="_blank">https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808</a></span><span class="meta-date">📅 2026-11-10 01:01 UTC+8</span></div>
+<div class="article-body"><p>Netflix has developed an automated factuality system that uses AI reasoning models to verify whether TV show synopses are accurate, addressing the challenge of checking thousands of titles across multiple languages at scale. By introducing confidence gating to reduce unnecessary model calls and improving alignment with human annotators&#x27; reasoning, the new system cuts per-synopsis costs by 52.4% while raising its ability to catch subtle factual errors from 0.77 to 0.86 recall. This matters because synopses are the primary tool viewers use to decide what to watch, and inaccurate or misleading descriptions can undermine trust in the platform.</p>
+<p>Netflix 開發咗一個自動事實核查系統，用 AI 推理模型去判斷劇集簡介有冇寫錯，解決咗成千上萬部劇同多種語言人手核對唔切嘅問題。新系統加入咗信心門檻機制去減少不必要嘅模型調用，同時令模型嘅推理同人類標註員更加一致，每份簡介成本降低咗 52.4%，捕捉細微事實錯誤嘅能力亦由 0.77 提升到 0.86。呢個好重要，因為簡介係觀眾決定睇唔睇一部劇嘅主要依據，唔準確或者誤導性嘅描述會影響用戶對平台嘅信任。</p>
+<p><a class="read-more" href="https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">109 words</div>
+</article>
+<article class="article" id="a-netflix-2">
+<h3 class="article-title"><a href="#a-netflix-2">Making Failure Diagnosis Reliable with Pensive AI</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015" rel="noopener" target="_blank">https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015</a></span><span class="meta-date">📅 2026-10-27 01:04 UTC+8</span></div>
+<div class="article-body"><p>Netflix&#x27;s Pensive AI system addresses the challenge of diagnosing the roughly 100,000 daily workload failures in its data platform by layering AI-assisted error extraction and on-demand debugging on top of its existing rule-based Pensive system. The AI extraction path automatically identifies relevant error spans from logs for every failed step, achieving 100% coverage including previously unknown failure modes, while a deeper on-demand debugging tool provides root-cause analysis and remediation guidance when needed. This hybrid approach of wrapping AI around deterministic processes enables broader coverage with controlled latency and cost, significantly reducing the manual engineering effort required to triage failures across Netflix&#x27;s data and ML infrastructure.</p>
+<p>Netflix 嘅 Pensive AI 系統係為咗解決每日大約十萬個 workload 失敗嘅診斷問題，喺原本用 regex 同手寫規則嘅 Pensive 系統上面加咗 AI 輔助嘅錯誤提取同按需調試功能。AI 提取路徑會自動喺每個失敗 step 嘅 log 入面搵出相關錯誤，做到 100% 覆蓋率，包括之前規則搞唔掂嘅未知失敗模式；而更深層嘅按需調試工具則喺用戶需要時提供根因分析同修復建議。呢種將 AI 包喺確定性流程入面嘅混合方法，令到覆蓋範圍更廣同時控制延遲同成本，大幅減少咗 Netflix 數據同 ML 基礎設施上人工排查失敗嘅工作量。</p>
+<p><a class="read-more" href="https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">135 words</div>
+</article>
+</section>
+<section class="source" id="src-aakashai">
+<h2 class="source-title">AI by Aakash <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-aakashai-0">
+<h3 class="article-title"><a href="#a-aakashai-0">Claude Sheets.</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.aibyaakash.com/p/claude-sheets" rel="noopener" target="_blank">https://www.aibyaakash.com/p/claude-sheets</a></span><span class="meta-date">📅 2026-11-17 10:04 UTC+8</span></div>
+<div class="article-body"><p>The article covers a turbulent week in AI, headlined by reports that Nvidia&#x27;s board forced CEO Jensen Huang out, triggering a $500 billion drop in market cap, while Anthropic launched Claude Sheets as a direct challenge to Microsoft Excel ahead of its public offering. A deep dive tests Claude Sheets against six other spreadsheet AIs on five real-world tasks, finding that Claude distinguishes itself by catching data quality issues that competitors missed. The piece frames Anthropic&#x27;s product strategy as a systematic move to become the platform where all work happens, targeting the office applications that Microsoft and Google have dominated for decades.</p>
+<p>呢篇文章講咗AI圈呢個星期嘅大事件，Nvidia董事會逼走咗Jensen Huang，市值一星期跌咗5000億美元，同時Anthropic推出咗Claude Sheets直接對住Microsoft Excel出招，仲準備上市。文章深入測試咗Claude Sheets同另外六個表格AI喺五個實際任務上嘅表現，發現Claude最識搵出數據問題。整體嚟講，Anthropic嘅產品策略係逐步將Claude變成一個完整嘅工作平台，目標係搶Microsoft同Google經營咗幾十年嘅辦公軟件市場。</p>
+<p><a class="read-more" href="https://www.aibyaakash.com/p/claude-sheets" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">111 words</div>
+</article>
+<article class="article" id="a-aakashai-1">
+<h3 class="article-title"><a href="#a-aakashai-1">Spotify&#x27;s 90% Trick.</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.aibyaakash.com/p/spotifys-90-trick" rel="noopener" target="_blank">https://www.aibyaakash.com/p/spotifys-90-trick</a></span><span class="meta-date">📅 2026-11-10 08:33 UTC+8</span></div>
+<div class="article-body"><p>Spotify&#x27;s co-CEO revealed that most senior engineers haven&#x27;t written a single line of code since December, as they now rely on Claude Code to fix bugs from Slack before even arriving at the office. To tackle the resulting surge in token costs, a product manager built an open-source plugin called Shunt that routes large file reads to a cheaper model like Gemini Flash, cutting token usage by up to 90% on big codebases. The finding matters because testing showed that 94% of AI coding spend goes to reading files rather than generating code, offering a practical and replicable path for companies to slash their AI bills.</p>
+<p>Spotify 共同 CEO 透露，佢哋大部分高級工程師自從十二月之後就冇再手寫過一行代碼，因為而家工程師可以喺 Slack 上面叫 Claude 修 bug，未返到公司已經 push 咗 fix 上線。但係咁樣用 Claude 用到 token 費用好高，所以一位 PM 開發咗一個開源插件叫 Shunt，將超過 350 行嘅大檔案交俾平嘅模型去讀，結果喺大型代碼庫上面平均減低咗 90% 嘅 token 用量。呢個發現好重要，因為測試顯示 AI 編碼開支嘅 94% 都係用喺讀取檔案上面，呢個方法可以幫企業大幅削減 AI 成本。</p>
+<p><a class="read-more" href="https://www.aibyaakash.com/p/spotifys-90-trick" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">142 words</div>
+</article>
+<article class="article" id="a-aakashai-2">
+<h3 class="article-title"><a href="#a-aakashai-2">Claude Duet.</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.aibyaakash.com/p/claude-duet-review" rel="noopener" target="_blank">https://www.aibyaakash.com/p/claude-duet-review</a></span><span class="meta-date">📅 2026-10-31 08:37 UTC+8</span></div>
+<div class="article-body"><p>Anthropic released Claude Duet on October 21, its entry into the growing proactive AI agent space alongside competitors like Instinct, Muse, and Grok Bot. The article also examines Anthropic&#x27;s S-1 filing, revealing a company growing 10x annually with over 11,900 enterprise customers heading toward an IPO at a $1.5 to $2 trillion valuation. The broader week of news includes Google&#x27;s Gemini 4 Carbon launch as it fights to reclaim its internet dominance and OpenAI&#x27;s disputed disproof of the Exponential Time Hypothesis.</p>
+<p>Anthropic 喺10月21號推出咗 Claude Duet，正式加入主動型 AI agent 呢場競賽，同 Instinct、Muse、Grok Bot 等產品一齊競爭。文章仲深入分析咗 Anthropic 嘅 S-1 文件，顯示公司每年收入增長10倍、有超過11,900間企業客戶，IPO 估值預計喺1.5至2萬億美元。呢個星期其他重點包括 Google 發布 Gemini 4 Carbon 重新插返入 AI 競賽，以及 OpenAI 稱推翻咗指數時間假設。</p>
+<p><a class="read-more" href="https://www.aibyaakash.com/p/claude-duet-review" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">110 words</div>
+</article>
+</section>
+<section class="source" id="src-raschka">
+<h2 class="source-title">Sebastian Raschka Magazine <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-raschka-0">
+<h3 class="article-title"><a href="#a-raschka-0">Understanding Positional Embeddings in Modern LLMs</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://magazine.sebastianraschka.com/p/understanding-positional-embeddings" rel="noopener" target="_blank">https://magazine.sebastianraschka.com/p/understanding-positional-embeddings</a></span><span class="meta-date">📅 2026-11-15 20:10 UTC+8</span></div>
+<div class="article-body"><p>呢篇文章深入講解咗大型語言模型點樣處理 token 位置資訊，由 GPT-2 嗰種學習式絕對位置嵌入一直覆蓋到 RoPE 等現代方法。文章解釋咗點解 causal mask 雖然已經俾咗隱式順序資訊，但模型仍然需要明確嘅位置信號先可以分辨唔同距離，亦會分析近期開源模型各自揀咗咩位置編碼策略。呢個基礎概念好重要，因為位置編碼係 LLM 理解語言順序嘅核心組件，想搞清楚當今架構趨勢就必須先明白呢層。</p>
+<p>The article provides a comprehensive technical walkthrough of how large language models encode positional information, covering the full spectrum from GPT-2&#x27;s learned absolute position embeddings to modern methods like RoPE, complete with visual examples, math, and a PyTorch implementation. It explains why explicit positional signals remain necessary even though causal attention masks already provide implicit ordering, and examines how recent open-weight models each choose among different positional encoding strategies. This matters because positional encoding is a foundational building block that underpins how LLMs process language, and understanding it is essential for making sense of current architecture trends.</p>
+<p><a class="read-more" href="https://magazine.sebastianraschka.com/p/understanding-positional-embeddings" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">113 words</div>
+</article>
+<article class="article" id="a-raschka-1">
+<h3 class="article-title"><a href="#a-raschka-1">Building Reasoning Models from the Ground Up: A Full Video Course</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://magazine.sebastianraschka.com/p/building-reasoning-models" rel="noopener" target="_blank">https://magazine.sebastianraschka.com/p/building-reasoning-models</a></span><span class="meta-date">📅 2026-10-24 19:14 UTC+8</span></div>
+<div class="article-body"><p>The article introduces an 11-hour, eight-video course that walks through building reasoning models from scratch in Python and PyTorch, starting from a pre-trained Qwen3 model and covering evaluation, inference-time scaling, reinforcement learning, and distillation. It also clarifies the relationship between conventional LLMs, reasoning models, and agent harnesses, positioning reasoning models as the &quot;engine&quot; powering modern AI agents. The course serves as a sequel to the author&#x27;s earlier LLM-from-scratch series and is accompanied by a companion book, making it a comprehensive resource for understanding how today&#x27;s most capable AI systems actually work.</p>
+<p>呢篇文章介紹咗一個11小時、八節影片嘅課程，用Python同PyTorch由零開始構建推理模型，以預訓練嘅Qwen3模型做起點，涵蓋評估、推理時縮放、強化學習同蒸餾等核心技術。文章亦解釋咗傳統LLM、推理模型同agent框架之間嘅關係，將推理模型定位為驅動現代AI agent嘅「引擎」。呢個課程係作者之前LLM由零構建系列嘅續集，並配有同書，為想深入了解當代AI系統運作原理嘅開發者提供咗一個全面嘅學習資源。</p>
+<p><a class="read-more" href="https://magazine.sebastianraschka.com/p/building-reasoning-models" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">97 words</div>
+</article>
+<article class="article" id="a-raschka-2">
+<h3 class="article-title"><a href="#a-raschka-2">Language Models for Text Classification: From Bag-of-Words to Jev</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://magazine.sebastianraschka.com/p/classifier-history-and-jev" rel="noopener" target="_blank">https://magazine.sebastianraschka.com/p/classifier-history-and-jev</a></span><span class="meta-date">📅 2026-09-29 18:50 UTC+8</span></div>
+<div class="article-body"><p>The article examines the recently released Jev AI model, a text classifier that has become a cultural phenomenon in technical communities, and situates it within the broader history of text classification methods. While Jev occupies a middle ground—faster and cheaper than large language models for classification tasks, yet more general than narrow task-specific classifiers—the author traces the evolution from bag-of-words representations and classic classifiers through word embeddings and neural networks to help readers understand what Jev does well and why it generates so much buzz.</p>
+<p>呢篇文章講緊最近推出嘅 Jev AI 模型，佢喺技術圈好紅，本質上係一個文字分類器。作者由最經典嘅 bag-of-words 同 naive Bayes 講起，一路講到 word embeddings 同神經網絡，幫讀者明白 Jev 點樣喺 LLM 同專用分類器之間搵到平衡——比 LLM 快同平，但又比專用模型更通用。</p>
+<p><a class="read-more" href="https://magazine.sebastianraschka.com/p/classifier-history-and-jev" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">107 words</div>
+</article>
+</section>
+<section class="source" id="src-xai">
+<h2 class="source-title">xAI News <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-xai-0">
+<h3 class="article-title"><a href="#a-xai-0">Using Grok Bot to detect and respond to incidents</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://x.ai/news/incident-sweep" rel="noopener" target="_blank">https://x.ai/news/incident-sweep</a></span><span class="meta-date">📅 2026-10-20 08:00 UTC+8</span></div>
+<div class="article-body"><p>SpaceXSI has built two AI teammates on Grok Bot to handle support incidents end to end: IncidentWatch monitors the ticket queue for sudden spikes in similar reports and alerts engineers, while IncidentSweep identifies affected tickets and clears them in an approved batch. During one incident, IncidentSweep resolved 204 tickets in about ten minutes with a single engineer review, a task that previously took hours of individual replies. The approach combines the speed of bulk actions with the control of per-ticket review, freeing the team from repetitive manual work.</p>
+<p>SpaceXSI 用 Grok Bot 建咗兩個 AI 隊友嚟處理事故期間嘅客訴工單：IncidentWatch 每五分鐘睇下有冇相似工單突然暴增，一發現就通知工程師；IncidentSweep 則負責將受影響嘅工單整理成批，經工程師審核後一齊回覆。有一次事故，IncidentSweep 大約 10 分鐘就清咗 204 張工單，之前呢樣嘢要逐張覆返，要搞幾耐。呢個做法將批量操作嘅速度同逐張審核嘅控制力結合咗埋，省返大量人手時間。</p>
+<p><a class="read-more" href="https://x.ai/news/incident-sweep" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">106 words</div>
+</article>
+<article class="article" id="a-xai-1">
+<h3 class="article-title"><a href="#a-xai-1">Introducing Grok Voice 3.0</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://x.ai/news/grok-voice-3" rel="noopener" target="_blank">https://x.ai/news/grok-voice-3</a></span><span class="meta-date">📅 2026-10-14 08:00 UTC+8</span></div>
+<div class="article-body"><p>xAI has announced Grok Voice 3.0, a speech-to-speech model that ranks first on the Speech-to-Speech Index with a score of 86.9 and achieves sub-second latency at a price of $0.08 per minute. The model already powers millions of daily conversations in Tesla vehicles and handles 20,000 Starlink customer calls per day, resolving roughly 70% without human intervention. It represents a significant step forward in making AI voice agents both highly accurate and cost-effective for enterprise use.</p>
+<p>xAI 正式推出 Grok Voice 3.0，呢個語音對語音模型喺 Speech-to-Speech Index 排第一，延遲唔夠一秒，而且每分鐘只收 0.08 美元。而家 Tesla 車入面同 Starlink 客服已經有幾百萬個對話用緊呢個模型，Starlink 每日處理兩萬通電話，大約七成唔使人工介入就解決咗。呢個模型既準確又平，對企業用 AI 語音代理嚟講係一個好重要嘅進步。</p>
+<p><a class="read-more" href="https://x.ai/news/grok-voice-3" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">97 words</div>
+</article>
+<article class="article" id="a-xai-2">
+<h3 class="article-title"><a href="#a-xai-2">Introducing The X Subscription</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://x.ai/news/x-subscription" rel="noopener" target="_blank">https://x.ai/news/x-subscription</a></span><span class="meta-date">📅 2026-10-12 08:00 UTC+8</span></div>
+<div class="article-body"><p>The X Subscription is a new unified plan that bundles Grok, Grok Bot, Cursor, and X Premium into a single subscription, with tiers ranging from free to $200 per month. The Premium tier at $30/month replaces what previously cost $90/month across three separate plans, and each tier offers more usage per dollar than the standalone plans it replaces. This matters because it represents the first AI subscription covering the full path from thinking and creating to building and sharing, potentially reshaping how consumers and businesses access AI tools.</p>
+<p>The X Subscription 係一個新嘅統一訂閱計劃，將 Grok、Grok Bot、Cursor 同 X Premium 全部打包做一個方案，價格由免費到每月 $200 不等。最吸引嘅係 Premium 層級每月 $30 就取代咗之前三個獨立計劃合共 $90 嘅費用，而且每個層級嘅用量都比以前獨立計劃更抵。呢個計劃嘅意義在於首次將 AI 由思考、創作到構建同分享嘅完整流程整合喺一個訂閱入面，對消費者同企業都有影響。</p>
+<p><a class="read-more" href="https://x.ai/news/x-subscription" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">112 words</div>
+</article>
+</section>
+</main>
+<footer class="colophon">
+  <p>Generated automatically · 2026-11-30 · Sources fetched live from each publisher's feed or site.</p>
+  <p>Summaries only — click "Read full article" for the original. All content © their respective publishers.</p>
+</footer>
+</body>
+</html>
