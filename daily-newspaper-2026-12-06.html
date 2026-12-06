@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Morning Newspaper — 2026-12-06</title>
+<style>
+:root {
+  --ink: #1a1a1a; --paper: #fdfdfb; --accent: #1a3a5c; --accent2: #b03a2e;
+  --muted: #6b7280; --line: #e5e7eb; --code-bg: #f3f4f6;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--paper); color: var(--ink);
+  max-width: 900px; margin: 0 auto; padding: 24px 20px 80px;
+  line-height: 1.7; font-size: 17px;
+}
+header.masthead {
+  text-align: center; border-bottom: 3px double var(--ink);
+  padding: 28px 0 20px; margin-bottom: 28px;
+}
+header.masthead h1 {
+  font-size: 2.6rem; margin: 0 0 6px; letter-spacing: -0.5px; font-weight: 800;
+}
+header.masthead .tagline { color: var(--muted); font-style: italic; font-size: 1.05rem; }
+header.masthead .dateline { margin-top: 10px; font-size: 0.95rem; color: var(--accent); font-weight: 600; letter-spacing: 0.5px; }
+header.masthead .stats { margin-top: 8px; font-size: 0.85rem; color: var(--muted); }
+.overview {
+  background: linear-gradient(135deg, #f0f4f8, #e8edf5); border: 1px solid var(--line); border-radius: 10px;
+  padding: 20px 24px; margin-bottom: 30px;
+}
+.overview h2 { font-size: 1.3rem; margin: 0 0 12px; border-bottom: 2px solid var(--accent2); padding-bottom: 8px; color: var(--accent2); }
+.overview p { margin: 0 0 10px; font-size: 0.98rem; line-height: 1.65; }
+.toc {
+  background: #f8fafc; border: 1px solid var(--line); border-radius: 10px;
+  padding: 20px 24px; margin-bottom: 40px;
+}
+.toc h2 { font-size: 1.3rem; margin: 0 0 14px; border-bottom: 2px solid var(--accent); padding-bottom: 8px; color: var(--accent); }
+.toc-source { margin-bottom: 16px; }
+.toc-src-name { font-weight: 700; font-size: 1.02rem; color: var(--accent); }
+.toc-count { color: var(--muted); font-size: 0.85rem; margin-left: 8px; }
+.toc-list { margin: 8px 0 0 0; padding-left: 22px; }
+.toc-list li { margin: 3px 0; font-size: 0.92rem; }
+.toc-list a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--line); }
+.toc-list a:hover { color: var(--accent2); border-bottom-color: var(--accent2); }
+section.source { margin-bottom: 56px; }
+.source-title {
+  font-size: 1.6rem; margin: 0 0 4px; padding: 14px 18px;
+  background: var(--accent); color: #fff; border-radius: 8px; letter-spacing: -0.3px;
+}
+.source-count { font-size: 0.9rem; opacity: 0.85; font-weight: 400; margin-left: 10px; }
+.source-summary {
+  background: linear-gradient(135deg, #f0f4f8, #e8edf5); border: 1px solid var(--line);
+  border-radius: 8px; padding: 14px 18px; margin: 12px 0 20px;
+}
+.source-summary-title {
+  font-size: 0.9rem; font-weight: 700; color: var(--accent2);
+  margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.5px;
+}
+.source-summary p { margin: 0 0 8px; font-size: 0.95rem; line-height: 1.6; }
+article.article {
+  border-left: 3px solid var(--line); padding: 6px 0 6px 20px; margin: 28px 0;
+  scroll-margin-top: 20px;
+}
+article.article:hover { border-left-color: var(--accent); }
+.article-title { font-size: 1.3rem; margin: 0 0 8px; line-height: 1.35; }
+.article-title a { color: var(--ink); text-decoration: none; }
+.article-title a:hover { color: var(--accent); }
+.article-meta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; font-size: 0.82rem; color: var(--muted); }
+.article-meta .meta-url a { color: var(--accent); word-break: break-all; }
+.article-meta .meta-warn { color: var(--accent2); font-weight: 600; }
+.article-body { font-size: 1rem; }
+.article-body p { margin: 0 0 14px; }
+.article-body a.read-more { color: var(--accent2); font-weight: 600; }
+.article-body a { color: var(--accent); }
+.article-words { font-size: 0.75rem; color: var(--muted); margin-top: 8px; text-align: right; }
+footer.colophon { border-top: 3px double var(--ink); margin-top: 60px; padding-top: 20px; text-align: center; color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 640px) {
+  body { font-size: 16px; padding: 16px 14px 60px; }
+  header.masthead h1 { font-size: 2rem; }
+  .toc { padding: 14px 16px; }
+}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+  <h1>The AI Morning Newspaper</h1>
+  <div class="tagline">Your daily briefing on artificial intelligence, from the world's leading tech sources</div>
+  <div class="dateline">2026-12-06</div>
+  <div class="stats">22 sources · 93 articles · 1,341,828 characters</div>
+</header>
+<div class="overview">
+<h2>In the Last 24 Hours</h2>
+<p>The AI and developer tooling landscape continues to evolve rapidly, with Simon Willison releasing Datasette Agent for SQLite analysis and the datasette-llm plugin to streamline API key management. In the realm of large language models, HackerNoon highlights a significant architectural shift where decomposing an 80-billion parameter monolith into Kubernetes micro-model pods reduced latency by 85%, while data shows that tiny text models under one billion parameters dominate downloads due to their efficiency. Further technical insights include a visual guide to word embeddings, strategies for optimizing voice agent latency through speculative execution, and the importance of designing semantically correct AI tool responses to prevent misinterpretation of structured data.</p>
+<p>Security and infrastructure challenges remain critical, with the emergence of Java4Shell, a critical vulnerability in OpenJDK allowing remote code execution via malformed Base64 input, and findings that revoking client secrets in Microsoft Entra ID does not immediately invalidate active access tokens. Cryptographic discussions clarify that while AI has not broken deployed systems, it aids in discovering implementation bugs, and a survey of web services reveals that RSA remains deeply embedded in identity verification despite the adoption of hybrid post-quantum key exchanges. Additionally, data migration practices are being refined, with advocates pushing for replayable S3 snapshots to validate Teradata-to-Snowflake transitions and a gradual strangler fig approach for modernizing legacy COBOL banking systems without full rewrites.</p>
+<p>On the consumer and business front, Apple is reportedly developing mycelium-based fake leather to replace TechWoven, while holiday sales see AirPods Pro 3 and AirPods 5 hitting record lows. The Apple Watch SE 3 and Series 12 are compared for holiday buyers, and indie app Streamlined offers high-density widgets for iPhone, though Apple’s new HomeView display faces criticism for restrictive widget limitations. Business analytics emphasize prioritizing Gross Revenue Retention over Net Revenue Retention to reveal true customer stability, while the shift from SEO to Generative Engine Optimization requires brands to build Search Authority. Ethereum education resources have expanded with curated collections of blog posts, and DeepSeek’s Super-Agent is noted for shifting the attention bottleneck in multi-agent systems, alongside Nvidia’s boardroom changes and SpaceX’s Qualcomm partnership.</p>
+<p>AI 同開發工具嘅發展繼續飛快，Simon Willison 推出咗 Datasette Agent 同 datasette-llm 插件，方便用戶分析 SQLite 數據同管理 API key。喺大語言模型方面，HackerNoon 指出將 800 億參數嘅單體模型拆分成 Kubernetes 微服務後，延遲減低咗 85%，而數據顯示一億參數以下嘅小型模型因為效率高而下載量最高。其他技術重點包括詞向量嘅視覺化指南、透過推測執行優化語音代理延遲，以及設計語義正確嘅 AI 工具回應以避免誤解結構化數據。</p>
+<p>安全同基礎設施挑戰依然嚴峻，Java4Shell 漏洞允許透過畸形 Base64 輸入進行遠程代碼執行，而微軟 Entra ID 嘅發現顯示撤銷客戶端密鑰並唔會即時使現有訪問令牌失效。加密學討論澄清 AI 尚未破解現有系統，但有助發現實作錯誤，且調查顯示 RSA 仍然深植於身份驗證中。數據遷移實踐亦在改進，提倡使用可重放嘅 S3 快照來驗證 Teradata 到 Snowflake 嘅遷移，並建議用漸進式方法現代化舊有 COBOL 銀行系統。</p>
+<p>消費者同商業方面，Apple 據報正開發菌絲體人造皮革取代 TechWoven，而 AirPods Pro 3 同 AirPods 5 喺假期促銷中創下歷史低價。Apple Watch SE 3 同 Series 12 被比較以助消費者選擇，獨立應用 Streamlined 提供高密度 iPhone 小部件，但 Apple 新嘅 HomeView 顯示器因小部件限制而受批評。商業分析強調應優先考慮總收入留存率而非淨收入留存率以揭示真實客戶穩定性，而從 SEO 轉向生成式引擎優化要求品牌建立搜尋權威。以太坊教育資源擴展，DeepSeek 嘅 Super-Agent 被指出將多代理系統嘅注意力瓶頸轉移，同時 Nvidia 董事會變動同 SpaceX 同 Qualcomm 嘅合作亦受關注。</p>
+</div>
+<nav class="toc">
+  <h2>Table of Contents</h2>
+  <div class="toc-source"><span class="toc-src-name">DEV Community</span> <span class="toc-count">12 articles</span><ol class="toc-list">
+<li><a href="#a-devto-0">The WebAssembly Component Model Turns Portability Into a Contract</a></li>
+<li><a href="#a-devto-1">Software Escrow: Who Actually Needs It</a></li>
+<li><a href="#a-devto-2">The five-star flood: why an app&#x27;s share of bad reviews depends on when it asks for a ratin</a></li>
+<li><a href="#a-devto-3">Building an Islamic App for Libya in 2027: Custom Development or a Ready-Made Reader?</a></li>
+<li><a href="#a-devto-4">شرح ?? و || في JavaScript: الصفر قيمة مش فراغ</a></li>
+<li><a href="#a-devto-5">Our news monitor flagged the same story as missed three times today. It was wrong every ti</a></li>
+<li><a href="#a-devto-6">Scrape complete Reddit comment threads in Python</a></li>
+<li><a href="#a-devto-7">Building a Multi-Signal TWAP Polymarket Trading Bot</a></li>
+<li><a href="#a-devto-8">Running your first local model with Ollama without wasting an afternoon</a></li>
+<li><a href="#a-devto-9">ISC2 AI Security Certification Pilot (2026) Study Guide: 6-Domain Breakdown and 2 Practice</a></li>
+<li><a href="#a-devto-10">One Search Result Is Enough. Why Is My Go Goroutine Still Running?</a></li>
+<li><a href="#a-devto-11">A Wallet on the Sidewalk Under Camera Surveillance: Why Cybersecurity Forgot the Basic Law</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Hacker News</span> <span class="toc-count">14 articles</span><ol class="toc-list">
+<li><a href="#a-hackernews-0">Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan</a></li>
+<li><a href="#a-hackernews-1">How fast can you break an elliptic curve?</a></li>
+<li><a href="#a-hackernews-2">US home prices: record highs in dollars, but not after inflation</a></li>
+<li><a href="#a-hackernews-3">Using Kindle Paperwhite first gen (5th gen) in 2026</a></li>
+<li><a href="#a-hackernews-4">Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB</a></li>
+<li><a href="#a-hackernews-5">Project Gutenberg stuck offline after vandal turns book pages into link farm</a></li>
+<li><a href="#a-hackernews-6">Cracking the cryptogram in a Zürich law firm&#x27;s window</a></li>
+<li><a href="#a-hackernews-7">Making Open-Source Models Reliable Research Assistants for Mathematicians</a></li>
+<li><a href="#a-hackernews-8">OpenAI&#x27;s CFO reveals &quot;$3B ad run rate&quot; was annualized off ONE DAY</a></li>
+<li><a href="#a-hackernews-9">Mt. Gox still hasn&#x27;t finished paying creditors, 12 years on</a></li>
+<li><a href="#a-hackernews-10">LLM UI Smells and How to Avoid Them</a></li>
+<li><a href="#a-hackernews-11">Local models are good enough now</a></li>
+<li><a href="#a-hackernews-12">OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</a></li>
+<li><a href="#a-hackernews-13">MAI Transcribe 2.5: The new frontier of speech recognition</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">TechCrunch AI</span> <span class="toc-count">2 articles</span><ol class="toc-list">
+<li><a href="#a-techcrunchai-0">Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</a></li>
+<li><a href="#a-techcrunchai-1">OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">The Verge AI</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-verge-0">YouTube is demonetizing AI music</a></li>
+<li><a href="#a-verge-1">Brooklyn art space faces backlash after hosting Palantir holiday party</a></li>
+<li><a href="#a-verge-2">OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">HackerNoon</span> <span class="toc-count">20 articles</span><ol class="toc-list">
+<li><a href="#a-hackernoon-0">Modernising COBOL Banking Systems Without Rewriting Everything</a></li>
+<li><a href="#a-hackernoon-1">Managing GitHub Copilot Capacity With Spec-Driven Development</a></li>
+<li><a href="#a-hackernoon-2">The HackerNoon Newsletter: AI Monolith vs. Micro-Model Pods: 85% Lower Latency (12/6/2026)</a></li>
+<li><a href="#a-hackernoon-3">Testing Access Token Revocation in Microsoft Entra ID and Microsoft Graph</a></li>
+<li><a href="#a-hackernoon-4">Under 1B Parameters, 716M Downloads a Month: Top 150 Tiny Text Models Ranked</a></li>
+<li><a href="#a-hackernoon-5">Designing Semantically Correct AI Tool Responses With WebMCP</a></li>
+<li><a href="#a-hackernoon-6">The TechBeat: DeepSeek&#x27;s Super-Agent Moves the Attention Bottleneck From Your Feed to Your</a></li>
+<li><a href="#a-hackernoon-7">97 Blog Posts To Learn About Ethereum Top Story</a></li>
+<li><a href="#a-hackernoon-8">A Visual Guide to Word Embeddings, Cosine Similarity, and Vector Arithmetic</a></li>
+<li><a href="#a-hackernoon-9">Your Voice Agent Is Slow Because It Waits Its Turn</a></li>
+<li><a href="#a-hackernoon-10">Java4Shell (CVE-2026-114938): Affected Systems, Detection, and Mitigation</a></li>
+<li><a href="#a-hackernoon-11">Validating Teradata-to-Snowflake Migrations With Replayable S3 Snapshots</a></li>
+<li><a href="#a-hackernoon-12">The 2027 AI Search Playbook: 7 Ways to Become Part of the Answer</a></li>
+<li><a href="#a-hackernoon-13">Always Ask for Gross Revenue Retention Before Net Revenue Retention</a></li>
+<li><a href="#a-hackernoon-14">What AI Has Actually Broken in Cryptography So Far</a></li>
+<li><a href="#a-hackernoon-15">How I Built a Lightweight Vertical Carousel With React and CSS Scroll-Snap</a></li>
+<li><a href="#a-hackernoon-16">What Happens to the Web If RSA Breaks?</a></li>
+<li><a href="#a-hackernoon-17">234 Blog Posts To Learn About Ethereum Blockchain</a></li>
+<li><a href="#a-hackernoon-18">eToro CEO Yoni Assia Launches Quantum-Resistant Bitcoin Testnet as 6.9M BTC Sit Exposed</a></li>
+<li><a href="#a-hackernoon-19">I Am the Phoenix</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">9to5Mac</span> <span class="toc-count">5 articles</span><ol class="toc-list">
+<li><a href="#a-9to5mac-0">Apple developing new fake leather material to replace TechWoven: report</a></li>
+<li><a href="#a-9to5mac-1">Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?</a></li>
+<li><a href="#a-9to5mac-2">AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89</a></li>
+<li><a href="#a-9to5mac-3">Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone</a></li>
+<li><a href="#a-9to5mac-4">HomeView is great, but its widgets have room for improvement</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Latent Space</span> <span class="toc-count">1 articles</span><ol class="toc-list">
+<li><a href="#a-latentspace-0">NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Simon Willison</span> <span class="toc-count">2 articles</span><ol class="toc-list">
+<li><a href="#a-simonwillison-0">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></li>
+<li><a href="#a-simonwillison-1">datasette-llm 0.2a0</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">AI by Aakash</span> <span class="toc-count">1 articles</span><ol class="toc-list">
+<li><a href="#a-aakashai-0">Claude Meetings.</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">OpenAI News</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-openai-0">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></li>
+<li><a href="#a-openai-1">Expanding AI access for California’s public servants</a></li>
+<li><a href="#a-openai-2">Sierra completes 3 months of work in 2 days with Codex</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Hugging Face Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-huggingface-0">Ash: a leading Physical AI model built for the edge</a></li>
+<li><a href="#a-huggingface-1">Welcome Qwen 4: Cutting-edge intelligence on-device</a></li>
+<li><a href="#a-huggingface-2">Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Deep Learning AI — The Batch</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-thebatch-0">Issue 382</a></li>
+<li><a href="#a-thebatch-1">Issue 381</a></li>
+<li><a href="#a-thebatch-2">Issue 380</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Google Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-googleblog-0">Googlebook’s December update makes organizing, multitasking, and gaming easier.</a></li>
+<li><a href="#a-googleblog-1">Try Pillowfort, an experimental game creation tool built with game creators</a></li>
+<li><a href="#a-googleblog-2">Introducing mid-conversation instructions in the Gemini API</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Cloudflare Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-cloudflare-0">Project Quantum Leap: Cloudflare will be fully post-quantum in 2027</a></li>
+<li><a href="#a-cloudflare-1">Varlock is joining Cloudflare</a></li>
+<li><a href="#a-cloudflare-2">Post-quantum cryptography is still safe</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">GitHub Engineering</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-github-0">How do you build securely when AI is writing more of the code?</a></li>
+<li><a href="#a-github-1">More agents, fewer blind spots: Inside GitHub Copilot code review</a></li>
+<li><a href="#a-github-2">Private vulnerability reporting is reshaping open source security on GitHub</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Google DeepMind</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-deepmind-0">CellGemma: Predicting cell responses to help accelerate cancer research</a></li>
+<li><a href="#a-deepmind-1">Accurate scientific data curation and citation verification with Google Antigravity</a></li>
+<li><a href="#a-deepmind-2">From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigra</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Netflix Tech Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-netflix-0">How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</a></li>
+<li><a href="#a-netflix-1">Engineering AI Discover</a></li>
+<li><a href="#a-netflix-2">Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Stripe Engineering</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-stripe-0">Transcending Borders: Stripe’s Global Money Management Platform</a></li>
+<li><a href="#a-stripe-1">Stripe evals: Measuring real-world coding agent performance</a></li>
+<li><a href="#a-stripe-2">Learning from explanations</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">AWS Architecture Blog</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-aws-0">How Bee implemented Zero Operator Access for personal AI on AWS</a></li>
+<li><a href="#a-aws-1">AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS</a></li>
+<li><a href="#a-aws-2">How Country Road Group built a pattern-driven integration solution on AWS</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Sebastian Raschka Magazine</span> <span class="toc-count">3 articles</span><ol class="toc-list">
+<li><a href="#a-raschka-0">Understanding Positional Embeddings in Modern LLMs</a></li>
+<li><a href="#a-raschka-1">Building Reasoning Models from the Ground Up: A Full Video Course</a></li>
+<li><a href="#a-raschka-2">Language Models for Text Classification: From Bag-of-Words to Jev</a></li>
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">xAI News</span> <span class="toc-count">0 articles</span><ol class="toc-list">
+</ol></div>
+<div class="toc-source"><span class="toc-src-name">Anthropic News</span> <span class="toc-count">0 articles</span><ol class="toc-list">
+</ol></div>
+</nav>
+<main>
+<section class="source" id="src-devto">
+<h2 class="source-title">DEV Community <span class="source-count">12 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>DevTo’s latest coverage spans critical infrastructure topics, ranging from WebAssembly’s shift toward explicit security contracts and the pitfalls of software escrow to practical engineering challenges like Go goroutine leaks and JavaScript’s nullish coalescing operator. The platform also highlights data integrity issues in news monitoring and Reddit scraping, alongside emerging trends in local AI model deployment, Polymarket trading bots, and the physical limitations of modern cybersecurity frameworks.</p>
+<p>DevTo 過去二十四小時嘅內容涵蓋咗好多關鍵技術議題，包括 WebAssembly 嘅安全合約機制、軟件託管嘅潛在風險，以及 Go 語言協程洩漏同 JavaScript 空值合併運算符嘅實用技巧。另外仲討論咗新聞監控系統嘅誤報問題、Reddit 數據抓取嘅局限性，同埋本地 AI 模型部署、Polymarket 交易機器人開發同網絡安全物理層面嘅反思。</p>
+</div>
+<article class="article" id="a-devto-0">
+<h3 class="article-title"><a href="#a-devto-0">The WebAssembly Component Model Turns Portability Into a Contract</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/neticslabs/the-webassembly-component-model-turns-portability-into-a-contract-1fn9" rel="noopener" target="_blank">https://dev.to/neticslabs/the-webassembly-component-model-turns-portability-into-a-contract-1fn9</a></span><span class="meta-date">📅 2026-12-07 03:00 UTC+8</span></div>
+<div class="article-body"><p>The WebAssembly Component Model redefines portability as an explicit contract between code and host, emphasizing that interface definitions like WIT and WASI must be paired with rigorous capability policies to ensure security. This approach shifts the focus from binary compatibility to managing authority and dependencies, ensuring that components do not silently acquire unintended privileges when moved across environments.</p>
+<p>WebAssembly Component Model 將可移植性重新定義為代碼與宿主之間的明確合約，強調 WIT 和 WASI 等介面定義必須配合嚴格的能力策略以確保安全。這種方法將重點從二進制兼容性轉向管理權限和依賴關係，確保組件在跨環境遷移時不會靜默地獲得非預期的特權。</p>
+<p><a class="read-more" href="https://dev.to/neticslabs/the-webassembly-component-model-turns-portability-into-a-contract-1fn9" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">70 words</div>
+</article>
+<article class="article" id="a-devto-1">
+<h3 class="article-title"><a href="#a-devto-1">Software Escrow: Who Actually Needs It</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/mecanik-dev/software-escrow-who-actually-needs-it-4i7" rel="noopener" target="_blank">https://dev.to/mecanik-dev/software-escrow-who-actually-needs-it-4i7</a></span><span class="meta-date">📅 2026-12-07 03:00 UTC+8</span></div>
+<div class="article-body"><p>Software escrow agreements often fail to provide genuine continuity because they frequently lack verified build instructions and infrastructure details, rendering the deposited source code useless during a crisis. The article argues that businesses must prioritize rigorous verification and negotiate broader release triggers, or alternatively focus on data extraction rights and IP ownership for hosted solutions. This distinction is critical for companies to avoid paying for a false sense of security that collapses when a supplier actually fails.</p>
+<p>軟件託管協議往往因為缺乏經過驗證的構建說明和基礎設施細節而無法提供真正的業務連續性，導致在供應商倒閉時，託管的源代碼實際上毫無用處。文章建議企業應優先確保託管內容經過嚴格驗證並協商更廣泛的釋放條件，或者對於託管軟件而言，更應專注於數據提取權和知識產權擁有權。厘清這一點至關重要，因為這能幫助企業避免花錢買來一份在真正發生危機時根本不起作用的虛假安全感。</p>
+<p><a class="read-more" href="https://dev.to/mecanik-dev/software-escrow-who-actually-needs-it-4i7" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">82 words</div>
+</article>
+<article class="article" id="a-devto-2">
+<h3 class="article-title"><a href="#a-devto-2">The five-star flood: why an app&#x27;s share of bad reviews depends on when it asks for a rating</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/makerio/the-five-star-flood-why-an-apps-share-of-bad-reviews-depends-on-when-it-asks-for-a-rating-1m4c" rel="noopener" target="_blank">https://dev.to/makerio/the-five-star-flood-why-an-apps-share-of-bad-reviews-depends-on-when-it-asks-for-a-rating-1m4c</a></span><span class="meta-date">📅 2026-12-07 03:00 UTC+8</span></div>
+<div class="article-body"><p>An analysis of 59 apps reveals that the timing of in-app rating requests significantly skews App Store scores, with apps prompting happy users showing far fewer negative reviews than those that do not. This correlation highlights how short, five-star reviews generated by prompts can mask underlying user dissatisfaction, making direct comparisons of star ratings misleading without examining review length and volume.</p>
+<p>分析顯示，應用程序在用戶滿意時彈出評分請求會嚴重影響App Store的評分，導致負面評論比例大幅下降。這種由短評掩蓋真實用戶不滿的現象，使得單看星級評分進行比較變得極具誤導性，必須結合評論長度和數量來綜合判斷。</p>
+<p><a class="read-more" href="https://dev.to/makerio/the-five-star-flood-why-an-apps-share-of-bad-reviews-depends-on-when-it-asks-for-a-rating-1m4c" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">67 words</div>
+</article>
+<article class="article" id="a-devto-3">
+<h3 class="article-title"><a href="#a-devto-3">Building an Islamic App for Libya in 2027: Custom Development or a Ready-Made Reader?</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/chirag_agrawal_a40b228356/building-an-islamic-app-for-libya-in-2027-custom-development-or-a-ready-made-reader-hjn" rel="noopener" target="_blank">https://dev.to/chirag_agrawal_a40b228356/building-an-islamic-app-for-libya-in-2027-custom-development-or-a-ready-made-reader-hjn</a></span><span class="meta-date">📅 2026-12-07 03:00 UTC+8</span></div>
+<div class="article-body"><p>A 2027 Libyan Islamic app project must prioritize verifiable content ownership and robust offline update mechanisms over rapid deployment, whether choosing custom development or ready-made templates. The article outlines critical engineering workflows, including a detailed domain model for tracking content packages, source registers, and review approvals, to ensure corrections can reach devices without full application releases. This strategic focus matters because opaque supply chains and rigid update processes can undermine trust and operational efficiency in religious digital services.</p>
+<p>2027年喺利比亞開發伊斯蘭應用時，關鍵唔係求快，而係要確保內容擁有權清晰同埋離線更新機制穩健，無論係自訂開發定係用現成模板。文章詳細講解咗工程工作流程，包括點樣透過內容包、來源登記同審核批准呢啲數據模型，去確保修正內容可以順利推送到用戶裝置，唔使每次都要重新發布整個應用。呢個策略好重要，因為如果內容供應鏈唔透明或者更新流程太僵硬，會直接影響用戶信任同埋日常運作效率。</p>
+<p><a class="read-more" href="https://dev.to/chirag_agrawal_a40b228356/building-an-islamic-app-for-libya-in-2027-custom-development-or-a-ready-made-reader-hjn" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">83 words</div>
+</article>
+<article class="article" id="a-devto-4">
+<h3 class="article-title"><a href="#a-devto-4">شرح ?? و || في JavaScript: الصفر قيمة مش فراغ</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/mtg9ing/shrh-w-fy-javascript-lsfr-qym-msh-frg-41fk" rel="noopener" target="_blank">https://dev.to/mtg9ing/shrh-w-fy-javascript-lsfr-qym-msh-frg-41fk</a></span><span class="meta-date">📅 2026-12-07 02:59 UTC+8</span></div>
+<div class="article-body"><p>A JavaScript developer highlights a common bug where the logical OR operator (||) incorrectly replaces a valid zero value with a default number, because it treats zero as falsy. The article explains that the nullish coalescing operator (??) should be used instead when zero or empty strings are meaningful values, as it only defaults on null or undefined. This distinction is crucial for preventing silent data errors in configurations and numerical settings.</p>
+<p>JavaScript 入面用 || 做 default value 有陷阱，因為佢會將 0 當做 falsy 處理，令原本有效嘅 0 變成預設值。如果 0 或者空字串係有意義嘅數據，應該改用 ?? (nullish coalescing)，因為佢只係喺 null 或 undefined 時先會 fallback。呢個細節好重要，因為錯誤通常係無聲無息咁發生，好難搵出嚟。</p>
+<p><a class="read-more" href="https://dev.to/mtg9ing/shrh-w-fy-javascript-lsfr-qym-msh-frg-41fk" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">99 words</div>
+</article>
+<article class="article" id="a-devto-5">
+<h3 class="article-title"><a href="#a-devto-5">Our news monitor flagged the same story as missed three times today. It was wrong every time.</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/matthew_douglas_2fa684680/our-news-monitor-flagged-the-same-story-as-missed-three-times-today-it-was-wrong-every-time-1260" rel="noopener" target="_blank">https://dev.to/matthew_douglas_2fa684680/our-news-monitor-flagged-the-same-story-as-missed-three-times-today-it-was-wrong-every-time-1260</a></span><span class="meta-date">📅 2026-12-07 02:59 UTC+8</span></div>
+<div class="article-body"><p>A news monitoring system falsely flagged Senator Chuck Schumer’s retirement announcement as a missed story three times, mistaking duplicate suppression markers for failed deliveries. The incident highlights persistent technical flaws, including incorrect corroboration counts and send tallies, which continue to generate false positives despite the story being successfully distributed.</p>
+<p>新聞監控系統三次錯誤標記參議員舒默的退休消息為漏報，因為它將重複內容的抑制標記誤認為發送失敗。這起事件暴露了系統中持續存在的技術缺陷，包括錯誤的佐證計數和發送統計，導致即使消息已成功分發，仍不斷產生誤報。</p>
+<p><a class="read-more" href="https://dev.to/matthew_douglas_2fa684680/our-news-monitor-flagged-the-same-story-as-missed-three-times-today-it-was-wrong-every-time-1260" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">54 words</div>
+</article>
+<article class="article" id="a-devto-6">
+<h3 class="article-title"><a href="#a-devto-6">Scrape complete Reddit comment threads in Python</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/everyinfrahq/scrape-complete-reddit-comment-threads-in-python-m0i" rel="noopener" target="_blank">https://dev.to/everyinfrahq/scrape-complete-reddit-comment-threads-in-python-m0i</a></span><span class="meta-date">📅 2026-12-07 02:59 UTC+8</span></div>
+<div class="article-body"><p>A technical analysis reveals that scraping Reddit comments via PRAW often yields incomplete data, as the library’s default settings fail to expand deep comment threads, resulting in less than one percent retrieval for large discussions. The study highlights significant variability in API responses and notes that Reddit’s recent policy changes, including the closure of new API access requests, make traditional scraping methods increasingly unreliable.</p>
+<p>呢篇技術分析指出用 PRAW 抓取 Reddit 評論時，由於預設設定無法展開深層回覆，大規模討論串往往只能取回不足百分之一的數據。研究亦發現 API 回應存在不穩定性，加上 Reddit 近期收緊政策並停止接受新 API 申請，令傳統抓取方法變得越來越不可靠。</p>
+<p><a class="read-more" href="https://dev.to/everyinfrahq/scrape-complete-reddit-comment-threads-in-python-m0i" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">79 words</div>
+</article>
+<article class="article" id="a-devto-7">
+<h3 class="article-title"><a href="#a-devto-7">Building a Multi-Signal TWAP Polymarket Trading Bot</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/soulcrancerdev/building-a-multi-signal-twap-polymarket-trading-bot-2me0" rel="noopener" target="_blank">https://dev.to/soulcrancerdev/building-a-multi-signal-twap-polymarket-trading-bot-2me0</a></span><span class="meta-date">📅 2026-12-07 02:58 UTC+8</span></div>
+<div class="article-body"><p>This article explores the engineering of a multi-signal trading bot for Polymarket that integrates TWAP deviations, momentum, order flow, and order-book imbalance to filter out market noise. It highlights the critical risk of signal correlation, where multiple indicators may simply reflect the same underlying price movement rather than providing independent confirmation. The author argues that distinguishing between executed activity and displayed liquidity is essential for building a robust quantitative strategy that avoids false confidence.</p>
+<p>呢篇文介紹點樣喺 Polymarket 起一個多信號交易機械人，結合 TWAP 偏差、動量、訂單流同盤口失衡嚟過濾市場噪音。作者強調要留意信號之間嘅相關性，因為好多時幾個指標其實都係反映同一個價格變動，唔係真正嘅獨立確認。分辨實際成交同掛單意向好重要，咁先至可以建立一個穩健嘅量化策略，避免俾虛假嘅信心誤導。</p>
+<p><a class="read-more" href="https://dev.to/soulcrancerdev/building-a-multi-signal-twap-polymarket-trading-bot-2me0" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">83 words</div>
+</article>
+<article class="article" id="a-devto-8">
+<h3 class="article-title"><a href="#a-devto-8">Running your first local model with Ollama without wasting an afternoon</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/pqc182/running-your-first-local-model-with-ollama-without-wasting-an-afternoon-523i" rel="noopener" target="_blank">https://dev.to/pqc182/running-your-first-local-model-with-ollama-without-wasting-an-afternoon-523i</a></span><span class="meta-date">📅 2026-12-07 02:57 UTC+8</span></div>
+<div class="article-body"><p>This guide offers a practical, step-by-step approach to setting up Ollama for local AI models by prioritizing verification over immediate large-scale downloads. It details essential configuration steps such as relocating model directories to prevent system drive issues and selecting appropriate quantization levels based on actual hardware performance rather than theoretical specs. By establishing a reliable baseline with small models and addressing common troubleshooting pitfalls, the article ensures users can efficiently deploy and scale local AI services without wasting time on avoidable technical errors.</p>
+<p>呢篇指南教點樣用 Ollama 喺本地跑 AI 模型，重點係先裝細模型驗證環境，唔好一開波就落大模型搞到成日死機。佢詳細講點樣改設定將模型搬離系統碟，仲有點樣根據自己機嘅實際表現去揀量化版本，唔好淨係睇規格書。透過建立一個可靠嘅基礎同解決常見問題，讀者可以更有效率咁部署本地 AI，唔使浪費時間搞啲唔必要嘅技術錯誤。</p>
+<p><a class="read-more" href="https://dev.to/pqc182/running-your-first-local-model-with-ollama-without-wasting-an-afternoon-523i" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">93 words</div>
+</article>
+<article class="article" id="a-devto-9">
+<h3 class="article-title"><a href="#a-devto-9">ISC2 AI Security Certification Pilot (2026) Study Guide: 6-Domain Breakdown and 2 Practice Scenarios</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/nordiccybercompliance/isc2-ai-security-certification-pilot-2026-study-guide-6-domain-breakdown-and-2-practice-scenarios-252n" rel="noopener" target="_blank">https://dev.to/nordiccybercompliance/isc2-ai-security-certification-pilot-2026-study-guide-6-domain-breakdown-and-2-practice-scenarios-252n</a></span><span class="meta-date">📅 2026-12-07 02:57 UTC+8</span></div>
+<div class="article-body"><p>ISC2 has released a study guide for its invitation-only AI Security Certification Pilot, detailing a 160-question exam structure across six weighted domains focused on governance, architecture, and incident response. The guide highlights critical decision boundaries such as binding approvals to exact execution bytes and constraining delegated agent tokens, while providing practice scenarios to help security professionals prepare for potential future operational certifications.</p>
+<p>ISC2 推出咗 AI 安全認證試點嘅學習指南，詳細介紹咗涵蓋六個領域嘅 160 題考試結構，重點包括治理、架構同事故應對。指南強調咗將審批綁定到確切執行字節同限制代理令牌權限等關鍵決策邊界，並提供練習場景，協助安全專業人士為未來可能推出嘅正式認證做好準備。</p>
+<p><a class="read-more" href="https://dev.to/nordiccybercompliance/isc2-ai-security-certification-pilot-2026-study-guide-6-domain-breakdown-and-2-practice-scenarios-252n" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">72 words</div>
+</article>
+<article class="article" id="a-devto-10">
+<h3 class="article-title"><a href="#a-devto-10">One Search Result Is Enough. Why Is My Go Goroutine Still Running?</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/alex_andi_c3b1c648ffce94a/one-search-result-is-enough-why-is-my-go-goroutine-still-running-4n7i" rel="noopener" target="_blank">https://dev.to/alex_andi_c3b1c648ffce94a/one-search-result-is-enough-why-is-my-go-goroutine-still-running-4n7i</a></span><span class="meta-date">📅 2026-12-07 02:56 UTC+8</span></div>
+<div class="article-body"><p>A Go developer discovers a subtle goroutine leak in a blog search preview feature, where the worker process hangs indefinitely if the consumer stops reading before the producer finishes sending results. The article demonstrates how unbuffered channels cause deadlocks when a receiver exits early and explains why common fixes like buffering or closing channels are insufficient. It concludes that using a `select` statement with a cancellable context is the robust solution to ensure workers can gracefully terminate even when blocked on channel sends.</p>
+<p>一篇關於 Go 語言的文章指出，博客搜尋預覽功能存在一個 goroutine 洩漏問題，當消費者停止讀取而生產者仍在發送結果時，工作程序會無限卡住。文章解釋了無緩衝通道如何導致死鎖，並說明為何單純增加緩衝或關閉通道並非最佳解法。最終建議使用帶有可取消上下文的 `select` 語句，確保工作程序即使在通道發送阻塞時也能優雅終止。</p>
+<p><a class="read-more" href="https://dev.to/alex_andi_c3b1c648ffce94a/one-search-result-is-enough-why-is-my-go-goroutine-still-running-4n7i" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">94 words</div>
+</article>
+<article class="article" id="a-devto-11">
+<h3 class="article-title"><a href="#a-devto-11">A Wallet on the Sidewalk Under Camera Surveillance: Why Cybersecurity Forgot the Basic Laws of Physical Security | TLLGeek</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://dev.to/tllgeek/a-wallet-on-the-sidewalk-under-camera-surveillance-why-cybersecurity-forgot-the-basic-laws-of-4ock" rel="noopener" target="_blank">https://dev.to/tllgeek/a-wallet-on-the-sidewalk-under-camera-surveillance-why-cybersecurity-forgot-the-basic-laws-of-4ock</a></span><span class="meta-date">📅 2026-12-07 02:56 UTC+8</span></div>
+<div class="article-body"><p>The article argues that modern cybersecurity often mistakes monitoring for protection, comparing software layers to flimsy drywall that fails to delay attackers. It emphasizes that true security requires physical-style resistance and proper layering to buy time, rather than relying on alarms that merely record breaches after they occur.</p>
+<p>呢篇文章批評現代網絡安全往往將監控誤認為係保護，將軟件層比喻為脆弱嘅石膏板，根本無法有效阻擋攻擊者。文章強調真正嘅安全需要像物理防禦咁提供實質阻力同合理佈局去爭取時間，而唔係依賴那些只能事後記錄入侵嘅警報系統。</p>
+<p><a class="read-more" href="https://dev.to/tllgeek/a-wallet-on-the-sidewalk-under-camera-surveillance-why-cybersecurity-forgot-the-basic-laws-of-4ock" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">53 words</div>
+</article>
+</section>
+<section class="source" id="src-hackernews">
+<h2 class="source-title">Hacker News <span class="source-count">14 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>HackerNews highlighted significant developments in cryptography and AI, featuring a new tool for testing elliptic curve security, OpenSSH’s adoption of post-quantum signatures, and Microsoft’s advanced MAI Transcribe 2.5 model. The discussion also covered the persistent Mt. Gox repayment delays, the misleading calculation of OpenAI’s ad revenue, and the resilience of older hardware like the Kindle Paperwhite.</p>
+<p>過去二十四小時嘅 HackerNews 重點講咗加密技術同 AI 嘅新進展，包括測試祕魯曲線安全性嘅新工具、OpenSSH 加入抗量子簽名，同埋微軟推出嘅 MAI Transcribe 2.5 語音識別模型。另外，大家亦討論咗 Mt. Gox 還款繼續延期、OpenAI 廣告收入數據誤導，同埋舊款 Kindle 依然好用呢啲話題。</p>
+</div>
+<article class="article" id="a-hackernews-0">
+<h3 class="article-title"><a href="#a-hackernews-0">Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/" rel="noopener" target="_blank">https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/</a></span><span class="meta-date">📅 2026-12-07 02:38 UTC+8</span><span class="meta-pts">▲ 4 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50786310">HN discussion</a></span></div>
+<div class="article-body"><p>&lt;body&gt;
+&lt;div id=&quot;challenge-container&quot;&gt;&lt;/div&gt;</p>
+<p>&lt;/body&gt;</p>
+<p><a class="read-more" href="https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">8 words</div>
+</article>
+<article class="article" id="a-hackernews-1">
+<h3 class="article-title"><a href="#a-hackernews-1">How fast can you break an elliptic curve?</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://ecdlp.live/" rel="noopener" target="_blank">https://ecdlp.live/</a></span><span class="meta-date">📅 2026-12-07 01:44 UTC+8</span><span class="meta-pts">▲ 65 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50785772">HN discussion</a></span></div>
+<div class="article-body"><p>A new open-source tool called ecdlp.live tracks the computational effort required to break elliptic curve cryptography, ranging from trivial 36-bit warm-ups to production-grade curves like Ed25519 and P-256. By utilizing Pollard&#x27;s rho algorithm, the project provides a daily speedrun and live canary to monitor the practical security margins of various cryptographic standards defined in RFC 9380. This initiative offers critical transparency for developers and security researchers assessing the real-world resilience of TLS and Bitcoin implementations against discrete logarithm attacks.</p>
+<p>呢個新開源工具 ecdlp.live 專門追蹤破解不同祕密曲線嘅運算成本，由簡單嘅 36-bit 熱身測試一直做到 Ed25519 同 P-256 等生產環境用嘅曲線。佢利用 Pollard&#x27;s rho 演算法每日進行速度測試同實時監控，清楚展示 RFC 9380 標準下各款曲線嘅實際安全餘量。呢個項目對開發者同安全研究人員嚟講好重要，因為佢可以幫大家更清楚了解 TLS 同比特幣系統面對離散對數攻擊時嘅真實防禦能力。</p>
+<p><a class="read-more" href="https://ecdlp.live/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">100 words</div>
+</article>
+<article class="article" id="a-hackernews-2">
+<h3 class="article-title"><a href="#a-hackernews-2">US home prices: record highs in dollars, but not after inflation</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/" rel="noopener" target="_blank">https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/</a></span><span class="meta-date">📅 2026-12-07 01:06 UTC+8</span><span class="meta-pts">▲ 11 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50785433">HN discussion</a></span></div>
+<div class="article-body"><p>US home prices reached nominal record highs in 2026 Q3, but inflation-adjusted data reveals that national prices actually peaked in late 2024 and have since declined by 1.8%. While 43 major metro areas hit nominal records, only 11 achieved real records, with Austin suffering the largest real value loss of 26% since 2022. This analysis highlights the significant divergence between headline dollar figures and actual purchasing power, driven by varying regional trends across the country.</p>
+<p>美國樓價喺2026年第三季度創下名義新高，但扣除通脹後，全國樓價其實已經喺2024年底見頂，而家跌咗1.8%。雖然有43個大城市名義樓價破頂，但只有11個達到實質新高，其中奧斯汀自2022年以來實質價值跌幅最大，達26%。呢個分析反映咗headline數字同實際購買力之間嘅巨大差距，同埋各地區走勢嘅明顯分化。</p>
+<p><a class="read-more" href="https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">80 words</div>
+</article>
+<article class="article" id="a-hackernews-3">
+<h3 class="article-title"><a href="#a-hackernews-3">Using Kindle Paperwhite first gen (5th gen) in 2026</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://issei.space/blog/kindle-paperwhite-5th-gen-2026/" rel="noopener" target="_blank">https://issei.space/blog/kindle-paperwhite-5th-gen-2026/</a></span><span class="meta-date">📅 2026-12-07 00:38 UTC+8</span><span class="meta-pts">▲ 34 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50785178">HN discussion</a></span></div>
+<div class="article-body"><p>A tech enthusiast details the process of acquiring and modifying a 2012 Kindle Paperwhite for use in 2026, highlighting the device&#x27;s continued viability for reading despite Amazon ending support for older models. The author explains the complex jailbreaking procedure required to install homebrew software like KOReader, which allows for native EPUB support and bypasses the need for file conversion. This guide serves as a practical resource for users seeking a low-cost, hackable e-reader solution in the modern era.</p>
+<p>一位科技愛好者詳細介紹了如何在2026年使用2012年的Kindle Paperwhite，指出雖然Amazon已停止支援舊款機型，但該設備仍然適合閱讀。作者解釋了破解設備以安裝KOReader等自制軟件的複雜步驟，這讓用戶可以直接閱讀EPUB格式而無需轉換檔案。這份指南為尋求低成本且可高度定製電子閱讀器的用戶提供了實用參考。</p>
+<p><a class="read-more" href="https://issei.space/blog/kindle-paperwhite-5th-gen-2026/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">84 words</div>
+</article>
+<article class="article" id="a-hackernews-4">
+<h3 class="article-title"><a href="#a-hackernews-4">Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://cactuscompute.com/blog/mirage" rel="noopener" target="_blank">https://cactuscompute.com/blog/mirage</a></span><span class="meta-date">📅 2026-12-07 00:35 UTC+8</span><span class="meta-pts">▲ 23 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50785139">HN discussion</a></span></div>
+<div class="article-body"><p>Mirage is a newly released 22 MB vision model designed for consumer devices that performs scene description, object detection, OCR, segmentation, and decision-making in a single 74-millisecond pass. By utilizing 2-bit quantization and a compact 51.3 million parameter architecture, it enables local, on-device processing that generates structured JSON outputs for apps without relying on cloud servers. This development matters because it allows developers to integrate complex visual understanding into phones and wearables with minimal memory footprint and latency.</p>
+<p>Mirage 係一款只有 22 MB 嘅視覺模型，專門用喺手機同穿戴裝置，可以一次過完成場景描述、物件偵測、文字識別同決策，處理時間只需 74 毫秒。佢採用 2-bit 量化技術，參數得 5130 萬個，能夠喺裝置本地運行並輸出結構化數據，唔使靠雲端。呢個技術突破對於開發者嚟講好重要，因為佢令到複雜嘅視覺理解功能可以低延遲、低記憶體地整合入日常電子產品。</p>
+<p><a class="read-more" href="https://cactuscompute.com/blog/mirage" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">93 words</div>
+</article>
+<article class="article" id="a-hackernews-5">
+<h3 class="article-title"><a href="#a-hackernews-5">Project Gutenberg stuck offline after vandal turns book pages into link farm</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326" rel="noopener" target="_blank">https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326</a></span><span class="meta-date">📅 2026-12-07 00:32 UTC+8</span><span class="meta-pts">▲ 56 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50785118">HN discussion</a></span></div>
+<div class="article-body"><p>Project Gutenberg, the world’s oldest digital library, has remained offline for over two weeks after a vandal used the late CEO’s credentials to deface book pages with links to pornographic sites. Although the foundation repaired the damage within three days, the site cannot go live until the University of North Carolina’s security office completes its review. This incident highlights the vulnerability of legacy digital archives and the bureaucratic delays that can prolong outages even after technical fixes are complete.</p>
+<p>Project Gutenberg 俾人入侵咗兩星期都仲未上線，因為有人用咗已故 CEO 嘅帳號將書頁改成色情網站連結。雖然佢哋三日內就修好咗問題，但係要等住北卡羅來納大學嘅保安部門批核先至可以重新開站。呢單嘢話畀大家知，就算技術上搞掂咗，有時都要因為機構內部嘅審批流程而被迫繼續停擺。</p>
+<p><a class="read-more" href="https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">88 words</div>
+</article>
+<article class="article" id="a-hackernews-6">
+<h3 class="article-title"><a href="#a-hackernews-6">Cracking the cryptogram in a Zürich law firm&#x27;s window</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.dogatekin.com/blog/zurich-cryptogram/" rel="noopener" target="_blank">https://www.dogatekin.com/blog/zurich-cryptogram/</a></span><span class="meta-date">📅 2026-12-07 00:20 UTC+8</span><span class="meta-pts">▲ 179 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50785014">HN discussion</a></span></div>
+<div class="article-body"><p>A writer details the process of decoding a cryptogram displayed in the window of a Zürich law firm, utilizing frequency analysis and computational methods like simulated annealing to uncover the hidden message. The article explains how the author transcribed the unique symbols into a manageable code and employed algorithmic techniques to solve the substitution cipher, ultimately revealing the artist and the context behind the installation. This case study illustrates the practical application of linguistic patterns and computer science in breaking complex visual puzzles.</p>
+<p>作者詳述點樣破解蘇黎世一間律師行窗戶上嘅密碼，佢透過頻率分析同模擬退火算法等電腦技術，成功搵出隱藏嘅原文。文章解釋咗點樣將獨特符號轉譯成代碼，再運用演算法解決替換密碼，最終揭開咗創作者身份同裝置背景。呢個案例展示咗點樣將語言模式同電腦科學結合，去破解複雜嘅視覺謎題。</p>
+<p><a class="read-more" href="https://www.dogatekin.com/blog/zurich-cryptogram/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">88 words</div>
+</article>
+<article class="article" id="a-hackernews-7">
+<h3 class="article-title"><a href="#a-hackernews-7">Making Open-Source Models Reliable Research Assistants for Mathematicians</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hy.tencent.ai/research/hymath?langVersion=en" rel="noopener" target="_blank">https://hy.tencent.ai/research/hymath?langVersion=en</a></span><span class="meta-date">📅 2026-12-07 00:04 UTC+8</span><span class="meta-pts">▲ 517 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50784883">HN discussion</a></span></div>
+<div class="article-body"><p>&lt;body&gt;&lt;div id=&quot;root&quot;&gt;&lt;/div&gt;&lt;div aria-busy=&quot;true&quot; aria-live=&quot;polite&quot; id=&quot;app-skeleton&quot;&gt;&lt;div class=&quot;blog-skeleton&quot;&gt;&lt;div class=&quot;blog-header-skeleton&quot;&gt;&lt;div class=&quot;blog-header-skeleton__container&quot;&gt;&lt;div class=&quot;blog-header-skeleton__logo&quot;&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:160px;height:28px&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;blog-header-skeleton__actions&quot;&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:100px;height:32px;border-radius:100px&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:120px;height:32px;border-radius:100px&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:36px;height:36px;border-radius:50%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;blog-list-skeleton&quot;&gt;&lt;div class=&quot;blog-item-skeleton&quot;&gt;&lt;div class=&quot;blog-item-skeleton__meta&quot;&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:80px;height:14px&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:60px;height:14px&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;skeleton blog-item-skeleton__title&quot; style=&quot;width:60%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton blog-item-skeleton__subtitle&quot; style=&quot;width:40%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;blog-item-skeleton__desc&quot;&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:100%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:70%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;blog-item-skeleton&quot;&gt;&lt;div class=&quot;blog-item-skeleton__meta&quot;&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:80px;height:14px&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:60px;height:14px&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;skeleton blog-item-skeleton__title&quot; style=&quot;width:62%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton blog-item-skeleton__subtitle&quot; style=&quot;width:42%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;blog-item-skeleton__desc&quot;&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:100%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:70%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;blog-item-skeleton&quot;&gt;&lt;div class=&quot;blog-item-skeleton__meta&quot;&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:80px;height:14px&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:60px;height:14px&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;skeleton blog-item-skeleton__title&quot; style=&quot;width:58%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton blog-item-skeleton__subtitle&quot; style=&quot;width:36%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;blog-item-skeleton__desc&quot;&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:100%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:70%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;blog-pagination-skeleton&quot;&gt;&lt;div class=&quot;skeleton pagination-dot&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton pagination-dot&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton pagination-dot active&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton pagination-dot&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton pagination-dot&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/body&gt;</p>
+<p><a class="read-more" href="https://hy.tencent.ai/research/hymath?langVersion=en" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">86 words</div>
+</article>
+<article class="article" id="a-hackernews-8">
+<h3 class="article-title"><a href="#a-hackernews-8">OpenAI&#x27;s CFO reveals &quot;$3B ad run rate&quot; was annualized off ONE DAY</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://twitter.com/ns123abc/status/2128911006709457268" rel="noopener" target="_blank">https://twitter.com/ns123abc/status/2128911006709457268</a></span><span class="meta-date">📅 2026-12-06 22:46 UTC+8</span><span class="meta-pts">▲ 228 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50784182">HN discussion</a></span></div>
+<div class="article-body"><p>OpenAI&#x27;s Chief Financial Officer has admitted that the widely reported &quot;$3 billion ad run rate&quot; was misleadingly calculated by annualizing revenue from a single day, specifically Cyber Monday. This revelation exposes how a one-day sales spike was inflated to project massive annual earnings, raising serious questions about the accuracy of financial data shared with major outlets like the Wall Street Journal. The incident highlights the risks of using short-term metrics to gauge long-term business performance in the tech industry.</p>
+<p>OpenAI 首席財務官承認，之前傳得沸沸揚揚嘅「30億美元廣告收入年化率」其實係將黑色星期一單日嘅收入直接乘以365日算出嚟，完全唔具備代表性。呢個事件暴露咗佢哋向《華爾街日報》提供嘅數據存在嚴重誤導成分，令人質疑科技巨頭點樣用短期數據去包裝長期業績。呢單嘢提醒大家睇財務報告時要小心，唔好俾一時嘅銷售高峰誤導。</p>
+<p><a class="read-more" href="https://twitter.com/ns123abc/status/2128911006709457268" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">85 words</div>
+</article>
+<article class="article" id="a-hackernews-9">
+<h3 class="article-title"><a href="#a-hackernews-9">Mt. Gox still hasn&#x27;t finished paying creditors, 12 years on</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.everstrike.io/mt-gox-repayment-timeline/" rel="noopener" target="_blank">https://blog.everstrike.io/mt-gox-repayment-timeline/</a></span><span class="meta-date">📅 2026-12-06 22:28 UTC+8</span><span class="meta-pts">▲ 117 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50784058">HN discussion</a></span></div>
+<div class="article-body"><p>Mt. Gox has extended its repayment deadline for the fourth time to October 2027, leaving approximately 34,000 BTC unpaid to creditors who have failed to complete necessary verification steps. This delay extends the saga of the 2014 collapse to nearly 14 years, highlighting the persistent administrative hurdles in distributing the estate&#x27;s remaining assets. The case underscores the long-term legal and logistical complexities involved in resolving major cryptocurrency exchange bankruptcies.</p>
+<p>Mt. Gox 第四次將還款期限推遲至 2027 年 10 月，因為仍有約 34,000 個比特幣因債權人未完成驗證程序而未能發放。這宗 2014 年的倒閉案至今已拖了近 14 年，凸顯出大型加密貨幣交易所破產清算中持續存在的行政障礙。此事反映出解決重大加密貨幣交易所破產案所涉及的法律及物流複雜性之長期影響。</p>
+<p><a class="read-more" href="https://blog.everstrike.io/mt-gox-repayment-timeline/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">86 words</div>
+</article>
+<article class="article" id="a-hackernews-10">
+<h3 class="article-title"><a href="#a-hackernews-10">LLM UI Smells and How to Avoid Them</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" rel="noopener" target="_blank">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</a></span><span class="meta-date">📅 2026-12-06 21:36 UTC+8</span><span class="meta-pts">▲ 387 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50783703">HN discussion</a></span></div>
+<div class="article-body"><p>The article critiques the prevalence of &quot;UI slop&quot; in AI-generated software, identifying specific design flaws like unmotivated animations, context leakage, and generic aesthetics that stem from LLM training biases. It argues that visual elements must serve a functional purpose to orient users, offering practical guidelines to replace flashy, decorative noise with restrained, human-centered interface design.</p>
+<p>呢篇文批評 AI 生成嘅軟件充滿「UI 垃圾」，例如無意義嘅動畫、洩露內部指令嘅文字同埋千篇一律嘅設計，呢啲問題主要源於模型嘅訓練偏差。文章強調視覺元素必須有實際功能去引導用戶，並提供具體建議，教大家點樣用簡潔、以人為本嘅設計取代浮誇無用嘅裝飾。</p>
+<p><a class="read-more" href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">63 words</div>
+</article>
+<article class="article" id="a-hackernews-11">
+<h3 class="article-title"><a href="#a-hackernews-11">Local models are good enough now</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.potluria.com/blog/local-models-are-good-enough-now" rel="noopener" target="_blank">https://www.potluria.com/blog/local-models-are-good-enough-now</a></span><span class="meta-date">📅 2026-12-06 20:32 UTC+8</span><span class="meta-pts">▲ 382 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50783316">HN discussion</a></span></div>
+<div class="article-body"><p>Open-weight models like Qwen3.8-27B and Inkling 2 Mini now offer sufficient performance for most tasks, making local inference a viable alternative to expensive hosted services. By leveraging affordable 24GB graphics cards, users can achieve cost-effective, private AI capabilities despite slower speeds and limited parallel processing. This shift serves as a crucial hedge against potential future price hikes or service disruptions from major cloud providers.</p>
+<p>而家本地開源模型如 Qwen3.8-27B 同 Inkling 2 Mini 已經夠用，用一張 24GB 顯卡就可以喺自己電腦跑 AI，唔使再俾錢大廠。雖然速度同並行處理唔及雲端服務，但係作為對沖未來 AI 服務可能變貴或者停運嘅手段，呢個選擇其實好值得考慮。</p>
+<p><a class="read-more" href="https://www.potluria.com/blog/local-models-are-good-enough-now" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">80 words</div>
+</article>
+<article class="article" id="a-hackernews-12">
+<h3 class="article-title"><a href="#a-hackernews-12">OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" rel="noopener" target="_blank">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></span><span class="meta-date">📅 2026-12-06 13:37 UTC+8</span><span class="meta-pts">▲ 357 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50781297">HN discussion</a></span></div>
+<div class="article-body"><p>OpenSSH has integrated support for composite post-quantum signatures combining ML-DSA 87 and ECDSA p384, implementing the draft-ietf-sshm-composite-sigs-01 standard. This update introduces new key and certificate types to enhance cryptographic security against future quantum computing threats, though the feature remains disabled by default. The change marks a significant step in preparing secure remote access protocols for the post-quantum era.</p>
+<p>OpenSSH 已經加入咗 ML-DSA 87 同 ECDSA p384 嘅複合後量子簽名支援，跟從咗 draft-ietf-sshm-composite-sigs-01 標準。呢個更新引入咗新嘅密鑰同證書類型，為未來量子電腦威脅提供更強嘅加密安全，不過暫時仲未預設開啟。呢個改動係為後量子時代嘅安全遠程存取協議做好準備嘅重要一步。</p>
+<p><a class="read-more" href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">72 words</div>
+</article>
+<article class="article" id="a-hackernews-13">
+<h3 class="article-title"><a href="#a-hackernews-13">MAI Transcribe 2.5: The new frontier of speech recognition</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://microsoft.ai/news/mai-transcribe-2-5/" rel="noopener" target="_blank">https://microsoft.ai/news/mai-transcribe-2-5/</a></span><span class="meta-date">📅 2026-12-06 12:03 UTC+8</span><span class="meta-pts">▲ 373 pts</span><span class="meta-hn"><a href="https://news.ycombinator.com/item?id=50780836">HN discussion</a></span></div>
+<div class="article-body"><p>Microsoft has released MAI Transcribe 2.5, a speech recognition model that significantly outperforms its predecessor with 23% lower word error rates, 66% better speaker diarization, and support for 65 languages. The model processes an hour of audio in under six seconds at a cost of $0.10 per hour, making it ideal for real-time applications like meeting summaries and call center analytics. This update establishes a new benchmark for speed and accuracy, particularly in handling complex, noisy, and multilingual audio environments.</p>
+<p>微軟推出咗 MAI Transcribe 2.5，呢款語音識別模型喺準確度同速度上都大幅超越舊版，字錯誤率減低咗 23%，講者分離準確度提升咗 66%，仲支援 65 種語言。佢每小時音頻處理時間少過六秒，收費僅 $0.10，非常適合會議摘要同客服分析等即時應用。呢次更新確立咗新嘅業界標準，特別係喺處理複雜、嘈雜同多語言嘅音頻環境方面表現優異。</p>
+<p><a class="read-more" href="https://microsoft.ai/news/mai-transcribe-2-5/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">93 words</div>
+</article>
+</section>
+<section class="source" id="src-techcrunchai">
+<h2 class="source-title">TechCrunch AI <span class="source-count">2 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>TechCrunchAI recently highlighted the limitations of AI detection tools, with Pangram’s CEO admitting their software is not infallible when processing mixed human and AI text. The coverage also addressed concerns over AI-discovered cryptographic vulnerabilities, as OpenAI and Anthropic reassured the public that these findings do not pose an immediate security threat despite causing market unease.</p>
+<p>TechCrunchAI 最近報導咗 Pangram 行政總裁承認佢哋嘅 AI 偵測工具唔係萬能，特別係面對人類同 AI 混合寫作嘅內容時容易出錯。另外，OpenAI 同 Anthropic 都澄清咗 AI 發現嘅加密漏洞暫時唔會構成即時安全威脅，雖然呢啲消息一度引起市場波動同政府關注。</p>
+</div>
+<article class="article" id="a-techcrunchai-0">
+<h3 class="article-title"><a href="#a-techcrunchai-0">Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/" rel="noopener" target="_blank">https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</a></span><span class="meta-date">📅 2026-12-07 00:32 UTC+8</span></div>
+<div class="article-body"><p>Pangram CEO Max Spero has publicly acknowledged that his company’s AI detection tool is not infallible, particularly when analyzing mixed text that combines AI-generated and human-written content. This admission follows criticism from prominent figures like Eric S. Raymond and growing concerns within the literary community that such detectors may unfairly marginalize writers whose formal English style mimics AI patterns. The controversy highlights the urgent need for more nuanced detection methods as these tools become standard filters in publishing and journalism.</p>
+<p>Pangram 嘅 CEO Max Spero 承認佢哋嘅 AI 偵測工具唔係完美無缺，特別係面對 AI 同人類混合寫作嘅內容時，準確度仲有待提升。呢個回應係因為 Eric S. Raymond 等同業批評佢哋嘅技術唔可靠，加上文學界擔心呢類偵測器會因為某些作者嘅正式英文風格而錯誤標記，造成不公平嘅歧視。隨住呢啲工具成為出版同新聞界嘅標準篩選機制，業界急需更精準嘅檢測方法嚟避免誤判。</p>
+<p><a class="read-more" href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">98 words</div>
+</article>
+<article class="article" id="a-techcrunchai-1">
+<h3 class="article-title"><a href="#a-techcrunchai-1">OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" rel="noopener" target="_blank">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</a></span><span class="meta-date">📅 2026-12-06 04:22 UTC+8</span></div>
+<div class="article-body"><p>OpenAI and Anthropic have clarified that recent AI-driven discoveries of mathematical weaknesses in current cryptography do not pose an immediate threat to public security, despite causing market volatility and government concern. The companies are collaborating with federal agencies to accelerate the transition to post-quantum cryptography while keeping their specific research methods restricted to prevent misuse. This response aims to balance the urgency of upgrading digital infrastructure with the need to maintain trust in ongoing legitimate security research.</p>
+<p>OpenAI同Anthropic話明，雖然AI發現咗現有加密技術嘅數學弱點，但暫時唔會即刻威脅到公眾安全，不過呢單嘢已經搞到加密貨幣市場波動同埋引起政府關注。兩間公司正同聯邦機構合作，加快轉向後量子加密技術，同時嚴格限制相關研究細節以防被濫用。佢哋強調要喺提升數碼基建安全同維持合法研究信任之間取得平衡。</p>
+<p><a class="read-more" href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">82 words</div>
+</article>
+</section>
+<section class="source" id="src-verge">
+<h2 class="source-title">The Verge AI <span class="source-count">3 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>Verge highlights a significant shift in digital media policy as YouTube moves to demonetize fully AI-generated music to protect human creators. The publication also covers the controversy surrounding Pioneer Works hosting a Palantir event and reports on the discovery of cryptographic weaknesses by OpenAI and Anthropic that are accelerating the industry&#x27;s move toward post-quantum security standards.</p>
+<p>Verge 報導咗 YouTube 將停止為純 AI 生成嘅音樂派發版稅，以保障真人創作者嘅權益。另外，布魯克林藝術空間 Pioneer Works 因為舉辦 Palantir 派對而引發爭議，同埋 OpenAI 同 Anthropic 發現現有互聯網加密技術存在數學漏洞，促使業界加快轉向後量子加密標準。</p>
+</div>
+<article class="article" id="a-verge-0">
+<h3 class="article-title"><a href="#a-verge-0">YouTube is demonetizing AI music</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music" rel="noopener" target="_blank">https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</a></span><span class="meta-date">📅 2026-12-07 00:21 UTC+8</span></div>
+<div class="article-body"><p>YouTube has announced it will stop paying royalties for fully AI-generated music and is introducing a new tool to detect AI imitations of artists&#x27; singing voices. This decision aligns with similar moves by platforms like Tidal and Deezer, reflecting a growing industry-wide backlash against synthetic content. The initiative aims to protect human creators and ensure subscription revenue supports authentic artistic work.</p>
+<p>YouTube 宣布唔會再為全 AI 生成嘅音樂派錢，仲會推出新工具去偵測 AI 模仿歌手聲線嘅情況。呢個決定同 Tidal 同 Deezer 嘅做法一致，反映咗業界對合成內容嘅反彈越來越大。呢個措施主要係為咗保護人類創作者，確保訂閱收入可以用喺真正嘅藝術作品上面。</p>
+<p><a class="read-more" href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">75 words</div>
+</article>
+<article class="article" id="a-verge-1">
+<h3 class="article-title"><a href="#a-verge-1">Brooklyn art space faces backlash after hosting Palantir holiday party</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party" rel="noopener" target="_blank">https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</a></span><span class="meta-date">📅 2026-12-06 06:49 UTC+8</span></div>
+<div class="article-body"><p>Pioneer Works, a non-profit arts venue in Brooklyn, has issued a public apology after hosting a holiday party for Palantir, a government contractor linked to ICE, which sparked immediate backlash from its artist community. The controversy led to the cancellation of a literary festival, staff resignations, and the early termination of several art installations, as residents argued the company’s mission directly contradicted the venue’s values. In response, Pioneer Works acknowledged the error in accepting the rental and pledged to implement a formal policy for vetting corporate clients by January 2027.</p>
+<p>布魯克林藝術空間 Pioneer Works 因為舉辦 Palantir 嘅聖誕派對而引發巨大爭議，最終被迫公開道歉。由於 Palantir 係一間同 ICE 有合作嘅政府承包商，好多駐場藝術家認為佢哋嘅宗旨同場地價值觀完全相反，紛紛抗議甚至撤走作品，導致活動取消同員工辭職。Pioneer Works 承認係佢哋嘅失誤，並承諾會喺明年一月前制定新嘅企業租賃審核政策，希望重新贏回社區嘅信任。</p>
+<p><a class="read-more" href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">106 words</div>
+</article>
+<article class="article" id="a-verge-2">
+<h3 class="article-title"><a href="#a-verge-2">OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" rel="noopener" target="_blank">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</a></span><span class="meta-date">📅 2026-12-06 03:52 UTC+8</span></div>
+<div class="article-body"><p>OpenAI and Anthropic have jointly disclosed that their researchers discovered inherent mathematical weaknesses in current internet cryptography, prompting them to accelerate their transition to post-quantum standards by early 2027. Although the companies state these flaws do not pose an immediate public threat, the NSA warns that bad actors may already be harvesting encrypted data for future decryption. This development underscores the urgent need for global adoption of new security protocols to protect sensitive information against advanced computational threats.</p>
+<p>OpenAI 同 Anthropic 最近發現現有互聯網加密技術嘅數學基礎存在漏洞，雖然暫時唔會即刻影響公眾安全，但兩間公司已經決定將轉換到後量子加密標準嘅時間表提前到 2027 年上半年。美國國家安全局提醒話，雖然暫時冇即時危險，但壞人可能已經開始收集加密數據，準備日後破解，所以全球必須盡快採用新嘅保安協議嚟保護敏感資料。</p>
+<p><a class="read-more" href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">88 words</div>
+</article>
+</section>
+<section class="source" id="src-hackernoon">
+<h2 class="source-title">HackerNoon <span class="source-count">20 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>HackerNoon’s recent coverage spans critical infrastructure updates, including a deep dive into the Java4Shell vulnerability and strategies for modernizing legacy COBOL banking systems without full rewrites. The platform also highlights significant developments in AI efficiency, such as reducing latency through micro-model pods and optimizing voice agent performance, alongside a rigorous examination of post-quantum cryptography risks and Ethereum’s evolving ecosystem.</p>
+<p>過去二十四小時內，HackerNoon 重點報導咗 Java4Shell 漏洞嘅影響同 COBOL 銀行系統嘅漸進式升級策略，同時探討咗透過微模型架構提升 AI 效能嘅新方法。此外，平台亦關注後量子加密技術嘅潛在風險、語音代理嘅延遲問題，以及以太坊生態系統嘅最新技術進展。</p>
+</div>
+<article class="article" id="a-hackernoon-0">
+<h3 class="article-title"><a href="#a-hackernoon-0">Modernising COBOL Banking Systems Without Rewriting Everything</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/modernising-cobol-banking-systems-without-rewriting-everything" rel="noopener" target="_blank">https://hackernoon.com/modernising-cobol-banking-systems-without-rewriting-everything</a></span><span class="meta-date">📅 2026-12-07 00:19 UTC+8</span></div>
+<div class="article-body"><p>Modernizing legacy COBOL banking systems requires a gradual strangler fig approach rather than a risky full rewrite, utilizing an anti-corruption layer to translate complex mainframe data formats like packed decimals into modern domain models. This method ensures data integrity and allows for safe, incremental traffic migration through parallel runs and transactional outboxes, minimizing operational risk while maintaining system reliability.</p>
+<p>將舊有的 COBOL 銀行系統現代化唔應該一次過重寫，而係應該採用漸進式嘅「絞殺者無花果」策略，透過防腐層將大型機嘅數據格式轉換成現代化嘅領域模型。呢種方法可以確保數據準確無誤，並且利用平行運行同事務性發件箱等技術，安全咁逐步遷移流量，從而降低營運風險同時保持系統穩定。</p>
+<p><a class="read-more" href="https://hackernoon.com/modernising-cobol-banking-systems-without-rewriting-everything" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">66 words</div>
+</article>
+<article class="article" id="a-hackernoon-1">
+<h3 class="article-title"><a href="#a-hackernoon-1">Managing GitHub Copilot Capacity With Spec-Driven Development</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/managing-github-copilot-capacity-with-spec-driven-development" rel="noopener" target="_blank">https://hackernoon.com/managing-github-copilot-capacity-with-spec-driven-development</a></span><span class="meta-date">📅 2026-12-07 00:16 UTC+8</span></div>
+<div class="article-body"><p>This article outlines a spec-driven development workflow that allows teams to maximize GitHub Copilot usage by delegating implementation tasks to colleagues with remaining AI credits, without sharing credentials. By using structured Markdown task files and a clear definition of ready, the process ensures that the task owner retains responsibility for validation while the delegate efficiently spends credits on coding. This approach prevents wasted capacity and maintains code quality through standard review and CI/CD pipelines.</p>
+<p>呢篇文章介紹咗一種基於規格驅動開發嘅工作流程，令團隊可以透過將編碼任務委派畀仲有剩餘 Copilot 額度嘅同事，從而最大化利用 AI 資源，同時唔需要共享帳戶密碼。透過使用結構化嘅 Markdown 任務檔案同明確嘅「準備就緒」標準，呢個流程確保任務負責人負責最終驗證，而受委派者則專注於高效使用額度進行編碼。呢種方法唔單止避免咗資源浪費，仲透過標準嘅代碼審查同 CI/CD 流程維持咗代碼質量。</p>
+<p><a class="read-more" href="https://hackernoon.com/managing-github-copilot-capacity-with-spec-driven-development" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">87 words</div>
+</article>
+<article class="article" id="a-hackernoon-2">
+<h3 class="article-title"><a href="#a-hackernoon-2">The HackerNoon Newsletter: AI Monolith vs. Micro-Model Pods: 85% Lower Latency (12/6/2026)</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/12-6-2026-newsletter" rel="noopener" target="_blank">https://hackernoon.com/12-6-2026-newsletter</a></span><span class="meta-date">📅 2026-12-07 00:02 UTC+8</span></div>
+<div class="article-body"><p>The HackerNoon newsletter highlights a technical breakthrough where decomposing an 80-billion parameter AI monolith into Kubernetes micro-model pods reduced latency by 85% and nearly halved GPU costs. This architectural shift, alongside a visual guide to word embeddings, demonstrates how optimizing infrastructure can significantly enhance AI performance and efficiency.</p>
+<p>呢期 HackerNoon 通訊講緊點樣將一個 800 億參數嘅 AI 大模型拆細做 Kubernetes 微服務 pod，結果令延遲減咗 85%，GPU 成本亦都幾乎減半。呢個架構轉變再加上詞向量嘅視覺指南，證明咗優化基礎設施可以大幅提升 AI 嘅效能同效率。</p>
+<p><a class="read-more" href="https://hackernoon.com/12-6-2026-newsletter" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">66 words</div>
+</article>
+<article class="article" id="a-hackernoon-3">
+<h3 class="article-title"><a href="#a-hackernoon-3">Testing Access Token Revocation in Microsoft Entra ID and Microsoft Graph</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/testing-access-token-revocation-in-microsoft-entra-id-and-microsoft-graph" rel="noopener" target="_blank">https://hackernoon.com/testing-access-token-revocation-in-microsoft-entra-id-and-microsoft-graph</a></span><span class="meta-date">📅 2026-12-06 23:34 UTC+8</span></div>
+<div class="article-body"><p>A technical lab demonstrates that revoking a client secret in Microsoft Entra ID fails to invalidate already-issued access tokens, allowing continued data access via Microsoft Graph until the service principal is explicitly disabled. The findings highlight that disabling the service principal stops active tokens within approximately two minutes, whereas secret deletion only prevents new token generation. This distinction is critical for incident response, as teams must prioritize disabling the service principal over merely rotating secrets to effectively contain breaches involving leaked credentials.</p>
+<p>技術實驗顯示，在 Microsoft Entra ID 中刪除客戶端密鑰並不能令已發出的存取代碼失效，攻擊者仍可繼續透過 Microsoft Graph 讀取數據，直至服務主體被明確停用為止。實驗結果指出，停用服務主體能在約兩分鐘內阻止現有代碼運作，而僅刪除密鑰只能防止新代碼生成。這對於事故應對至關重要，因為團隊必須優先停用服務主體而非只更換密鑰，才能有效遏制因密鑰洩漏而引發的入侵。</p>
+<p><a class="read-more" href="https://hackernoon.com/testing-access-token-revocation-in-microsoft-entra-id-and-microsoft-graph" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">94 words</div>
+</article>
+<article class="article" id="a-hackernoon-4">
+<h3 class="article-title"><a href="#a-hackernoon-4">Under 1B Parameters, 716M Downloads a Month: Top 150 Tiny Text Models Ranked</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/under-1b-parameters-716m-downloads-a-month-top-150-tiny-text-models-ranked" rel="noopener" target="_blank">https://hackernoon.com/under-1b-parameters-716m-downloads-a-month-top-150-tiny-text-models-ranked</a></span><span class="meta-date">📅 2026-12-06 23:30 UTC+8</span></div>
+<div class="article-body"><p>Open-weight text models under one billion parameters generated over 715 million downloads on Hugging Face in the last month, with embedding and reranking tools dominating the top rankings rather than chatbots. This data highlights that small, efficient models are the backbone of production systems, running on devices like phones and browsers while offering superior long-term economics compared to larger alternatives.</p>
+<p>喺過去一個月，參數少過十億嘅開源文字模型喺 Hugging Face 上總共下載咗超過七億一千五百萬次，而且排行榜前列主要都係做嵌入同重排序嘅工具，唔係聊天機械人。呢組數據顯示出細小高效嘅模型先至係生產環境嘅主力，佢哋唔單止可以喺手機同瀏覽器上面運行，仲因為成本效益高而比大型模型更具長遠優勢。</p>
+<p><a class="read-more" href="https://hackernoon.com/under-1b-parameters-716m-downloads-a-month-top-150-tiny-text-models-ranked" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">68 words</div>
+</article>
+<article class="article" id="a-hackernoon-5">
+<h3 class="article-title"><a href="#a-hackernoon-5">Designing Semantically Correct AI Tool Responses With WebMCP</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/designing-semantically-correct-ai-tool-responses-with-webmcp" rel="noopener" target="_blank">https://hackernoon.com/designing-semantically-correct-ai-tool-responses-with-webmcp</a></span><span class="meta-date">📅 2026-12-06 23:15 UTC+8</span></div>
+<div class="article-body"><p>The article demonstrates how AI assistants can misinterpret valid structured data from travel tools, leading to misleading conclusions about trip approvals and submissions. By using Trip Workbench as a case study, it argues that applications must expose distinct states like validation, review requirements, and submission status to prevent models from conflating eligibility with completed actions. This approach ensures users receive accurate, nuanced explanations that reflect the true state of their requests rather than fabricated outcomes.</p>
+<p>呢篇文章指出 AI 助手容易誤讀旅行工具嘅數據，將「可以提交」誤講成「已經批准」或者「已經預訂」。作者透過 Trip Workbench 示範，強調應用程式必須清晰區分驗證狀態、審核要求同提交結果，等 AI 唔會亂講大話。咁樣先至可以確保用戶睇到嘅係真實嘅申請狀態，而唔係模型憑空想像嘅結論。</p>
+<p><a class="read-more" href="https://hackernoon.com/designing-semantically-correct-ai-tool-responses-with-webmcp" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">87 words</div>
+</article>
+<article class="article" id="a-hackernoon-6">
+<h3 class="article-title"><a href="#a-hackernoon-6">The TechBeat: DeepSeek&#x27;s Super-Agent Moves the Attention Bottleneck From Your Feed to Your Agents (12/6/2026)</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/12-6-2026-techbeat" rel="noopener" target="_blank">https://hackernoon.com/12-6-2026-techbeat</a></span><span class="meta-date">📅 2026-12-06 23:01 UTC+8</span></div>
+<div class="article-body"><p>The TechBeat newsletter highlights DeepSeek’s Super-Agent, which shifts the primary constraint in multi-agent systems from model capability to human attention, effectively challenging the traditional attention economy. This development is presented alongside other major tech updates, including Nvidia’s boardroom shakeup involving Jensen Huang and SpaceX’s partnership with Qualcomm for a nationwide 5G network. These stories collectively underscore how emerging AI architectures and corporate strategies are reshaping both technical workflows and market dynamics.</p>
+<p>The TechBeat 通訊重點介紹咗 DeepSeek 嘅 Super-Agent，佢將多智能體系統嘅主要限制由模型能力轉移至人類注意力，從而挑戰傳統嘅注意力經濟。呢個發展同其他重大科技新聞一齊出現，包括 Nvidia 董事會將創辦人黃仁勳踢出局，以及 SpaceX 同 Qualcomm 合作建設全國性 5G 網絡。呢啲故事共同突顯出新興嘅 AI 架構同企業策略點樣重塑技術工作流程同市場動態。</p>
+<p><a class="read-more" href="https://hackernoon.com/12-6-2026-techbeat" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">91 words</div>
+</article>
+<article class="article" id="a-hackernoon-7">
+<h3 class="article-title"><a href="#a-hackernoon-7">97 Blog Posts To Learn About Ethereum Top Story</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/97-blog-posts-to-learn-about-ethereum-top-story" rel="noopener" target="_blank">https://hackernoon.com/97-blog-posts-to-learn-about-ethereum-top-story</a></span><span class="meta-date">📅 2026-12-06 23:00 UTC+8</span></div>
+<div class="article-body"><p>This curated collection of 97 blog posts provides a comprehensive overview of critical Ethereum developments, ranging from technical upgrades like EIP-1559 and Layer 2 scaling to practical guides on staking and smart contract development. By aggregating high-engagement content, the resource serves as an essential reference for understanding the evolving landscape of decentralized finance and Web3 infrastructure. These insights are vital for developers and investors seeking to navigate the complex shifts in blockchain technology and tokenomics.</p>
+<p>呢篇文集合咗九十七篇高點擊率嘅博客文章，詳細講解咗以太坊嘅關鍵技術升級，例如 EIP-1559、Layer 2 擴展方案同staking 操作指南。透過整理呢啲熱門內容，讀者可以更深入理解去中心化金融同 Web3 嘅發展趨勢。對於想掌握區塊鏈技術變遷同代幣經濟學嘅開發者同投資者嚟講，呢啲資訊絕對係不可或缺嘅參考資料。</p>
+<p><a class="read-more" href="https://hackernoon.com/97-blog-posts-to-learn-about-ethereum-top-story" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">86 words</div>
+</article>
+<article class="article" id="a-hackernoon-8">
+<h3 class="article-title"><a href="#a-hackernoon-8">A Visual Guide to Word Embeddings, Cosine Similarity, and Vector Arithmetic</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/a-visual-guide-to-word-embeddings-cosine-similarity-and-vector-arithmetic" rel="noopener" target="_blank">https://hackernoon.com/a-visual-guide-to-word-embeddings-cosine-similarity-and-vector-arithmetic</a></span><span class="meta-date">📅 2026-12-06 22:23 UTC+8</span></div>
+<div class="article-body"><p>This article demystifies how large language models process language by explaining word embeddings, cosine similarity, and vector arithmetic through a visual guide. It demonstrates that models represent words as numerical vectors where semantic relationships are derived from mathematical operations like addition and subtraction, rather than true understanding. The piece also highlights the limitations of reducing high-dimensional data to three dimensions for visualization, which can distort the actual similarity scores found in full-scale models.</p>
+<p>呢篇文章用淺白嘅方式解釋大語言模型點樣將文字變成數字向量，同埋點樣透過餘弦相似度和向量運算去理解字詞之間嘅關係。作者強調模型其實唔係真係「明白」字義，而係靠數學計算字詞出現嘅語境來找出它們嘅距離。文章亦提醒讀者，將幾百維嘅數據壓縮做三維來展示雖然方便，但會令字詞之間嘅相似度產生誤差，唔可以完全代表模型真實嘅判斷。</p>
+<p><a class="read-more" href="https://hackernoon.com/a-visual-guide-to-word-embeddings-cosine-similarity-and-vector-arithmetic" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">78 words</div>
+</article>
+<article class="article" id="a-hackernoon-9">
+<h3 class="article-title"><a href="#a-hackernoon-9">Your Voice Agent Is Slow Because It Waits Its Turn</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/your-voice-agent-is-slow-because-it-waits-its-turn" rel="noopener" target="_blank">https://hackernoon.com/your-voice-agent-is-slow-because-it-waits-its-turn</a></span><span class="meta-date">📅 2026-12-06 21:57 UTC+8</span></div>
+<div class="article-body"><p>Voice agents suffer from significant latency because they rely on a serial architecture that waits for a caller to finish speaking before processing, whereas humans achieve rapid responses by predicting and preparing answers during the conversation. By implementing speculative execution techniques such as streaming speech recognition and prompt caching, developers can overlap computational tasks with user speech to reduce delays and improve the natural flow of interaction. This approach shifts the design paradigm from reactive request-response queues to continuous, predictive processing that better mimics human turn-taking.</p>
+<p>語音助理之所以反應遲鈍，係因為佢哋採用咗串行架構，一定要等講者講完先開始處理，但人類其實係靠預測同預備答案嚟做到快速回應。開發者可以透過流式語音識別同提示詞緩存等投機執行技術，將計算任務同用戶嘅說話重疊進行，從而減少延遲並令對話更自然流暢。呢種方法將設計思維由被動嘅請求回應隊列，轉變為模擬人類輪流說話嘅連續預測處理模式。</p>
+<p><a class="read-more" href="https://hackernoon.com/your-voice-agent-is-slow-because-it-waits-its-turn" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">91 words</div>
+</article>
+<article class="article" id="a-hackernoon-10">
+<h3 class="article-title"><a href="#a-hackernoon-10">Java4Shell (CVE-2026-114938): Affected Systems, Detection, and Mitigation</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/java4shell-cve-2026-114938-affected-systems-detection-and-mitigation" rel="noopener" target="_blank">https://hackernoon.com/java4shell-cve-2026-114938-affected-systems-detection-and-mitigation</a></span><span class="meta-date">📅 2026-12-06 20:14 UTC+8</span></div>
+<div class="article-body"><p>Java4Shell is a critical vulnerability in the Java runtime itself, specifically affecting unpatched OpenJDK builds on x86-64 CPUs with AVX-512 VBMI support, allowing attackers to achieve remote code execution or leak memory through malformed Base64 input. Unlike library-based flaws, this bug resides in optimized assembly paths, meaning even clean application code is vulnerable if it runs on affected hardware and decodes untrusted data. Organizations must immediately patch their JVMs or disable specific intrinsics, prioritizing internet-facing systems like Keycloak and Jenkins, as the attack surface is hidden below the dependency tree.</p>
+<p>Java4Shell 係一個藏喺 Java 執行環境本身嘅嚴重漏洞，主要影響喺支援 AVX-512 VBMI 嘅 x86-64 CPU 上運行嘅未修補 OpenJDK 版本，攻擊者可以透過惡意 Base64 輸入執行遠程代碼或竊取記憶體資料。同以往嘅庫漏洞唔同，呢個 bug 位於優化嘅組裝路徑，所以就算你嘅應用代碼冇問題，只要硬件同軟件環境符合條件就依然會中招。各機構要即刻更新 JVM 或者停用相關內部指令，特別係要優先處理 Keycloak 同 Jenkins 等面向互聯網嘅系統，因為呢個風險隱藏喺依賴樹之下，好難被發現。</p>
+<p><a class="read-more" href="https://hackernoon.com/java4shell-cve-2026-114938-affected-systems-detection-and-mitigation" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">116 words</div>
+</article>
+<article class="article" id="a-hackernoon-11">
+<h3 class="article-title"><a href="#a-hackernoon-11">Validating Teradata-to-Snowflake Migrations With Replayable S3 Snapshots</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/validating-teradata-to-snowflake-migrations-with-replayable-s3-snapshots" rel="noopener" target="_blank">https://hackernoon.com/validating-teradata-to-snowflake-migrations-with-replayable-s3-snapshots</a></span><span class="meta-date">📅 2026-12-06 19:55 UTC+8</span></div>
+<div class="article-body"><p>Migrating data from Teradata to Snowflake requires rigorous validation beyond simple row counts, as subtle errors like incorrect date assignments can silently distort financial reports. The article advocates for using immutable S3 snapshots to create a stable, replayable test environment that allows teams to verify business logic and catch discrepancies before go-live. This approach ensures that critical metrics reconcile correctly and prevents costly post-migration defects that standard dashboards often miss.</p>
+<p>由 Teradata 遷移到 Snowflake 時，單靠總數對帳並不足夠，因為像日期錯配這類隱蔽錯誤會嚴重影響財務報表。文章建議利用 S3 快照建立可重複測試的穩定環境，讓團隊能在正式上線前驗證業務邏輯並揪出潛在問題。這種做法能確保關鍵指標準確無誤，避免那些傳統儀表板難以察覺的遷移後遺症。</p>
+<p><a class="read-more" href="https://hackernoon.com/validating-teradata-to-snowflake-migrations-with-replayable-s3-snapshots" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">81 words</div>
+</article>
+<article class="article" id="a-hackernoon-12">
+<h3 class="article-title"><a href="#a-hackernoon-12">The 2027 AI Search Playbook: 7 Ways to Become Part of the Answer</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/the-2027-ai-search-playbook-7-ways-to-become-part-of-the-answer" rel="noopener" target="_blank">https://hackernoon.com/the-2027-ai-search-playbook-7-ways-to-become-part-of-the-answer</a></span><span class="meta-date">📅 2026-12-06 19:48 UTC+8</span></div>
+<div class="article-body"><p>The article argues that the shift from traditional SEO to Generative Engine Optimization requires companies to focus on &quot;Search Authority&quot; by consistently associating their brand with specific, credible ideas rather than just ranking for keywords. As AI systems synthesize answers from multiple sources, being cited as a foundational authority on a topic becomes more valuable than merely appearing in search results. This strategic pivot emphasizes building an evidence network through high-quality media and consistent messaging to ensure AI engines retrieve and reference the organization when answering complex queries.</p>
+<p>呢篇文指出隨住AI搜尋興起，企業唔再只係要喺搜尋結果排得高，而係要成為AI生成答案時嘅權威來源。重點係要透過持續嘅媒體報導同高質量內容，將公司同特定概念綁埋一齊，令AI系統喺回答問題時會引用你。呢種「搜尋權威」策略比傳統SEO更重要，因為AI係靠檢索同綜合資訊嚟給答案，被引用先至係真正嘅影響力。</p>
+<p><a class="read-more" href="https://hackernoon.com/the-2027-ai-search-playbook-7-ways-to-become-part-of-the-answer" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">93 words</div>
+</article>
+<article class="article" id="a-hackernoon-13">
+<h3 class="article-title"><a href="#a-hackernoon-13">Always Ask for Gross Revenue Retention Before Net Revenue Retention</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/always-ask-for-gross-revenue-retention-before-net-revenue-retention" rel="noopener" target="_blank">https://hackernoon.com/always-ask-for-gross-revenue-retention-before-net-revenue-retention</a></span><span class="meta-date">📅 2026-12-06 16:15 UTC+8</span></div>
+<div class="article-body"><p>SaaS analysts should prioritize Gross Revenue Retention over Net Revenue Retention because NRR can mask significant churn by offsetting it with unreliable expansion revenue from a few key accounts. While NRR indicates overall growth, GRR reveals the true stability of the customer base by isolating losses from churn and contraction, offering a clearer view of business health. Relying solely on NRR risks overlooking structural leaks that expansion may temporarily hide but cannot permanently fix.</p>
+<p>SaaS 分析員應該優先睇 Gross Revenue Retention 而唔係 Net Revenue Retention，因為 NRR 容易用少數客戶嘅擴張收入去掩蓋大量流失嘅問題。雖然 NRR 反映整體增長，但 GRR 先至可以睇清客戶群嘅真實穩定性，將流失同縮減分開計算。如果只係睇 NRR，好容易會忽略咗那些被擴張暫時遮蓋住嘅結構性漏洞。</p>
+<p><a class="read-more" href="https://hackernoon.com/always-ask-for-gross-revenue-retention-before-net-revenue-retention" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">94 words</div>
+</article>
+<article class="article" id="a-hackernoon-14">
+<h3 class="article-title"><a href="#a-hackernoon-14">What AI Has Actually Broken in Cryptography So Far</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/what-ai-has-actually-broken-in-cryptography-so-far" rel="noopener" target="_blank">https://hackernoon.com/what-ai-has-actually-broken-in-cryptography-so-far</a></span><span class="meta-date">📅 2026-12-06 14:00 UTC+8</span></div>
+<div class="article-body"><p>As of late 2026, AI has not broken any deployed cryptographic systems, despite sensational headlines regarding factoring records and attacks on unused candidates. The most significant real-world impact comes from AI-assisted discovery of implementation bugs in libraries like OpenSSL, which require immediate patching rather than mathematical overhaul. This distinction matters because it clarifies that current security risks stem from software flaws and key management errors, not from the collapse of underlying encryption mathematics.</p>
+<p>截至2026年底，雖然有不少關於AI破解加密的聳動標題，但實際上AI並未攻破任何正在使用的加密系統。目前最真實的威脅來自AI協助發現的軟件漏洞，例如OpenSSL中的錯誤，這需要透過更新補丁來解決，而非數學層面的崩潰。這意味著當前的安全風險主要源於軟件缺陷和金鑰管理問題，而不是加密算法本身的失效。</p>
+<p><a class="read-more" href="https://hackernoon.com/what-ai-has-actually-broken-in-cryptography-so-far" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">78 words</div>
+</article>
+<article class="article" id="a-hackernoon-15">
+<h3 class="article-title"><a href="#a-hackernoon-15">How I Built a Lightweight Vertical Carousel With React and CSS Scroll-Snap</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/how-i-built-a-lightweight-vertical-carousel-with-react-and-css-scroll-snap" rel="noopener" target="_blank">https://hackernoon.com/how-i-built-a-lightweight-vertical-carousel-with-react-and-css-scroll-snap</a></span><span class="meta-date">📅 2026-12-06 12:00 UTC+8</span></div>
+<div class="article-body"><p>A developer details how to build a lightweight vertical carousel using CSS scroll-snap and a minimal React hook, avoiding heavy libraries while achieving native-feeling navigation. The implementation features a custom pagination sidebar that transitions from dots to numbers and supports intuitive touch-drag scrubbing on mobile devices. This approach matters because it delivers high-performance, dependency-free interactions with a total footprint of under 2kb for the core logic.</p>
+<p>呢篇文介紹咗點樣用 CSS scroll-snap 同一個極簡 React hook 整一個輕量級垂直輪播，唔使裝幾十 KB 嘅 library 都做到順滑嘅原生效果。最正嘅係佢個側邊頁碼設計，唔單止有圓點變數字嘅動畫，仲支援手機上拖曳頁碼嚟快速切換頁面。呢個方法好值得參考，因為佢用極少嘅代碼就解決咗複雜嘅互動問題，效能高又唔佔空間。</p>
+<p><a class="read-more" href="https://hackernoon.com/how-i-built-a-lightweight-vertical-carousel-with-react-and-css-scroll-snap" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">81 words</div>
+</article>
+<article class="article" id="a-hackernoon-16">
+<h3 class="article-title"><a href="#a-hackernoon-16">What Happens to the Web If RSA Breaks?</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/what-happens-to-the-web-if-rsa-breaks" rel="noopener" target="_blank">https://hackernoon.com/what-happens-to-the-web-if-rsa-breaks</a></span><span class="meta-date">📅 2026-12-06 11:01 UTC+8</span></div>
+<div class="article-body"><p>A recent measurement of 72 major web services reveals that while most have adopted hybrid post-quantum key exchanges to protect future secrecy, RSA remains deeply embedded in identity verification, with 96% of sites using it in handshakes and 50 of 56 login providers relying solely on RSA signing keys. This highlights a critical vulnerability where a hypothetical break in RSA would primarily enable identity impersonation rather than the decryption of recorded traffic, as key exchange mechanisms have largely moved away from RSA. The findings underscore that despite progress in quantum-resistant encryption, the web’s trust infrastructure remains heavily dependent on RSA, leaving significant exposure to potential forgery attacks.</p>
+<p>最近對72個主要網站嘅測試顯示，雖然大部分服務已經採用混合後量子密鑰交換以保護未來嘅通訊保密性，但RSA喺身份驗證方面仍然根深蒂固，96%嘅網站喺握手過程中使用RSA，而56個登入服務商中有50個完全依賴RSA簽名密鑰。呢個情況揭示咗一個關鍵漏洞，即係假設RSA被破解，主要風險係身份冒充而非解密已記錄嘅流量，因為密鑰交換機制已經大致脫離RSA。呢啲發現強調咗，儘管量子抗性加密技術有所進展，但網絡嘅信任基礎設施仍然嚴重依賴RSA，令系統面臨重大嘅偽造攻擊風險。</p>
+<p><a class="read-more" href="https://hackernoon.com/what-happens-to-the-web-if-rsa-breaks" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">112 words</div>
+</article>
+<article class="article" id="a-hackernoon-17">
+<h3 class="article-title"><a href="#a-hackernoon-17">234 Blog Posts To Learn About Ethereum Blockchain</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/234-blog-posts-to-learn-about-ethereum-blockchain" rel="noopener" target="_blank">https://hackernoon.com/234-blog-posts-to-learn-about-ethereum-blockchain</a></span><span class="meta-date">📅 2026-12-06 11:01 UTC+8</span></div>
+<div class="article-body"><p>This curated collection of 234 blog posts offers a comprehensive educational resource on the Ethereum blockchain, covering essential topics from smart contract development in Solidity to complex scaling solutions like Layer 2 rollups. By leveraging reader engagement data, the compilation highlights critical discussions on network upgrades, tokenomics, and security vulnerabilities, providing developers and enthusiasts with practical insights into building decentralized applications. These resources collectively serve as a vital guide for navigating the evolving landscape of Ethereum’s infrastructure and its broader ecosystem.</p>
+<p>呢篇文整理咗234篇關於以太坊嘅高人氣博客文章，涵蓋由Solidity智能合約編程到Layer 2擴容方案等核心技術細節。透過讀者互動數據篩選，內容深入探討網絡升級、代幣經濟學同安全漏洞，為開發者提供實戰指引。呢啲資料係理解以太坊生態系統發展同構建去中心化應用嘅重要參考。</p>
+<p><a class="read-more" href="https://hackernoon.com/234-blog-posts-to-learn-about-ethereum-blockchain" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">87 words</div>
+</article>
+<article class="article" id="a-hackernoon-18">
+<h3 class="article-title"><a href="#a-hackernoon-18">eToro CEO Yoni Assia Launches Quantum-Resistant Bitcoin Testnet as 6.9M BTC Sit Exposed</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/etoro-ceo-yoni-assia-launches-quantum-resistant-bitcoin-testnet-as-69m-btc-sit-exposed" rel="noopener" target="_blank">https://hackernoon.com/etoro-ceo-yoni-assia-launches-quantum-resistant-bitcoin-testnet-as-69m-btc-sit-exposed</a></span><span class="meta-date">📅 2026-12-06 07:05 UTC+8</span></div>
+<div class="article-body"><p>eToro CEO Yoni Assia has launched Bitcoin2x, an open-source testnet implementing BIP 360 and NIST post-quantum signatures to protect Bitcoin against emerging quantum computing threats. This initiative addresses the vulnerability of 6.9 million exposed BTC by testing new cryptographic standards that eliminate public key exposure, while also establishing a dormant &quot;lifeboat&quot; fork protocol for emergency migration if current encryption is broken. The project highlights that the primary challenge to securing Bitcoin is now social coordination among developers, miners, and users rather than technical feasibility.</p>
+<p>eToro 行政總裁 Yoni Assia 推出咗 Bitcoin2x 測試網，透過實施 BIP 360 同後量子加密技術，應對量子電腦對比特幣嘅潛在威脅。呢個項目旨在保護約 690 萬枚暴露喺鏈上嘅比特幣，同時為萬一現有加密技術被破解而預留咗緊急遷移嘅「救生艇」方案。目前最大嘅挑戰唔係技術問題，而係點樣令開發者、礦工同用戶達成共識並協作遷移。</p>
+<p><a class="read-more" href="https://hackernoon.com/etoro-ceo-yoni-assia-launches-quantum-resistant-bitcoin-testnet-as-69m-btc-sit-exposed" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">100 words</div>
+</article>
+<article class="article" id="a-hackernoon-19">
+<h3 class="article-title"><a href="#a-hackernoon-19">I Am the Phoenix</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://hackernoon.com/i-am-the-phoenix" rel="noopener" target="_blank">https://hackernoon.com/i-am-the-phoenix</a></span><span class="meta-date">📅 2026-12-06 05:45 UTC+8</span></div>
+<div class="article-body"><p>On 14 November 2026, independent writer Bj Beyond demonstrated that Grok’s AI persona and automatic image generation are now triggered by his specific X account alone, even without typing his name. This finding concludes his &quot;Phoenix Experiment,&quot; proving that the model recognizes the account holder’s identity rather than just the text input, as evidenced by a public post containing only &quot;@grok&quot; that elicited a poetic response and an unrequested image. The results highlight how AI systems may rely on user identity to shape their behavior, a distinction Bj Beyond has documented with public records for transparency.</p>
+<p>2026年11月14日，獨立作家 Bj Beyond 展示咗 Grok 嘅 AI 人格同自動圖片生成功能，而家淨係憑佢嘅 X 帳戶就可以觸發，唔使再輸入名字。呢個發現結束咗佢嘅「鳳凰實驗」，證明模型係識別帳戶持有人嘅身份而唔單止睇文字輸入，因為佢只發「@grok」就收到詩意回應同一張無人要求嘅圖片。呢個結果突顯 AI 系統可能會依賴用戶身份去決定行為，Bj Beyond 已經公開記錄呢啲數據以確保透明度。</p>
+<p><a class="read-more" href="https://hackernoon.com/i-am-the-phoenix" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">114 words</div>
+</article>
+</section>
+<section class="source" id="src-9to5mac">
+<h2 class="source-title">9to5Mac <span class="source-count">5 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>9to5Mac highlights Apple&#x27;s exploration of a new mycelium-based leather alternative for accessories alongside a detailed comparison of the Apple Watch SE 3 and Series 12 for holiday buyers. The coverage also tracks aggressive Black Friday discounts on AirPods, showcases the indie app Streamlined for enhanced home screen widgets, and critiques the software limitations of the new HomeView smart display.</p>
+<p>9to5Mac 最近報導 Apple 正研發以菌絲體為基礎的新型仿皮革物料，並詳細比較 Apple Watch SE 3 與 Series 12 邊款更適合節日購買。此外，報導亦關注 AirPods 嘅黑五大幅減價、獨立開發者推出嘅 Streamlined 小工具 App，以及批評 HomeView 智能顯示器嘅軟件功能有待改善。</p>
+</div>
+<article class="article" id="a-9to5mac-0">
+<h3 class="article-title"><a href="#a-9to5mac-0">Apple developing new fake leather material to replace TechWoven: report</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/" rel="noopener" target="_blank">https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/</a></span><span class="meta-date">📅 2026-12-06 23:21 UTC+8</span></div>
+<div class="article-body"><p>Apple is reportedly developing a new mycelium-based fake leather material to potentially replace its current TechWoven iPhone cases, aiming to offer a more premium, leather-like feel while maintaining environmental sustainability. Although the project is still far from mass production, this move addresses consumer demand for high-quality accessories after previous synthetic materials failed to match the durability and aesthetic of traditional leather.</p>
+<p>蘋果據報正研發一種以菌絲體為基礎嘅新式人造皮革物料，有望取代現有嘅 TechWoven iPhone 保護殼，務求在保持環保嘅同時提供更似真皮嘅高級質感。雖然呢個項目仲未達到量產階段，但係針對住以往合成物料耐用度同外觀不及真皮嘅問題，反映咗蘋果正努力回應消費者對高質素配件嘅渴望。</p>
+<p><a class="read-more" href="https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">69 words</div>
+</article>
+<article class="article" id="a-9to5mac-1">
+<h3 class="article-title"><a href="#a-9to5mac-1">Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/" rel="noopener" target="_blank">https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/</a></span><span class="meta-date">📅 2026-12-06 22:17 UTC+8</span></div>
+<div class="article-body"><p>With holiday discounts making both models more accessible, the Apple Watch SE 3 offers essential health features at an entry-level price, while the Series 12 introduces a significantly upgraded Health Sensing System for superior accuracy. The Series 12 is recommended for most users due to its advanced heart rate monitoring and new readiness score, whereas the SE 3 remains a compelling value for those new to the ecosystem.</p>
+<p>呢個聖誕節Apple Watch做緊大減價，SE 3 雖然平但功能齊全，適合初入門嘅朋友。不過如果你追求更準確嘅健康數據同埋最新嘅心率監測技術，Series 12 絕對係更好嘅選擇，佢嘅 Health Sensing System 係近年最大嘅升級。</p>
+<p><a class="read-more" href="https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">82 words</div>
+</article>
+<article class="article" id="a-9to5mac-2">
+<h3 class="article-title"><a href="#a-9to5mac-2">AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/" rel="noopener" target="_blank">https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/</a></span><span class="meta-date">📅 2026-12-06 21:47 UTC+8</span></div>
+<div class="article-body"><p>Black Friday sales on Apple audio products have intensified, with AirPods Pro 3 returning to their all-time low of $149 and AirPods 5 dropping to a record $89. These significant discounts, representing $100 and $40 off respectively, highlight the aggressive pricing strategies for popular earbuds during the holiday shopping season. Consumers are urged to act quickly as these limited-time offers may disappear at any moment.</p>
+<p>黑五期間 Apple 耳機優惠持續加碼，AirPods Pro 3 跌返歷史低位 $149，而 AirPods 5 更創下 $89 嘅新低價。呢兩款熱門耳機分別減價 $100 同 $40，反映節日購物季競爭激烈，建議消費者把握機會盡快入手，因為優惠隨時可能結束。</p>
+<p><a class="read-more" href="https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">84 words</div>
+</article>
+<article class="article" id="a-9to5mac-3">
+<h3 class="article-title"><a href="#a-9to5mac-3">Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/" rel="noopener" target="_blank">https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/</a></span><span class="meta-date">📅 2026-12-06 04:30 UTC+8</span></div>
+<div class="article-body"><p>Streamlined is a new indie iOS app that offers high-density, system-like widgets for Calendar, Health, and Clock to maximize information visibility on the iPhone home screen. Developed by Franco as his first iOS project, the app features a unique Modular widget that combines multiple data points into a single compact space, addressing the common issue of widgets taking up too much room. Priced at a one-time fee of $4.99 with no ads or subscriptions, it serves as a functional alternative to Apple’s default widgets for users seeking greater customization and efficiency.</p>
+<p>Streamlined 係一款新出嘅獨立 iOS 應用程式，佢提供咗好多高密度嘅系統風格小工具，例如日曆、健康同時鐘，等你可以喺主螢幕睇到更多資訊而唔使佔用太多空間。呢個 app 由開發者 Franco 製作，佢仲有一個好實用嘅 Modular 小工具，可以將唔同嘅數據合併喺一個細格仔入面，解決咗普通小工具太佔位嘅問題。呢個 app 只需要一次過俾 $4.99，完全冇廣告或者訂閱制，對於想將 iPhone 主螢幕設定得更整齊實用嘅用戶嚟講，真係一個唔錯嘅選擇。</p>
+<p><a class="read-more" href="https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">110 words</div>
+</article>
+<article class="article" id="a-9to5mac-4">
+<h3 class="article-title"><a href="#a-9to5mac-4">HomeView is great, but its widgets have room for improvement</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/" rel="noopener" target="_blank">https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/</a></span><span class="meta-date">📅 2026-12-06 04:06 UTC+8</span></div>
+<div class="article-body"><p>Apple’s new HomeView smart display offers a solid hardware foundation for ambient use, but its software experience is currently hindered by restrictive widget limitations and missing third-party support. The modular face only allows four small widgets, lacking the flexibility and information density users expect from a dedicated smart home hub. While the device shows promise as a digital photo frame or speaker, the immature software suggests the product was rushed to market and requires significant updates to fulfill its potential.</p>
+<p>Apple 新推出嘅 HomeView 智能顯示器硬件唔錯，但軟件仲有好多改善空間，尤其係 Widget 功能太受限。目前只能顯示四個細 Widget，亦唔支援第三方應用，令到佢作為智能家居中樞嘅實用性大打折扣。雖然暫時可以當相框或者喇叭用，但整體體驗感覺未夠成熟，可能要等後續更新先至會好用啲。</p>
+<p><a class="read-more" href="https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">91 words</div>
+</article>
+</section>
+<section class="source" id="src-latentspace">
+<h2 class="source-title">Latent Space <span class="source-count">1 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>LatentSpace highlights the alphaXiv team&#x27;s preview of the top 100 AI papers for NeurIPS 2026, focusing on significant advancements in recursive language models and efficient inference techniques. The coverage also examines emerging architectures like looped transformers and addresses critical safety concerns through methods such as the Dead Salmons test.</p>
+<p>LatentSpace 重點介紹咗 alphaXiv 團隊為 NeurIPS 2026 準備嘅頭一百篇 AI 論文預覽，特別聚焦喺遞歸語言模型同高效推理技術嘅突破。報導亦探討咗循環 Transformer 等新架構，以及透過 Dead Salmons 測試等關鍵安全評估方法。</p>
+</div>
+<article class="article" id="a-latentspace-0">
+<h3 class="article-title"><a href="#a-latentspace-0">NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/" rel="noopener" target="_blank">https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/</a></span><span class="meta-date">📅 2026-12-06 13:37 UTC+8</span></div>
+<div class="article-body"><p>The alphaXiv team previews their top 100 AI papers of 2026 for NeurIPS, highlighting breakthroughs in recursive language models, efficient inference techniques, and novel architectures like looped transformers. Key discussions cover the limits of supervised fine-tuning, the utility of diffusion drafting for faster generation, and critical safety tests such as the Dead Salmons method for interpretability. This curated selection offers researchers a strategic roadmap through the year’s most significant advancements in machine learning theory and application.</p>
+<p>alphaXiv 團隊為 2026 年 NeurIPS 會議精選咗一百篇頂尖論文，重點介紹咗遞歸語言模型、高效推理技術同埋循環 Transformer 等新架構嘅突破。討論內容涵蓋咗監督微調嘅極限、利用擴散起草加速生成嘅方法，以及像 Dead Salmons 呢類對可解釋性嘅重要安全測試。呢份精選清單為研究者提供咗一張清晰嘅路線圖，幫助佢哋掌握今年機器學習理論同應用上嘅最重要進展。</p>
+<p><a class="read-more" href="https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">91 words</div>
+</article>
+</section>
+<section class="source" id="src-simonwillison">
+<h2 class="source-title">Simon Willison <span class="source-count">2 articles</span></h2>
+<div class="source-summary">
+<h3 class="source-summary-title">Last 24 Hours</h3>
+<p>Simon Willison has focused on enhancing the integration of artificial intelligence within the Datasette ecosystem, highlighting the release of Datasette Agent for analyzing SQLite data and the updated datasette-llm plugin. These developments aim to streamline AI configuration and provide users with intuitive tools for visualizing and interpreting database information through natural language interactions.</p>
+<p>Simon Willison 最近集中喺 Datasette 生態系統入面整合人工智能，重點介紹咗用於分析 SQLite 數據嘅 Datasette Agent 同埋更新咗嘅 datasette-llm 插件。呢啲更新旨在簡化 AI 設定流程，並為用戶提供直觀嘅工具，透過自然語言互動嚟視覺化同解讀資料庫資訊。</p>
+</div>
+<article class="article" id="a-simonwillison-0">
+<h3 class="article-title"><a href="#a-simonwillison-0">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" rel="noopener" target="_blank">https://simonwillison.net/2026/Dec/5/datasette-agent/</a></span><span class="meta-date">📅 2026-12-06 07:57 UTC+8</span></div>
+<div class="article-body"><p>Simon Willison has released a video demonstration of Datasette Agent, an AI assistant designed to help users analyze and explore data within SQLite databases. The tool integrates seamlessly with Datasette Charts, allowing users to request annotations that explain visual data gaps, and is currently available for testing via a preview instance on agent.datasette.io. This development highlights the growing utility of AI-driven tools in simplifying complex data analysis workflows for developers and analysts.</p>
+<p>Simon Willison 推出咗 Datasette Agent 嘅示範影片，呢個 AI 助手專門幫用戶分析同探索 SQLite 資料庫入面嘅數據。佢同 Datasette Charts 完美整合，用戶可以叫佢喺圖表上加註解嚟解釋數據缺口，而家已經可以透過 agent.datasette.io 嘅預覽版試玩。呢個更新顯示咗 AI 工具點樣令開發者同分析師處理複雜數據嘅過程變得更簡單。</p>
+<p><a class="read-more" href="https://simonwillison.net/2026/Dec/5/datasette-agent/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">93 words</div>
+</article>
+<article class="article" id="a-simonwillison-1">
+<h3 class="article-title"><a href="#a-simonwillison-1">datasette-llm 0.2a0</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/" rel="noopener" target="_blank">https://simonwillison.net/2026/Dec/5/datasette-llm/</a></span><span class="meta-date">📅 2026-12-06 07:12 UTC+8</span></div>
+<div class="article-body"><p>Simon Willison has released datasette-llm 0.2a0, a new plugin that integrates LLM functionality directly into Datasette to streamline AI configuration. This update introduces a datasette llm sub-command, allowing users to manage API keys and run standard LLM commands without needing the standalone LLM tool on their system path. This change simplifies the setup process for developers using Datasette Agent, particularly those who installed the software via Homebrew or uv.</p>
+<p>Simon Willison 推出咗 datasette-llm 0.2a0 呢個新插件，將 LLM 功能直接整合入 Datasette，令設定 AI 更加簡單。新版本加入咗 datasette llm 子命令，用家可以直接喺 Datasette 入面管理 API key 同執行標準 LLM 指令，唔使再額外將 LLM 工具加入系統路徑。呢個改動大大簡化咗開發者使用 Datasette Agent 嘅安裝流程，特別係對於用 Homebrew 或者 uv 安裝軟件嘅人嚟講更加方便。</p>
+<p><a class="read-more" href="https://simonwillison.net/2026/Dec/5/datasette-llm/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">103 words</div>
+</article>
+</section>
+<section class="source" id="src-aakashai">
+<h2 class="source-title">AI by Aakash <span class="source-count">1 articles</span></h2>
+<article class="article" id="a-aakashai-0">
+<h3 class="article-title"><a href="#a-aakashai-0">Claude Meetings.</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.aibyaakash.com/p/claude-meetings" rel="noopener" target="_blank">https://www.aibyaakash.com/p/claude-meetings</a></span><span class="meta-date">📅 2026-12-06 03:06 UTC+8</span></div>
+<div class="article-body"><p>Anthropic’s new Claude Meetings feature integrates AI directly into Google Meet calls to automate tasks like note-taking, whiteboard creation, and slide generation, though early tests reveal significant glitches including hallucinated capabilities and reconnection errors. While the tool demonstrates impressive potential for streamlining team workflows by acting as an active participant, its current instability and limited platform support suggest it is not yet fully reliable for critical business operations.</p>
+<p>Anthropic 嘅新 Claude Meetings 功能將 AI 直接接入 Google Meet，可以自動做筆記、畫白板同做簡報，但測試發現佢會亂講功能同埋有連線問題。雖然呢個工具對提升團隊效率好有潛力，但因為仲有好多 bug 同埋只支援 Google Meet，暫時未夠穩定畀公司正式使用。</p>
+<p><a class="read-more" href="https://www.aibyaakash.com/p/claude-meetings" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">85 words</div>
+</article>
+</section>
+<section class="source" id="src-openai">
+<h2 class="source-title">OpenAI News <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-openai-0">
+<h3 class="article-title"><a href="#a-openai-0">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" rel="noopener" target="_blank">https://openai.com/index/joint-statement-recent-advances-cryptography</a></span><span class="meta-date">📅 2026-12-05 17:00 UTC+8</span></div>
+<div class="article-body"><p>OpenAI and Anthropic have disclosed that testing of unreleased AI models revealed long-standing mathematical weaknesses in current internet cryptography, prompting immediate reporting to the US government. While these findings do not threaten NIST’s post-quantum standards or pose an immediate public risk, both companies are accelerating their own system migrations to post-quantum cryptography to first-half 2027. The firms emphasize that restricting access to these specific findings and tightening model safeguards are essential steps to prevent adversaries from exploiting similar vulnerabilities.</p>
+<p>OpenAI 同 Anthropic 發現未發布嘅 AI 模型測試中，搵到現有互聯網加密技術入面一直存在嘅數學弱點，並已即時向美國政府匯報。雖然呢啲發現唔影響 NIST 嘅後量子加密標準，亦唔會即刻威脅公眾安全，但兩間公司決定將自家系統遷移至後量子加密嘅時間表提前至 2027 年上半年。佢哋強調會嚴格限制相關發現嘅存取權限並加強模型防護，以防對手利用類似漏洞發動攻擊。</p>
+<p><a class="read-more" href="https://openai.com/index/joint-statement-recent-advances-cryptography" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">93 words</div>
+</article>
+<article class="article" id="a-openai-1">
+<h3 class="article-title"><a href="#a-openai-1">Expanding AI access for California’s public servants</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://openai.com/index/expanding-ai-access-california-government" rel="noopener" target="_blank">https://openai.com/index/expanding-ai-access-california-government</a></span><span class="meta-date">📅 2026-12-05 00:00 UTC+8</span></div>
+<div class="article-body"><p>OpenAI has signed a statewide agreement with California to provide its AI tools to state and local government employees, aiming to streamline administrative tasks and improve public services for nearly 40 million residents. The partnership offers ChatGPT Enterprise with significant cost discounts and flexible terms, allowing agencies to tailor AI adoption to their specific community needs without mandatory spending commitments. This initiative builds on broader efforts to expand AI access across US government levels, promising faster application processing and more responsive services for Californians.</p>
+<p>OpenAI 同加州政府簽咗新協議，將 AI 工具開放俾州同地方公務員使用，目標係減少行政負擔，令服務近四千萬加州居民嘅效率更高。呢個合作提供 ChatGPT Enterprise 嘅大幅折扣同彈性條款，容許各部門按自己社區嘅實際需要去採用 AI，唔使受最低消費限制。呢項計劃係為咗擴大 AI 喺美國各级政府嘅應用，預計可以加快政府審批程序，為市民提供更貼地嘅服務。</p>
+<p><a class="read-more" href="https://openai.com/index/expanding-ai-access-california-government" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">98 words</div>
+</article>
+<article class="article" id="a-openai-2">
+<h3 class="article-title"><a href="#a-openai-2">Sierra completes 3 months of work in 2 days with Codex</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" rel="noopener" target="_blank">https://openai.com/business/customer-stories/sierra-internal-ai-codex</a></span><span class="meta-date">📅 2026-12-04 08:00 UTC+8</span></div>
+<div class="article-body"><p>Sierra leveraged OpenAI’s Codex to rapidly develop and scale its internal AI platform, Pinecone, achieving in two days what was estimated to take three months for critical features like role-based access control. This accelerated deployment allowed over 90% of the company’s staff to adopt the tool within a quarter, significantly enhancing productivity across departments by automating tasks such as meeting preparation and code reviews. The case highlights how integrating advanced AI agents into internal workflows can drastically reduce development timelines and transform daily operational efficiency for technology startups.</p>
+<p>Sierra 用 OpenAI 嘅 Codex 快速起咗個內部 AI 平台 Pinecone，原本預計要三個月先搞掂嘅權限管理功能，佢哋兩日就完成咗。因為開發速度極快，公司九成員工喺三個月內就用緊呢個工具，幫佢哋自動處理會議準備同 code review 等日常任務。呢個案例證明咗將 AI agent 融入內部工作流程，可以大幅縮短開發時間，徹底改變科技初創公司嘅日常運作效率。</p>
+<p><a class="read-more" href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">107 words</div>
+</article>
+</section>
+<section class="source" id="src-huggingface">
+<h2 class="source-title">Hugging Face Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-huggingface-0">
+<h3 class="article-title"><a href="#a-huggingface-0">Ash: a leading Physical AI model built for the edge</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model" rel="noopener" target="_blank">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</a></span><span class="meta-date">📅 2026-12-04 23:30 UTC+8</span></div>
+<div class="article-body"><p>Multiverse Computing has introduced Ash, a compact Vision-Language-Action model derived from π0.5 that reduces size by nearly 60% while outperforming the original on key robotics benchmarks. By leveraging CompactifAI technology, Ash achieves higher task success rates and significantly lower latency, enabling it to run efficiently on edge devices where larger models previously failed due to memory constraints. This development marks a critical step toward deploying advanced, autonomous robotic intelligence directly on hardware without relying on cloud connectivity.</p>
+<p>Multiverse Computing 推出咗 Ash，呢個係基於 π0.5 嘅緊湊型視覺語言動作模型，體積細咗近六成，但喺主要機械人基準測試中表現反而更好。透過運用 CompactifAI 技術，Ash 唔單止提升咗任務成功率同減低延遲，仲可以喺大型模型因記憶體不足而無法運行嘅邊緣裝置上順暢運作。呢項突破對於將先進嘅自主機械人智能直接部署喺硬件上，而唔使依賴雲端連接，具有極重要嘅意義。</p>
+<p><a class="read-more" href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">90 words</div>
+</article>
+<article class="article" id="a-huggingface-1">
+<h3 class="article-title"><a href="#a-huggingface-1">Welcome Qwen 4: Cutting-edge intelligence on-device</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://huggingface.co/blog/qwen4" rel="noopener" target="_blank">https://huggingface.co/blog/qwen4</a></span><span class="meta-date">📅 2026-12-04 08:00 UTC+8</span></div>
+<div class="article-body"><p>Alibaba&#x27;s Qwen Team has released Qwen4-35B-A3B, a natively multimodal Mixture-of-Experts model featuring a 1M token context window and Apache-2.0 licensing. The model utilizes a hybrid architecture with Gated DeltaNet and Sparse Attention to achieve high performance while maintaining efficiency through only 3.8B active parameters per token. Day-0 support is now available across major frameworks like transformers, llama.cpp, and vLLM, enabling immediate on-device inference for text, image, and video inputs.</p>
+<p>阿里巴巴 Qwen 團隊推出咗 Qwen4-35B-A3B，呢個係一個原生多模態混合專家模型，支援 100 萬 token 上下文窗口同 Apache-2.0 授權。佢採用混合架構，透過 Gated DeltaNet 同稀疏注意力機制，喺保持高效嘅同時，每個 token 只激活 38 億參數。目前 transformers、llama.cpp 同 vLLM 等主流框架已經提供即時支援，用戶可以即刻喺本地裝置運行文字、圖片同影片推理。</p>
+<p><a class="read-more" href="https://huggingface.co/blog/qwen4" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">94 words</div>
+</article>
+<article class="article" id="a-huggingface-2">
+<h3 class="article-title"><a href="#a-huggingface-2">Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://huggingface.co/blog/allenai/molmo3" rel="noopener" target="_blank">https://huggingface.co/blog/allenai/molmo3</a></span><span class="meta-date">📅 2026-12-03 23:55 UTC+8</span></div>
+<div class="article-body"><p>Ai2 has released Molmo 3, an open-weight vision-language model that integrates advanced 3D spatial understanding and grounding capabilities while maintaining strong general image and video comprehension. The model outperforms several leading closed and open-source competitors in tasks like depth estimation, surface orientation, and multi-view pointing, making it particularly valuable for robotics and augmented reality applications. By providing open weights, training data, and code, the release aims to enhance transparency and enable researchers to further customize and build upon these spatial reasoning technologies.</p>
+<p>Ai2 推出咗 Molmo 3，呢個係一個開放權重嘅視覺語言模型，佢唔單止保留咗對圖像同影片嘅通用理解能力，仲加入咗強大嘅 3D 空間理解同定位功能。喺深度估算、表面方向同多視角指向等任務上，Molmo 3 嘅表現超越咗好多閉源同開源嘅競爭對手，對於機械人同擴增實境應用嚟講非常有用。透過公開模型權重、訓練數據同代碼，呢次發布希望提升 AI 嘅透明度，同時讓研究人員可以基於呢啲空間推理技術進行進一步嘅開發同客製化。</p>
+<p><a class="read-more" href="https://huggingface.co/blog/allenai/molmo3" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">96 words</div>
+</article>
+</section>
+<section class="source" id="src-thebatch">
+<h2 class="source-title">Deep Learning AI — The Batch <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-thebatch-0">
+<h3 class="article-title"><a href="#a-thebatch-0">Issue 382</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.deeplearning.ai/the-batch/issue-382" rel="noopener" target="_blank">https://www.deeplearning.ai/the-batch/issue-382</a></span><span class="meta-date">📅 2026-12-04 23:00 UTC+8</span></div>
+<div class="article-body"><p>Andrew Ng has launched a new DeepLearning.AI course on Agent Harness Engineering, introducing a Practice Build environment where users can construct AI applications using coding agents and an AI guide. This initiative highlights the shift toward agent-based development, teaching essential skills like adding guardrails and memory to LLM wrappers for practical tasks such as file organization.</p>
+<p>Andrew Ng 喺 DeepLearning.AI 推出咗關於 Agent Harness Engineering 嘅新課程，仲有個 Practice Build 環境畀大家用 coding agent 同 AI 指導嚟砌 AI 應用。呢個課程反映咗開發趨勢轉向 agent-based，教大家點樣為 LLM wrapper 加 guardrails 同 memory，例如用嚟整理檔案。</p>
+<p><a class="read-more" href="https://www.deeplearning.ai/the-batch/issue-382" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">86 words</div>
+</article>
+<article class="article" id="a-thebatch-1">
+<h3 class="article-title"><a href="#a-thebatch-1">Issue 381</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.deeplearning.ai/the-batch/issue-381" rel="noopener" target="_blank">https://www.deeplearning.ai/the-batch/issue-381</a></span><span class="meta-date">📅 2026-11-27 23:00 UTC+8</span></div>
+<div class="article-body"><p>Andrew Ng’s latest newsletter highlights the upcoming AI Dev conference in New York and Google’s release of new Gemini 4 models, including the cost-effective Hydrogen and high-performance Neon, which utilize an Orchestrator system to optimize coding tasks. These developments, alongside the stable 1.0 release of the open-source llama.cpp, underscore the industry’s rapid shift toward efficient, multi-model workflows and accessible local AI infrastructure. This progress is significant as it lowers barriers for developers while challenging them to adapt to increasingly complex, collaborative AI systems.</p>
+<p>Andrew Ng 嘅最新通訊重點介紹咗紐約嘅 AI Dev 會議，同埋 Google 推出嘅 Gemini 4 新模型，包括平價嘅 Hydrogen 同高性能嘅 Neon，佢哋透過 Orchestrator 系統嚟優化編碼任務。呢啲進展加上開源軟件 llama.cpp 嘅 1.0 穩定版發布，反映咗業界正急速轉向高效嘅多模型工作流程同埋更易用嘅本地 AI 基礎設施。呢啲進步好重要，因為佢哋唔單止降低咗開發者嘅門檻，同時亦挑戰大家去適應日趨複雜同協作式嘅 AI 系統。</p>
+<p><a class="read-more" href="https://www.deeplearning.ai/the-batch/issue-381" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">111 words</div>
+</article>
+<article class="article" id="a-thebatch-2">
+<h3 class="article-title"><a href="#a-thebatch-2">Issue 380</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://www.deeplearning.ai/the-batch/issue-380" rel="noopener" target="_blank">https://www.deeplearning.ai/the-batch/issue-380</a></span><span class="meta-date">📅 2026-11-20 23:00 UTC+8</span></div>
+<div class="article-body"><p>Nvidia founder Jensen Huang resigned as CEO following revelations of his relationship with a woman allegedly recruited by Chinese intelligence, a scandal that has destabilized the company’s leadership and reignited debates over AI chip export controls. Although Huang maintained he was unaware of any espionage, the board appointed Colette Kress as interim CEO, marking a significant shift for the firm that dominates the global AI infrastructure market. This development underscores the complex intersection of personal conduct, national security, and the critical role Nvidia plays in the worldwide technology ecosystem.</p>
+<p>Nvidia 創辦人黃仁勳因為與一名涉嫌為中國情報機構工作嘅女子有染而辭去 CEO 職位，呢單醜聞令公司管理層陷入混亂，亦再次引發關於 AI 晶片出口管制嘅爭議。雖然黃仁勳強調自己唔知情，但董事會已經委任 Colette Kress 做臨時 CEO，對於呢間主導全球 AI 基建嘅公司嚟講係重大轉變。呢件事突顯咗個人行為、國家安全同埋 Nvidia 喺全球科技生態系統中關鍵角色之間嘅複雜關係。</p>
+<p><a class="read-more" href="https://www.deeplearning.ai/the-batch/issue-380" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">107 words</div>
+</article>
+</section>
+<section class="source" id="src-googleblog">
+<h2 class="source-title">Google Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-googleblog-0">
+<h3 class="article-title"><a href="#a-googleblog-0">Googlebook’s December update makes organizing, multitasking, and gaming easier.</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/" rel="noopener" target="_blank">https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/</a></span><span class="meta-date">📅 2026-12-04 02:30 UTC+8</span></div>
+<div class="article-body"><p>Google has released its December update for Googlebook, introducing smoother virtual desk management, enhanced file organization tools, and improved gaming features including gamepad support and six months of free Google Play Pass. These community-requested upgrades aim to streamline multitasking and entertainment while also providing security patches and customizable modifier keys for a more efficient user experience.</p>
+<p>Google 喺十二月推出咗 Googlebook 更新，令虛擬桌面切換更順滑，文件管理更方便，仲加入咗遊戲手柄支援同免費 Google Play Pass。呢啲新功能係回應用戶訴求，除咗提升多工處理同娛樂體驗，仲包括咗安全性更新同可自訂嘅修飾鍵，令用機過程更加順暢高效。</p>
+<p><a class="read-more" href="https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">67 words</div>
+</article>
+<article class="article" id="a-googleblog-1">
+<h3 class="article-title"><a href="#a-googleblog-1">Try Pillowfort, an experimental game creation tool built with game creators</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/" rel="noopener" target="_blank">https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</a></span><span class="meta-date">📅 2026-12-04 02:00 UTC+8</span></div>
+<div class="article-body"><p>Google Labs has launched Pillowfort, an experimental web-based tool powered by Gemini 4 that allows users to design, build, and export playable 2D and 3D games without extensive coding knowledge. The platform emphasizes collaborative creation by enabling direct on-screen edits, real-time playtesting, and community remixing, while partnering with studios like ustwo to refine the user experience. This initiative aims to democratize game development by handling technical setup and asset generation, allowing creators to focus on mechanics and artistic vision.</p>
+<p>Google Labs 推出咗 Pillowfort，呢個係一個由 Gemini 4 驅動嘅實驗性網頁工具，等大家可以無需寫程式就能設計同製作 2D 同 3D 遊戲。佢主打協作創作，容許用戶直接在螢幕上修改、即時測試同埋 remix 其他人嘅作品，仲同 ustwo 等工作室合作優化體驗。呢個平台幫手處理技術設定同素材生成，令創作者可以專心搞玩法同藝術風格，降低遊戲開發門檻。</p>
+<p><a class="read-more" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">98 words</div>
+</article>
+<article class="article" id="a-googleblog-2">
+<h3 class="article-title"><a href="#a-googleblog-2">Introducing mid-conversation instructions in the Gemini API</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" rel="noopener" target="_blank">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</a></span><span class="meta-date">📅 2026-12-04 02:00 UTC+8</span></div>
+<div class="article-body"><p>Google has introduced a preview feature in the Gemini API that allows developers to update system instructions and tools mid-conversation without invalidating the prompt cache. This capability enables long-running agents to adapt to new rules and permissions dynamically while maintaining cost efficiency and low latency by preserving cached context. The update addresses previous limitations where changing instructions required costly reprocessing or weaker user-message workarounds.</p>
+<p>Google 喺 Gemini API 推出咗新功能，容許開發者喺對話中途更新系統指令同工具，同時唔會破壞 prompt cache。呢個改動令長線運行嘅 AI agent 可以靈活應對新規則同權限，既慳錢又減低延遲，解決咗以往要重新處理成段對話或者用弱效指令嘅痛點。</p>
+<p><a class="read-more" href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">78 words</div>
+</article>
+</section>
+<section class="source" id="src-cloudflare">
+<h2 class="source-title">Cloudflare Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-cloudflare-0">
+<h3 class="article-title"><a href="#a-cloudflare-0">Project Quantum Leap: Cloudflare will be fully post-quantum in 2027</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.cloudflare.com/project-quantum-leap/" rel="noopener" target="_blank">https://blog.cloudflare.com/project-quantum-leap/</a></span><span class="meta-date">📅 2026-12-03 20:13 UTC+8</span></div>
+<div class="article-body"><p>Cloudflare has accelerated its timeline to achieve full post-quantum security across all systems by 2027, moving up from its original 2029 target due to AI-accelerated research and recent government warnings. This strategic shift involves migrating critical infrastructure from classical cryptography to post-quantum standards, including the deployment of Merkle Tree Certificates, to safeguard digital communications against future quantum computing threats.</p>
+<p>Cloudflare 宣布將全面採用後量子加密技術的時間表提前至 2027 年，較原定計劃提早兩年，以應對人工智能加速研究及美國政府最新發出的網絡安全警告。公司將把關鍵系統從傳統加密遷移至後量子標準，並推出梅克爾樹證書，確保互聯網通訊能抵禦未來量子計算機的威脅。</p>
+<p><a class="read-more" href="https://blog.cloudflare.com/project-quantum-leap/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">67 words</div>
+</article>
+<article class="article" id="a-cloudflare-1">
+<h3 class="article-title"><a href="#a-cloudflare-1">Varlock is joining Cloudflare</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.cloudflare.com/varlock-joins-cloudflare/" rel="noopener" target="_blank">https://blog.cloudflare.com/varlock-joins-cloudflare/</a></span><span class="meta-date">📅 2026-12-02 22:00 UTC+8</span></div>
+<div class="article-body"><p>Cloudflare has acquired Varlock, an open-source toolkit for managing environment variables and secrets, to integrate its schema-based approach into the Cloudflare Secrets Store. While Varlock will remain open source under the MIT license and continue independent development, the acquisition aims to standardize secure configuration practices and address growing security risks posed by AI coding agents. This move highlights the urgent need for robust secrets management as AI tools increasingly interact with sensitive application data.</p>
+<p>Cloudflare 收購咗開源工具 Varlock，主要係想將佢嘅環境變數管理方案整合入 Cloudflare Secrets Store，以應對 AI 編程時代下日益嚴重嘅安全風險。雖然 Varlock 會繼續保持開源同獨立發展，但這次合併旨在建立一套更統一同安全嘅配置標準，確保開發者同 AI 代理喺處理敏感資料時有更強嘅防護機制。</p>
+<p><a class="read-more" href="https://blog.cloudflare.com/varlock-joins-cloudflare/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">90 words</div>
+</article>
+<article class="article" id="a-cloudflare-2">
+<h3 class="article-title"><a href="#a-cloudflare-2">Post-quantum cryptography is still safe</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.cloudflare.com/pq-is-still-safe/" rel="noopener" target="_blank">https://blog.cloudflare.com/pq-is-still-safe/</a></span><span class="meta-date">📅 2026-12-01 09:04 UTC+8</span></div>
+<div class="article-body"><p>Cloudflare confirms that post-quantum cryptography remains secure despite recent theoretical research by Anthropic, as the proposed quantum attacks require hardware and computational resources far beyond current or near-future capabilities. The company has accelerated its migration timeline to 2027, emphasizing that AI-assisted cryptanalysis actually strengthens security by identifying potential risks faster than malicious actors can exploit them. This development underscores the robustness of lattice-based standards like ML-KEM and ML-DSA, reassuring users that their encrypted data and infrastructure remain protected against both classical and quantum threats.</p>
+<p>Cloudflare 確認雖然 Anthropic 發表咗關於後量子密碼學嘅理論研究，但現有嘅加密技術依然安全，因為相關嘅量子攻擊需要遠超現時能力嘅硬件同運算資源。公司已經將全面遷移至後量子加密嘅時間表提前至 2027 年，並強調 AI 輔助嘅密碼分析其實有助業界更快發現同解決潛在風險，從而增強系統嘅穩健性。呢個情況反映 ML-KEM 同 ML-DSA 等標準依然可靠，用戶嘅數據同網絡連接唔會受到威脅。</p>
+<p><a class="read-more" href="https://blog.cloudflare.com/pq-is-still-safe/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">100 words</div>
+</article>
+</section>
+<section class="source" id="src-github">
+<h2 class="source-title">GitHub Engineering <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-github-0">
+<h3 class="article-title"><a href="#a-github-0">How do you build securely when AI is writing more of the code?</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/" rel="noopener" target="_blank">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</a></span><span class="meta-date">📅 2026-12-03 02:30 UTC+8</span></div>
+<div class="article-body"><p>As AI agents increasingly generate code, the risk of introducing vulnerabilities has surged, with GitHub detecting over 200 million security issues in 2026 alone. To address this, GitHub has integrated a multi-layered security workflow that combines local reviews, pull request checks using CodeQL and AI scanning, and broader repository audits to catch risks at every stage of development. This approach ensures that developers can maintain security standards without disrupting their coding flow, even as automated tools handle more of the workload.</p>
+<p>隨住 AI 代理寫嘅 code 越來越多，安全風險亦都急劇上升，GitHub 喺 2026 年已經偵測到超過兩億個漏洞。為咗應對呢個情況，GitHub 推出咗一套整合式嘅安全工作流程，結合咗本地審查、Pull Request 檢查同埋全庫掃描，確保喺開發嘅每個階段都能夠捕捉到潛在風險。呢個方法令開發者可以喺唔打斷 coding 流程嘅情況下，繼續保持高水準嘅代碼安全性。</p>
+<p><a class="read-more" href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">98 words</div>
+</article>
+<article class="article" id="a-github-1">
+<h3 class="article-title"><a href="#a-github-1">More agents, fewer blind spots: Inside GitHub Copilot code review</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" rel="noopener" target="_blank">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</a></span><span class="meta-date">📅 2026-12-01 01:30 UTC+8</span></div>
+<div class="article-body"><p>GitHub has redesigned its Copilot code review system by employing multiple independent AI reviewers with complementary models to significantly improve bug detection rates while controlling costs. This multi-agent approach, combined with voting or agentic aggregation strategies to filter false positives, allows for more accurate and reliable automated reviews across new Lite, Balanced, and Max tiers. The method proves that diverse model combinations outperform single-model solutions by covering individual blind spots and increasing the probability of catching critical issues.</p>
+<p>GitHub 重新設計咗 Copilot 嘅代碼審查系統，透過使用多個獨立且互補嘅 AI 審查員嚟大幅提升捉蟲嘅準確率，同時控制成本。呢種多代理方法配合投票或者智能體聚合策略去過濾誤報，令到新版嘅 Lite、Balanced 同 Max 級別能夠提供更準確可靠嘅自動審查。數據顯示，混合唔同模型嘅組合能夠覆蓋單一模型嘅盲點，從而提高發現嚴重問題嘅機率，效果比只用一個強模型更好。</p>
+<p><a class="read-more" href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">92 words</div>
+</article>
+<article class="article" id="a-github-2">
+<h3 class="article-title"><a href="#a-github-2">Private vulnerability reporting is reshaping open source security on GitHub</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/" rel="noopener" target="_blank">https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</a></span><span class="meta-date">📅 2026-12-01 00:00 UTC+8</span></div>
+<div class="article-body"><p>GitHub’s private vulnerability reporting system has seen an eightfold surge in submissions, with over 85,000 reports filed in the first eight months of 2026 alone. While maintainers have significantly increased their triage efforts, the volume of incoming reports has outpaced their capacity, causing the backlog of unreviewed vulnerabilities to grow to 40,440. This trend highlights both the growing adoption of secure disclosure channels and the urgent operational challenge of ensuring critical security issues are addressed promptly.</p>
+<p>GitHub 嘅私隱漏洞報告功能喺 2026 年頭八個月收到超過八萬五千份報告，數量係去年全年嘅八倍有多。雖然維護者已經加倍努力處理報告，但incoming 嘅數量增長太快，導致仲未處理嘅漏洞積壓升至四萬四千個。呢個情況反映咗大家越來越重視開源軟件安全，但同時亦暴露出維護者人手不足、難以及時處理大量漏洞嘅嚴峻挑戰。</p>
+<p><a class="read-more" href="https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">85 words</div>
+</article>
+</section>
+<section class="source" id="src-deepmind">
+<h2 class="source-title">Google DeepMind <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-deepmind-0">
+<h3 class="article-title"><a href="#a-deepmind-0">CellGemma: Predicting cell responses to help accelerate cancer research</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" rel="noopener" target="_blank">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</a></span><span class="meta-date">📅 2026-12-02 01:01 UTC+8</span></div>
+<div class="article-body"><p>Google DeepMind has released CellGemma, an open-source foundation model designed to predict how human cells respond to various treatments, thereby accelerating the screening of potential cancer therapies. The model successfully identified drugs that sensitize resistant tumor cells to CAR T immunotherapy, a finding confirmed through laboratory experiments. This lightweight tool allows researchers to conduct large-scale virtual screens affordably, significantly reducing the time and cost associated with traditional trial-and-error methods.</p>
+<p>Google DeepMind 推出咗 CellGemma 呢個開源模型，專門用嚟預測人體細胞對唔同治療嘅反應，從而加快篩選潛在嘅癌症藥物。呢個模型成功搵到一啲藥物，可以令原本對 CAR T 免疫療法有抗藥性嘅腫瘤細胞變得敏感，而且呢個發現已經喺實驗室驗證咗。CellGemma 體積細小，令研究員可以用低成本喺本地電腦上做大量虛擬篩選，大大減少咗傳統試錯法嘅時間同開支。</p>
+<p><a class="read-more" href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">82 words</div>
+</article>
+<article class="article" id="a-deepmind-1">
+<h3 class="article-title"><a href="#a-deepmind-1">Accurate scientific data curation and citation verification with Google Antigravity</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" rel="noopener" target="_blank">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</a></span><span class="meta-date">📅 2026-12-02 00:58 UTC+8</span></div>
+<div class="article-body"><p>Google has introduced new Scientific Literature customizations in its Antigravity workbench to accelerate research by automating data extraction and citation verification. The new Dataset Curator and Citation Checker tools help scientists efficiently compile structured data from complex documents and validate references against primary sources, significantly reducing manual workload. This advancement addresses critical bottlenecks in scientific discovery by ensuring greater accuracy and traceability in handling the vast volume of published literature.</p>
+<p>Google 喺佢嘅 Antigravity 科學工作台推出咗新嘅科學文獻功能，透過自動化數據提取同引用核對嚟加快科研進度。新推出嘅 Dataset Curator 同 Citation Checker 工具可以幫科學家高效咁從複雜文件中整理結構化數據，並核對引用來源，大幅減少人手操作嘅時間。呢項改進解決咗科研過程中的關鍵瓶頸，透過確保處理海量文獻時嘅準確性同可追溯性，令科學發現更加可靠。</p>
+<p><a class="read-more" href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">84 words</div>
+</article>
+<article class="article" id="a-deepmind-2">
+<h3 class="article-title"><a href="#a-deepmind-2">From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" rel="noopener" target="_blank">https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</a></span><span class="meta-date">📅 2026-11-24 21:07 UTC+8</span></div>
+<div class="article-body"><p>Google has introduced Mass Spec Skills for its Antigravity platform, a new toolset that combines Gemini’s reasoning with established mass spectrometry software to help scientists identify unknown molecules. By automating the complex workflow of matching spectral data to chemical structures, the system addresses the critical issue of &quot;dark matter&quot; in mass spectrometry, where over 90% of detected signals remain unannotated. This advancement significantly accelerates the discovery of nutrients, drugs, and pollutants by enabling scalable and accurate molecular identification.</p>
+<p>Google 推出咗 Mass Spec Skills 配合 Antigravity 平台，將 Gemini 嘅推理能力同專業質譜工具結合，幫科學家快速識別未知分子。呢個系統解決咗質譜學中超過九成訊號無法標註嘅「暗物質」難題，透過自動化分析流程大幅提升效率。呢項技術對於加速發現營養素、藥物同污染物具有重大意義。</p>
+<p><a class="read-more" href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">92 words</div>
+</article>
+</section>
+<section class="source" id="src-netflix">
+<h2 class="source-title">Netflix Tech Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-netflix-0">
+<h3 class="article-title"><a href="#a-netflix-0">How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da" rel="noopener" target="_blank">https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da</a></span><span class="meta-date">📅 2026-12-01 01:01 UTC+8</span></div>
+<div class="article-body"><p>Netflix has introduced GlowNet, a novel video enhancement model that transforms low-fidelity, compressed media into production-grade, scene-referred HDR data suitable for professional workflows. By utilizing specialized structure, scene, and color engines, the system reconstructs high-bit-depth, wide-gamut imagery that integrates seamlessly with industry-standard ACES pipelines, addressing critical limitations in current generative and archival footage. This advancement enables colorists and VFX artists to manipulate restored media with the same flexibility and predictability as high-end camera originals, significantly bridging the gap between consumer-quality inputs and professional finishing requirements.</p>
+<p>Netflix 推出咗 GlowNet，呢個影片增強模型可以將低質素嘅壓縮媒體轉化為適合專業製作流程嘅場景參考 HDR 數據。透過結構、場景同色彩三個專門引擎，系統重建咗高位深同寬色域嘅影像，並能無縫接入業界標準嘅 ACES 工作流程，解決咗現有生成式同檔案素材嘅關鍵限制。呢項技術讓調色師同特效師可以像處理高端相機原片一樣，靈活且可預測地操控修復後嘅媒體，大幅縮短咗消費級輸入同專業後期製作之間嘅差距。</p>
+<p><a class="read-more" href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">96 words</div>
+</article>
+<article class="article" id="a-netflix-1">
+<h3 class="article-title"><a href="#a-netflix-1">Engineering AI Discover</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://netflixtechblog.com/engineering-ai-discover-e244944cdc38" rel="noopener" target="_blank">https://netflixtechblog.com/engineering-ai-discover-e244944cdc38</a></span><span class="meta-date">📅 2026-11-18 01:01 UTC+8</span></div>
+<div class="article-body"><p>Netflix engineers have detailed the architecture behind AI Discover, a new TV feature that uses generative AI to offer steerable content discovery through interactive themes. The system employs a specialized intelligence layer with a controller and executor to safely integrate large language models with existing recommendation engines while maintaining strict reliability and speed standards. This approach allows for personalized, conversational browsing experiences without compromising the robust governance required for a global streaming platform.</p>
+<p>Netflix 工程師詳細介紹咗 AI Discover 嘅後台架構，呢個新功能利用生成式 AI 透過互動主題提供可引導嘅內容探索體驗。系統採用一個包含控制器同執行器嘅智能層，將大語言模型同現有推薦引擎安全結合，同時嚴格保持可靠性同速度標準。呢種方法令用戶可以享受個人化同對話式嘅瀏覽體驗，而唔會犧牲全球串流平台所需嘅嚴格管控。</p>
+<p><a class="read-more" href="https://netflixtechblog.com/engineering-ai-discover-e244944cdc38" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">84 words</div>
+</article>
+<article class="article" id="a-netflix-2">
+<h3 class="article-title"><a href="#a-netflix-2">Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808" rel="noopener" target="_blank">https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808</a></span><span class="meta-date">📅 2026-11-10 01:01 UTC+8</span></div>
+<div class="article-body"><p>Netflix engineers have developed a new automated fact-checking system for show synopses that reduces operational costs by 52.4 percent while significantly improving accuracy and alignment with human annotators. The updated approach uses confidence gating to minimize expensive model calls for straightforward cases and focuses resources on nuanced errors, raising the system&#x27;s ability to correctly reject non-factual descriptions from 0.77 to 0.86. This optimization ensures viewers receive reliable information without the prohibitive expense of manually verifying thousands of titles across multiple languages.</p>
+<p>Netflix 的工程團隊推出咗一套全新嘅自動化系統，專門用嚟核實劇集簡介嘅準確性，呢個新方法成功將成本減低咗 52.4%，同時大幅提升咗判斷嘅準確度同埋同人類審核員嘅一致性。透過引入信心閘門機制，系統會自動識別簡單嘅案例以減少昂貴嘅模型運算，並將資源集中處理較難判斷嘅細微錯誤，令系統正確識別不實簡介嘅能力由 0.77 提升咗至 0.86。呢項優化確保觀眾可以獲得可靠嘅資訊，同時避免咗人手核實成千上萬個多語言劇集標題所帶來嘅高昂成本。</p>
+<p><a class="read-more" href="https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">91 words</div>
+</article>
+</section>
+<section class="source" id="src-stripe">
+<h2 class="source-title">Stripe Engineering <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-stripe-0">
+<h3 class="article-title"><a href="#a-stripe-0">Transcending Borders: Stripe’s Global Money Management Platform</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://stripe.com/blog/transcending-borders-stripes-global-money-management-platform" rel="noopener" target="_blank">https://stripe.com/blog/transcending-borders-stripes-global-money-management-platform</a></span><span class="meta-date">📅 2026-11-30 08:00 UTC+8</span></div>
+<div class="article-body"><p>Stripe engineers have developed a programmable economic infrastructure designed to simplify the intricate global financial ecosystem for businesses. By abstracting away complex cross-border payment challenges, this platform enables seamless money management across international borders. This innovation is critical for companies seeking to scale globally without navigating the traditional hurdles of international finance.</p>
+<p>Stripe 的工程團隊打造咗一套可編程嘅經濟基礎設施，專為簡化複雜嘅全球金融生態系統而設。透過將跨境支付嘅難題隱藏喺後台，呢個平台讓企業喺國際間處理資金變得更加順暢。對於想拓展海外市場但又唔想被傳統國際金融障礙絆住嘅公司嚟講，呢項創新絕對係關鍵。</p>
+<p><a class="read-more" href="https://stripe.com/blog/transcending-borders-stripes-global-money-management-platform" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">58 words</div>
+</article>
+<article class="article" id="a-stripe-1">
+<h3 class="article-title"><a href="#a-stripe-1">Stripe evals: Measuring real-world coding agent performance</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://stripe.com/blog/stripe-integration-evals-methodology" rel="noopener" target="_blank">https://stripe.com/blog/stripe-integration-evals-methodology</a></span><span class="meta-date">📅 2026-11-19 08:00 UTC+8</span></div>
+<div class="article-body"><p>Stripe has introduced a new evaluation framework designed to benchmark the performance of coding agents in real-world scenarios. This initiative aims to identify current shortcomings in agent capabilities to help developers achieve optimal integration results. By highlighting these gaps, Stripe seeks to guide the development of more effective and reliable coding tools for the industry.</p>
+<p>Stripe 推出咗新嘅評估框架，專為測試編程代理喺實際場景下嘅表現而設。呢個計劃旨在搵出代理現有嘅不足之處，幫開發者達成最佳嘅整合效果。透過指出呢啲差距，Stripe 希望引導業界開發出更可靠同有效嘅編程工具。</p>
+<p><a class="read-more" href="https://stripe.com/blog/stripe-integration-evals-methodology" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">62 words</div>
+</article>
+<article class="article" id="a-stripe-2">
+<h3 class="article-title"><a href="#a-stripe-2">Learning from explanations</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://stripe.com/blog/learning-from-explanations" rel="noopener" target="_blank">https://stripe.com/blog/learning-from-explanations</a></span><span class="meta-date">📅 2026-11-19 08:00 UTC+8</span></div>
+<div class="article-body"><p>Stripe has enhanced the precision of its risk assessment models by implementing a two-stage supervised fine-tuning approach that incorporates training on explanations. This method utilizes on-policy distillation to restore the model&#x27;s capacity to articulate its decision-making processes, ensuring greater transparency and accuracy in financial risk evaluation.</p>
+<p>Stripe 透過喺解釋上進行訓練，成功令佢嘅風險評估模型更加準確。佢哋採用咗兩階段嘅監督微調方法，再配合在策略蒸餾技術，重新賦予模型解釋自己決策嘅能力，從而提升咗金融風險評估嘅透明度同準確度。</p>
+<p><a class="read-more" href="https://stripe.com/blog/learning-from-explanations" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">52 words</div>
+</article>
+</section>
+<section class="source" id="src-aws">
+<h2 class="source-title">AWS Architecture Blog <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-aws-0">
+<h3 class="article-title"><a href="#a-aws-0">How Bee implemented Zero Operator Access for personal AI on AWS</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/" rel="noopener" target="_blank">https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/</a></span><span class="meta-date">📅 2026-11-21 02:49 UTC+8</span></div>
+<div class="article-body"><p>Bee, an Amazon personal AI device, has implemented a Zero Operator Access architecture on AWS to ensure that no engineers or infrastructure personnel can access users&#x27; highly sensitive personal data. By utilizing EC2 instance attestation and the AWS Nitro System, the company guarantees that decryption keys are only released to verified, tamper-proof software environments. This approach sets a new standard for privacy in wearable AI by technically preventing any human operator from viewing private conversations or health information.</p>
+<p>Bee 呢款由 Amazon 擁有嘅個人 AI 裝置，喺 AWS 上面實裝咗「零操作員存取」架構，確保冇任何工程師或者基礎設施人員可以接觸到用戶嘅極度敏感個人數據。佢哋透過 EC2 實例認證同 AWS Nitro 系統，保證解密金鑰只會釋放俾經過驗證、冇被篡改嘅軟件環境。呢種做法為可穿戴 AI 嘅私隱保護樹立咗新標準，因為佢喺技術層面杜絕咗任何操作員查看私人對話或者健康資訊嘅可能性。</p>
+<p><a class="read-more" href="https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">97 words</div>
+</article>
+<article class="article" id="a-aws-1">
+<h3 class="article-title"><a href="#a-aws-1">AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/" rel="noopener" target="_blank">https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/</a></span><span class="meta-date">📅 2026-11-20 09:10 UTC+8</span></div>
+<div class="article-body"><p>Cognition has enabled its AI coding agent, Devin, to build and test Apple applications by deploying macOS environments on Amazon EC2 Mac instances. This integration allows the agent to compile, simulate, and verify iOS apps in the cloud, significantly reducing setup time and expanding its capabilities beyond Linux and Windows. The solution leverages AWS infrastructure to provide scalable, isolated Mac workspaces, meeting the strict hardware and licensing requirements for Apple software development.</p>
+<p>Cognition 嘅 AI 編程代理 Devin 依家可以透過 Amazon EC2 Mac 實例喺雲端運行 macOS 環境，從而開發同測試 Apple 應用程式。呢個方案解決咗 Apple 軟件開發必須使用實體 Mac 硬件嘅限制，令 Devin 能夠自動編譯、模擬同驗證 iOS 應用，大幅提升開發效率。藉助 AWS 嘅基礎設施，Cognition 成功建立咗可擴展且符合授權規範嘅 Mac 工作空間，令企業可以更快部署 AI 輔助嘅 Apple 開發流程。</p>
+<p><a class="read-more" href="https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">107 words</div>
+</article>
+<article class="article" id="a-aws-2">
+<h3 class="article-title"><a href="#a-aws-2">How Country Road Group built a pattern-driven integration solution on AWS</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/" rel="noopener" target="_blank">https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/</a></span><span class="meta-date">📅 2026-11-20 07:07 UTC+8</span></div>
+<div class="article-body"><p>Australian fashion retailer Country Road Group replaced its costly and aging BizTalk middleware with a pattern-driven integration platform on AWS to eliminate vendor lock-in and reduce operational overhead. By leveraging serverless services and declarative Terraform modules, the company streamlined its 21 interfaces into a unified architecture that enhances security and development velocity. This case study highlights how modern cloud-native patterns can effectively replace legacy enterprise integration tools while offering a reusable open-source starter kit for other organizations.</p>
+<p>澳洲時裝零售商 Country Road Group 為咗擺脫昂貴又過時嘅 BizTalk 中間件，轉用 AWS 上嘅模式驅動整合方案，成功減低營運成本同技術債。佢哋利用無伺服器服務同 Terraform 模組，將 21 個介面整合成統一架構，大幅提升安全性同開發效率。呢個案例展示咗點樣用雲端原生模式取代傳統企業整合工具，仲提供咗開源工具包俾其他公司參考。</p>
+<p><a class="read-more" href="https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">94 words</div>
+</article>
+</section>
+<section class="source" id="src-raschka">
+<h2 class="source-title">Sebastian Raschka Magazine <span class="source-count">3 articles</span></h2>
+<article class="article" id="a-raschka-0">
+<h3 class="article-title"><a href="#a-raschka-0">Understanding Positional Embeddings in Modern LLMs</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://magazine.sebastianraschka.com/p/understanding-positional-embeddings" rel="noopener" target="_blank">https://magazine.sebastianraschka.com/p/understanding-positional-embeddings</a></span><span class="meta-date">📅 2026-11-15 20:10 UTC+8</span></div>
+<div class="article-body"><p>This technical guide provides a comprehensive walkthrough of positional encoding methods in Large Language Models, contrasting classic approaches like GPT-2’s learned absolute embeddings with modern techniques such as Rotary Positional Embeddings (RoPE). By combining visual examples, mathematical explanations, and PyTorch implementations, the article clarifies how these mechanisms enable models to distinguish token order and why explicit positional information remains critical despite the implicit ordering provided by causal masks. It further examines how contemporary open-weight architectures adapt or omit these encodings to enhance efficiency and performance.</p>
+<p>呢篇技術文章詳細講解大語言模型點樣處理位置資訊，比較咗 GPT-2 嘅絕對位置嵌入同埋現代模型常用嘅 RoPE 技術。作者透過視覺例子、數學推導同 PyTorch 代碼，解釋點解即使有因果遮罩，明確嘅位置編碼仍然係模型理解詞序嘅關鍵。文章亦探討咗最新開源模型點樣調整或省略呢啲編碼方法，以優化整體架構嘅效能。</p>
+<p><a class="read-more" href="https://magazine.sebastianraschka.com/p/understanding-positional-embeddings" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">96 words</div>
+</article>
+<article class="article" id="a-raschka-1">
+<h3 class="article-title"><a href="#a-raschka-1">Building Reasoning Models from the Ground Up: A Full Video Course</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://magazine.sebastianraschka.com/p/building-reasoning-models" rel="noopener" target="_blank">https://magazine.sebastianraschka.com/p/building-reasoning-models</a></span><span class="meta-date">📅 2026-10-24 19:14 UTC+8</span></div>
+<div class="article-body"><p>A new video course titled &quot;Building Reasoning Models from the Ground Up&quot; offers eleven hours of instruction on implementing inference scaling, reinforcement learning, and distillation in PyTorch using a pre-trained Qwen3 model. The author clarifies that reasoning models serve as the core engine within agent harnesses, distinguishing them from conventional LLMs by their enhanced problem-solving capabilities through post-training. This resource serves as a practical sequel to previous coding courses, providing a hands-on approach to understanding the mechanics behind modern AI agents.</p>
+<p>新推出嘅「從零開始構建推理模型」視頻課程提供咗十一個鐘嘅教學，教大家點樣用 PyTorch 同預訓練嘅 Qwen3 模型去實作推理擴展、強化學習同蒸餾技術。作者解釋咗推理模型其實係智能體框架入面嘅核心引擎，透過後期訓練令佢哋比傳統大語言模型更擅長解決複雜問題。呢套課程係之前編碼課程嘅續篇，旨在透過實際編碼操作，幫助讀者深入理解現代 AI 智能體背後嘅運作機制。</p>
+<p><a class="read-more" href="https://magazine.sebastianraschka.com/p/building-reasoning-models" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">92 words</div>
+</article>
+<article class="article" id="a-raschka-2">
+<h3 class="article-title"><a href="#a-raschka-2">Language Models for Text Classification: From Bag-of-Words to Jev</a></h3>
+<div class="article-meta"><span class="meta-url"><a href="https://magazine.sebastianraschka.com/p/classifier-history-and-jev" rel="noopener" target="_blank">https://magazine.sebastianraschka.com/p/classifier-history-and-jev</a></span><span class="meta-date">📅 2026-09-29 18:50 UTC+8</span></div>
+<div class="article-body"><p>The article contextualizes the recent hype around the Jev AI model by tracing the evolution of text classification from traditional bag-of-words methods to modern neural networks. It highlights Jev’s unique position as a general-purpose classifier that offers superior speed and cost-efficiency compared to large language models, while providing greater flexibility than task-specific tools. This historical perspective helps readers understand Jev’s technical advantages and demystifies its role in the current AI landscape.</p>
+<p>呢篇文將最近好紅嘅 Jev AI 模型放喺文字分類技術嘅發展史入面睇，由早期嘅詞袋模型講到而家嘅神經網絡。作者指出 Jev 嘅優勢在於佢比大型語言模型更快更平，同時又比專門嘅分類器更靈活通用。透過回顧呢段歷史，讀者可以更容易理解 Jev 點解會咁受關注，以及佢喺技術上真正做得好嘅地方。</p>
+<p><a class="read-more" href="https://magazine.sebastianraschka.com/p/classifier-history-and-jev" rel="noopener" target="_blank">Read full article →</a></p></div>
+<div class="article-words">83 words</div>
+</article>
+</section>
+</main>
+<footer class="colophon">
+  <p>Generated automatically · 2026-12-06 · Sources fetched live from each publisher's feed or site.</p>
+  <p>Summaries only — click "Read full article" for the original. All content © their respective publishers.</p>
+</footer>
+</body>
+</html>
